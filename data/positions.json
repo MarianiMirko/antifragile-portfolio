@@ -1,10 +1,10 @@
 {
  "as_of": "2026-11-30T21:00:00+00:00",
- "nav": 9796178.74,
- "cash": 2321120.377711,
- "cash_weight": 0.236941,
- "invested": 7475058.362289,
- "unrealized_total": -168239.637711,
+ "nav": 9796075.84,
+ "cash": 2321120.382114,
+ "cash_weight": 0.236944,
+ "invested": 7474955.457886,
+ "unrealized_total": -168342.542114,
  "realized_total": -37612.88,
  "positions": [
   {
@@ -18,7 +18,7 @@
    "price": 574.01001,
    "prev_close": 582.72998,
    "value": 989019.246826,
-   "weight": 0.10096,
+   "weight": 0.100961,
    "cost_basis": 987611.54,
    "unrealized": 1407.706826,
    "unrealized_pct": 0.001425,
@@ -27,7 +27,7 @@
    "realized": 0.0,
    "contribution": 0.000141,
    "target_weight": 0.1,
-   "drift": 0.00096
+   "drift": 0.000961
   },
   {
    "ticker": "AAPL",
@@ -40,7 +40,7 @@
    "price": 352.385895,
    "prev_close": 358.700012,
    "value": 947918.056946,
-   "weight": 0.096764,
+   "weight": 0.096765,
    "cost_basis": 960599.0,
    "unrealized": -12680.943054,
    "unrealized_pct": -0.013201,
@@ -49,7 +49,7 @@
    "realized": 0.0,
    "contribution": -0.001268,
    "target_weight": 0.12843,
-   "drift": -0.031666
+   "drift": -0.031665
   },
   {
    "ticker": "MSFT",
@@ -62,7 +62,7 @@
    "price": 486.109985,
    "prev_close": 493.380005,
    "value": 666456.789917,
-   "weight": 0.068032,
+   "weight": 0.068033,
    "cost_basis": 719898.39,
    "unrealized": -53441.600083,
    "unrealized_pct": -0.074235,
@@ -71,7 +71,7 @@
    "realized": -6161.21,
    "contribution": -0.00596,
    "target_weight": 0.09631,
-   "drift": -0.028278
+   "drift": -0.028277
   },
   {
    "ticker": "GOOGL",
@@ -84,7 +84,7 @@
    "price": 294.779999,
    "prev_close": 274.779999,
    "value": 582190.497589,
-   "weight": 0.05943,
+   "weight": 0.059431,
    "cost_basis": 580274.75,
    "unrealized": 1915.747589,
    "unrealized_pct": 0.003301,
@@ -93,7 +93,7 @@
    "realized": -4091.3,
    "contribution": -0.000218,
    "target_weight": 0.07829,
-   "drift": -0.01886
+   "drift": -0.018859
   },
   {
    "ticker": "AMZN",
@@ -106,7 +106,7 @@
    "price": 258.299988,
    "prev_close": 254.240005,
    "value": 470364.277771,
-   "weight": 0.048015,
+   "weight": 0.048016,
    "cost_basis": 478394.91,
    "unrealized": -8030.632229,
    "unrealized_pct": -0.016787,
@@ -115,7 +115,7 @@
    "realized": 7661.5,
    "contribution": -3.7e-05,
    "target_weight": 0.06509,
-   "drift": -0.017075
+   "drift": -0.017074
   },
   {
    "ticker": "AVGO",
@@ -128,7 +128,7 @@
    "price": 324.220001,
    "prev_close": 312.23999,
    "value": 299579.281128,
-   "weight": 0.030581,
+   "weight": 0.030582,
    "cost_basis": 307414.8,
    "unrealized": -7835.518872,
    "unrealized_pct": -0.025488,
@@ -137,7 +137,7 @@
    "realized": 0.0,
    "contribution": -0.000784,
    "target_weight": 0.043,
-   "drift": -0.012419
+   "drift": -0.012418
   },
   {
    "ticker": "META",
@@ -238,7 +238,7 @@
    "price": 690.580017,
    "prev_close": 645.369995,
    "value": 147093.54364,
-   "weight": 0.015015,
+   "weight": 0.015016,
    "cost_basis": 156567.78,
    "unrealized": -9474.23636,
    "unrealized_pct": -0.060512,
@@ -247,7 +247,7 @@
    "realized": 0.0,
    "contribution": -0.000947,
    "target_weight": 0.02236,
-   "drift": -0.007345
+   "drift": -0.007344
   },
   {
    "ticker": "AMD",
@@ -348,7 +348,7 @@
    "price": 129.940002,
    "prev_close": 133.139999,
    "value": 105381.34198,
-   "weight": 0.010757,
+   "weight": 0.010758,
    "cost_basis": 105202.92,
    "unrealized": 178.42198,
    "unrealized_pct": 0.001696,
@@ -357,7 +357,7 @@
    "realized": 0.0,
    "contribution": 1.8e-05,
    "target_weight": 0.01394,
-   "drift": -0.003183
+   "drift": -0.003182
   },
   {
    "ticker": "MA",
@@ -499,19 +499,19 @@
    "asset_class": "Equity",
    "shares": 425.0,
    "avg_cost": 171.93,
-   "price": 172.960007,
+   "price": 172.910004,
    "prev_close": 173.080002,
-   "value": 73508.002853,
-   "weight": 0.007504,
+   "value": 73486.751556,
+   "weight": 0.007502,
    "cost_basis": 73070.25,
-   "unrealized": 437.752853,
-   "unrealized_pct": 0.005991,
-   "day_pnl": -50.997925,
-   "day_pct": -0.000693,
+   "unrealized": 416.501556,
+   "unrealized_pct": 0.0057,
+   "day_pnl": -72.249222,
+   "day_pct": -0.000982,
    "realized": 0.0,
-   "contribution": 4.4e-05,
+   "contribution": 4.2e-05,
    "target_weight": 0.00968,
-   "drift": -0.002176
+   "drift": -0.002178
   },
   {
    "ticker": "KO",
@@ -565,19 +565,19 @@
    "asset_class": "Equity",
    "shares": 453.0,
    "avg_cost": 147.9,
-   "price": 142.160004,
+   "price": 142.059998,
    "prev_close": 141.190002,
-   "value": 64398.481659,
-   "weight": 0.006574,
+   "value": 64353.178894,
+   "weight": 0.006569,
    "cost_basis": 66998.7,
-   "unrealized": -2600.218341,
-   "unrealized_pct": -0.03881,
-   "day_pnl": 439.410553,
-   "day_pct": 0.00687,
+   "unrealized": -2645.521106,
+   "unrealized_pct": -0.039486,
+   "day_pnl": 394.107788,
+   "day_pct": 0.006162,
    "realized": 0.0,
-   "contribution": -0.00026,
+   "contribution": -0.000265,
    "target_weight": 0.00899,
-   "drift": -0.002416
+   "drift": -0.002421
   },
   {
    "ticker": "GE",
@@ -986,7 +986,7 @@
    "price": 245.160004,
    "prev_close": 247.639999,
    "value": 42167.52063,
-   "weight": 0.004304,
+   "weight": 0.004305,
    "cost_basis": 42473.68,
    "unrealized": -306.15937,
    "unrealized_pct": -0.007208,
@@ -995,7 +995,7 @@
    "realized": 0.0,
    "contribution": -3.1e-05,
    "target_weight": 0.00572,
-   "drift": -0.001416
+   "drift": -0.001415
   },
   {
    "ticker": "C",
@@ -1005,19 +1005,19 @@
    "asset_class": "Equity",
    "shares": 358.0,
    "avg_cost": 117.61,
-   "price": 117.120003,
+   "price": 117.055,
    "prev_close": 115.345001,
-   "value": 41928.960983,
-   "weight": 0.00428,
+   "value": 41905.690109,
+   "weight": 0.004278,
    "cost_basis": 42104.38,
-   "unrealized": -175.419017,
-   "unrealized_pct": -0.004166,
-   "day_pnl": 635.450546,
-   "day_pct": 0.015389,
+   "unrealized": -198.689891,
+   "unrealized_pct": -0.004719,
+   "day_pnl": 612.179672,
+   "day_pct": 0.014825,
    "realized": 0.0,
-   "contribution": -1.8e-05,
+   "contribution": -2e-05,
    "target_weight": 0.00515,
-   "drift": -0.00087
+   "drift": -0.000872
   },
   {
    "ticker": "GILD",
@@ -1071,19 +1071,19 @@
    "asset_class": "Equity",
    "shares": 218.0,
    "avg_cost": 188.0,
-   "price": 172.130005,
+   "price": 172.070007,
    "prev_close": 170.679993,
-   "value": 37524.341064,
-   "weight": 0.003831,
+   "value": 37511.261597,
+   "weight": 0.003829,
    "cost_basis": 40984.0,
-   "unrealized": -3459.658936,
-   "unrealized_pct": -0.084415,
-   "day_pnl": 316.102661,
-   "day_pct": 0.008496,
+   "unrealized": -3472.738403,
+   "unrealized_pct": -0.084734,
+   "day_pnl": 303.023193,
+   "day_pct": 0.008144,
    "realized": 0.0,
-   "contribution": -0.000346,
+   "contribution": -0.000347,
    "target_weight": 0.00559,
-   "drift": -0.001759
+   "drift": -0.001761
   },
   {
    "ticker": "ANET",
