@@ -1,8 +1,8 @@
 {
  "status": "ok",
  "message": null,
- "generated_at": "2026-11-30T20:05:30+00:00",
- "checked_at": "2026-11-30T20:05:30+00:00",
+ "generated_at": "2026-11-30T20:20:34+00:00",
+ "checked_at": "2026-11-30T20:20:34+00:00",
  "asof": "2026-11-27",
  "origin": "live Yahoo Finance prices, last date 2026-11-27 (copy saved as data/snapshots/prices_2026-11-27.csv)",
  "days_left": 14,
@@ -61,7 +61,7 @@
   "p_bonus": 0.1414,
   "beta": 1.0404474445327536,
   "p_market_up": 0.34225,
-  "expected_return": -0.02301417032659009,
+  "expected_return": -0.023014170326590096,
   "return_q05": -0.09192490765766763,
   "return_q95": 0.04713699383838458
  },
@@ -994,7 +994,7 @@
      "Target",
      "ES Student-t, fitted (nu 3.3 / 4.5)",
      "7.38%",
-     "719,773",
+     "719,774",
      "1.87%"
     ],
     [
@@ -1050,7 +1050,7 @@
      "Current",
      "ES Student-t, fitted (nu 3.2 / 5.2)",
      "5.46%",
-     "532,204",
+     "532,205",
      "2.08%"
     ],
     [
