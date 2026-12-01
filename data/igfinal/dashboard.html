@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Investment Game 2026-11-30</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Investment Game 2026-12-01</title><style>
 :root{--bg:#f9f9f7;--card:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--line:#dddcd6;--ok:#0a6b0a;--warn:#8a5a00;--bad:#b02a2a}
 @media (prefers-color-scheme:dark){:root{--bg:#0d0d0d;--card:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--line:#383835;--ok:#4cc24c;--warn:#fab219;--bad:#ef7a7a}}
 body{background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;margin:0;padding:24px 16px}
@@ -9,109 +9,109 @@ p,li{color:var(--ink)}.meta{color:var(--ink2);font-size:13px}.tiles{display:grid
 th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}
 th{color:var(--ink2);font-weight:600}img{max-width:100%;background:#fff;border:1px solid var(--line);border-radius:8px}
 .OK{color:var(--ok);font-weight:700}.WARNING{color:var(--warn);font-weight:700}.BREACH{color:var(--bad);font-weight:700}.note{color:var(--ink2);font-size:13px}
-</style></head><body><main><h1>Investment Game dashboard</h1><p class="meta">Data as of 2026-11-30 &middot; 13 trading days left (last close 2026-12-17) &middot; live Yahoo Finance prices, last date 2026-11-30 (copy saved as data/snapshots/prices_2026-11-30.csv)</p><div class="tiles"><div class="tile"><div class="k">Net worth</div><div class="v">9,805,206</div><div class="s">return -1.95%</div></div><div class="tile"><div class="k">Benchmark max(0, S&P)</div><div class="v">0.00%</div><div class="s">S&P 500 -1.04% from 7422.24</div></div><div class="tile"><div class="k">Excess over benchmark</div><div class="v">-1.95%</div><div class="s">currently below the benchmark</div></div><div class="tile"><div class="k">P(bonus) at game end</div><div class="v">14%</div><div class="s">at 100% equity; S&P ends up in 41% of paths</div></div><div class="tile"><div class="k">Constraints (current book)</div><div class="v"><span class="BREACH">BREACH</span></div><div class="s">see section 1</div></div></div><h2>What the rules say today</h2><ul><li>Phase: Sleeve sold on the IPO day (Thu 19 Nov, after the New York open): S&amp;P 500 replica only. Sleeve target 0% of the portfolio (AMD, ASML, MSFT, GOOGL, AMZN, META, PLTR, BABA), replica 100%.</li><li>Fixed holdings set by the portfolio manager: BRK-B 10%; the replica fills the rest.</li><li>Replica: 50 largest S&amp;P 500 companies without NVDA, ORCL, at index weights (catch-up phase: beta close to 1). Beta over the window 1.04, tracking error 4.7% a year.</li><li>Exit rule: the sleeve is sold on the IPO day, after the New York open; there is no early exit. Today the excess is -1.95%: not reached. Active ES with the sleeve 2.27%, replica alone 2.27%, monitoring limit 3.00%.</li><li>Equity exposure: <b>100%</b>, always fully invested (plan rule). Section 2 shows what the simulation says for lower exposures.</li><li>46 orders to reach the target, turnover 22% of net worth, cash after trades about 155,448.</li></ul><h2>1. Investment-plan constraints</h2><div class="tw"><table><thead><tr><th>Book</th><th>Constraint</th><th>Value</th><th>Limit</th><th>Status</th></tr></thead><tbody><tr><td>Current</td><td>Net equity exposure</td><td>76.3%</td><td>40% to 100%</td><td class="OK">OK</td></tr>
-<tr><td>Current</td><td>Largest single position</td><td>10.1%</td><td>15%</td><td class="OK">OK</td></tr>
+</style></head><body><main><h1>Investment Game dashboard</h1><p class="meta">Data as of 2026-12-01 &middot; 12 trading days left (last close 2026-12-17) &middot; live Yahoo Finance prices, last date 2026-12-01 (copy saved as data/snapshots/prices_2026-12-01.csv)</p><div class="tiles"><div class="tile"><div class="k">Net worth</div><div class="v">9,856,197</div><div class="s">return -1.44%</div></div><div class="tile"><div class="k">Benchmark max(0, S&P)</div><div class="v">0.00%</div><div class="s">S&P 500 -0.24% from 7422.24</div></div><div class="tile"><div class="k">Excess over benchmark</div><div class="v">-1.44%</div><div class="s">currently below the benchmark</div></div><div class="tile"><div class="k">P(bonus) at game end</div><div class="v">12%</div><div class="s">at 100% equity; S&P ends up in 50% of paths</div></div><div class="tile"><div class="k">Constraints (current book)</div><div class="v"><span class="BREACH">BREACH</span></div><div class="s">see section 1</div></div></div><h2>What the rules say today</h2><ul><li>Phase: Sleeve sold on the IPO day (Thu 19 Nov, after the New York open): S&amp;P 500 replica only. Sleeve target 0% of the portfolio (AMD, ASML, MSFT, GOOGL, AMZN, META, PLTR, BABA), replica 100%.</li><li>Fixed holdings set by the portfolio manager: BRK-B 10%; the replica fills the rest.</li><li>Replica: 50 largest S&amp;P 500 companies without NVDA, ORCL, at index weights (catch-up phase: beta close to 1). Beta over the window 1.04, tracking error 4.7% a year.</li><li>Exit rule: the sleeve is sold on the IPO day, after the New York open; there is no early exit. Today the excess is -1.44%: not reached. Active ES with the sleeve 2.20%, replica alone 2.20%, monitoring limit 3.00%.</li><li>Equity exposure: <b>100%</b>, always fully invested (plan rule). Section 2 shows what the simulation says for lower exposures.</li><li>47 orders to reach the target, turnover 22% of net worth, cash after trades about 151,544.</li></ul><h2>1. Investment-plan constraints</h2><div class="tw"><table><thead><tr><th>Book</th><th>Constraint</th><th>Value</th><th>Limit</th><th>Status</th></tr></thead><tbody><tr><td>Current</td><td>Net equity exposure</td><td>76.5%</td><td>40% to 100%</td><td class="OK">OK</td></tr>
+<tr><td>Current</td><td>Largest single position</td><td>10.0%</td><td>15%</td><td class="OK">OK</td></tr>
 <tr><td>Current</td><td>Number of tickers</td><td>50</td><td>60</td><td class="OK">OK</td></tr>
 <tr><td>Current</td><td>Gross short</td><td>0.0%</td><td>0%</td><td class="OK">OK</td></tr>
-<tr><td>Current</td><td>Cash</td><td>23.7%</td><td>&gt;= 0%</td><td class="OK">OK</td></tr>
-<tr><td>Current</td><td>Active ES (5-day, 97.5%)</td><td>3.88%</td><td>3.00%</td><td class="BREACH">BREACH</td></tr>
+<tr><td>Current</td><td>Cash</td><td>23.5%</td><td>&gt;= 0%</td><td class="OK">OK</td></tr>
+<tr><td>Current</td><td>Active ES (5-day, 97.5%)</td><td>3.64%</td><td>3.00%</td><td class="BREACH">BREACH</td></tr>
 <tr><td>Target</td><td>Net equity exposure</td><td>100.0%</td><td>40% to 100%</td><td class="OK">OK</td></tr>
 <tr><td>Target</td><td>Largest single position</td><td>12.8%</td><td>15%</td><td class="OK">OK</td></tr>
 <tr><td>Target</td><td>Number of tickers</td><td>50</td><td>60</td><td class="OK">OK</td></tr>
 <tr><td>Target</td><td>Gross short</td><td>0.0%</td><td>0%</td><td class="OK">OK</td></tr>
 <tr><td>Target</td><td>Cash</td><td>0.0%</td><td>&gt;= 0%</td><td class="OK">OK</td></tr>
-<tr><td>Target</td><td>Active ES (5-day, 97.5%)</td><td>2.27%</td><td>3.00%</td><td class="OK">OK</td></tr></tbody></table></div><p class="note">Limits are set in config.py (LIMITS, exposure band, active-ES limits). The case says constraints are assessed daily, so run this every day the book changes.</p><h2>2. Bonus probability and equity exposure</h2><img src="fig_pbonus.png" alt="Bonus probability by equity exposure"><div class="tw"><table><thead><tr><th>Exposure</th><th>Beta</th><th>P(bonus)</th><th>Expected excess</th><th>Excess, 5% to 95%</th><th>Expected final return</th><th>Final return, 5% to 95%</th></tr></thead><tbody><tr><td>40%</td><td>0.42</td><td>0.2%</td><td>-2.83%</td><td>-5.2% to -1.1%</td><td>-1.85%</td><td>-4.4% to 0.7%</td></tr>
-<tr><td>45%</td><td>0.47</td><td>0.4%</td><td>-2.82%</td><td>-5.2% to -1.0%</td><td>-1.84%</td><td>-4.7% to 1.0%</td></tr>
-<tr><td>50%</td><td>0.52</td><td>0.8%</td><td>-2.81%</td><td>-5.3% to -0.9%</td><td>-1.83%</td><td>-5.0% to 1.4%</td></tr>
-<tr><td>55%</td><td>0.57</td><td>1.3%</td><td>-2.80%</td><td>-5.5% to -0.7%</td><td>-1.81%</td><td>-5.3% to 1.7%</td></tr>
-<tr><td>60%</td><td>0.62</td><td>1.9%</td><td>-2.79%</td><td>-5.7% to -0.6%</td><td>-1.80%</td><td>-5.6% to 2.1%</td></tr>
-<tr><td>65%</td><td>0.68</td><td>2.7%</td><td>-2.77%</td><td>-5.9% to -0.4%</td><td>-1.79%</td><td>-5.9% to 2.4%</td></tr>
-<tr><td>70%</td><td>0.73</td><td>3.7%</td><td>-2.76%</td><td>-6.2% to -0.2%</td><td>-1.78%</td><td>-6.2% to 2.7%</td></tr>
-<tr><td>75%</td><td>0.78</td><td>4.9%</td><td>-2.75%</td><td>-6.5% to 0.0%</td><td>-1.77%</td><td>-6.5% to 3.1%</td></tr>
-<tr><td>80%</td><td>0.83</td><td>6.5%</td><td>-2.74%</td><td>-6.8% to 0.2%</td><td>-1.76%</td><td>-6.8% to 3.4%</td></tr>
-<tr><td>85%</td><td>0.88</td><td>8.2%</td><td>-2.73%</td><td>-7.1% to 0.4%</td><td>-1.74%</td><td>-7.1% to 3.7%</td></tr>
-<tr><td>90%</td><td>0.94</td><td>10.1%</td><td>-2.72%</td><td>-7.4% to 0.7%</td><td>-1.73%</td><td>-7.4% to 4.1%</td></tr>
-<tr><td>95%</td><td>0.99</td><td>12.3%</td><td>-2.71%</td><td>-7.7% to 0.9%</td><td>-1.72%</td><td>-7.7% to 4.4%</td></tr>
-<tr><td>100%</td><td>1.04</td><td>14.4%</td><td>-2.69%</td><td>-8.0% to 1.2%</td><td>-1.71%</td><td>-8.0% to 4.8%</td></tr></tbody></table></div><p class="note">20,000 paths to the last close. Each path strings together 5-day blocks of real past days, so the book and the index move together as they did historically. Market volatility is set to VIX x 0.8 = 17.6% a year, drift 6% a year, alpha view 0.0%.</p><p>The starting S&amp;P level is still to be confirmed. It changes the picture this much:</p><div class="tw"><table><thead><tr><th>S&amp;P start level</th><th>S&amp;P return so far</th><th>Excess vs benchmark</th><th>Best P(bonus)</th><th>at exposure</th></tr></thead><tbody><tr><td>Open 9 Nov (7422.24)</td><td>-1.04%</td><td>-1.95%</td><td>14.4%</td><td>100%</td></tr>
-<tr><td>Close 6 Nov (7376.86)</td><td>-0.44%</td><td>-1.95%</td><td>9.5%</td><td>100%</td></tr>
-<tr><td>Close 9 Nov (7549.94)</td><td>-2.72%</td><td>-1.95%</td><td>27.9%</td><td>100%</td></tr></tbody></table></div><h2>3. Trade list</h2><div class="tw"><table><thead><tr><th>ticker</th><th>price</th><th>cur_shares</th><th>tgt_shares</th><th>trade</th><th>trade_usd</th><th>cur_w</th><th>tgt_w</th><th>replica_w</th><th>action</th></tr></thead><tbody><tr><td>AAPL</td><td>354.00</td><td>2690</td><td>3502</td><td>812</td><td>287,448</td><td>9.71</td><td>12.84</td><td>12.84</td><td>BUY</td></tr>
-<tr><td>BRK.B</td><td>574.12</td><td>1723</td><td>1723</td><td>0</td><td>0</td><td>10.09</td><td>10.0</td><td>10.0</td><td>-</td></tr>
-<tr><td>MSFT</td><td>487.20</td><td>1371</td><td>1908</td><td>537</td><td>261,626</td><td>6.81</td><td>9.63</td><td>9.63</td><td>BUY</td></tr>
-<tr><td>GOOGL</td><td>295.16</td><td>1975</td><td>2560</td><td>585</td><td>172,669</td><td>5.95</td><td>7.83</td><td>7.83</td><td>BUY</td></tr>
-<tr><td>AMZN</td><td>258.74</td><td>1821</td><td>2429</td><td>608</td><td>157,314</td><td>4.81</td><td>6.51</td><td>6.51</td><td>BUY</td></tr>
-<tr><td>AVGO</td><td>324.30</td><td>924</td><td>1280</td><td>356</td><td>115,451</td><td>3.06</td><td>4.3</td><td>4.3</td><td>BUY</td></tr>
-<tr><td>META</td><td>633.47</td><td>396</td><td>519</td><td>123</td><td>77,917</td><td>2.56</td><td>3.41</td><td>3.41</td><td>BUY</td></tr>
-<tr><td>LLY</td><td>1394.32</td><td>145</td><td>195</td><td>50</td><td>69,716</td><td>2.06</td><td>2.83</td><td>2.83</td><td>BUY</td></tr>
-<tr><td>TSLA</td><td>413.73</td><td>530</td><td>648</td><td>118</td><td>48,820</td><td>2.24</td><td>2.78</td><td>2.78</td><td>BUY</td></tr>
-<tr><td>AMD</td><td>427.78</td><td>330</td><td>534</td><td>204</td><td>87,267</td><td>1.44</td><td>2.37</td><td>2.37</td><td>BUY</td></tr>
-<tr><td>JPM</td><td>322.31</td><td>487</td><td>677</td><td>190</td><td>61,239</td><td>1.6</td><td>2.26</td><td>2.26</td><td>BUY</td></tr>
-<tr><td>MU</td><td>690.46</td><td>213</td><td>312</td><td>99</td><td>68,356</td><td>1.5</td><td>2.24</td><td>2.24</td><td>BUY</td></tr>
-<tr><td>V</td><td>428.75</td><td>310</td><td>399</td><td>89</td><td>38,159</td><td>1.36</td><td>1.78</td><td>1.78</td><td>BUY</td></tr>
-<tr><td>XOM</td><td>161.50</td><td>756</td><td>1034</td><td>278</td><td>44,897</td><td>1.25</td><td>1.73</td><td>1.73</td><td>BUY</td></tr>
-<tr><td>JNJ</td><td>270.96</td><td>442</td><td>603</td><td>161</td><td>43,625</td><td>1.22</td><td>1.69</td><td>1.69</td><td>BUY</td></tr>
-<tr><td>WMT</td><td>130.03</td><td>811</td><td>1035</td><td>224</td><td>29,127</td><td>1.08</td><td>1.39</td><td>1.39</td><td>BUY</td></tr>
-<tr><td>MA</td><td>663.77</td><td>147</td><td>190</td><td>43</td><td>28,542</td><td>1.0</td><td>1.31</td><td>1.31</td><td>BUY</td></tr>
-<tr><td>ABBV</td><td>291.10</td><td>325</td><td>427</td><td>102</td><td>29,692</td><td>0.96</td><td>1.29</td><td>1.29</td><td>BUY</td></tr>
-<tr><td>COST</td><td>1079.73</td><td>80</td><td>107</td><td>27</td><td>29,153</td><td>0.88</td><td>1.2</td><td>1.2</td><td>BUY</td></tr>
-<tr><td>CVX</td><td>211.99</td><td>359</td><td>483</td><td>124</td><td>26,287</td><td>0.78</td><td>1.06</td><td>1.06</td><td>BUY</td></tr>
-<tr><td>CSCO</td><td>98.13</td><td>778</td><td>981</td><td>203</td><td>19,920</td><td>0.78</td><td>1.0</td><td>1.0</td><td>BUY</td></tr>
-<tr><td>PLTR</td><td>168.39</td><td>437</td><td>561</td><td>124</td><td>20,880</td><td>0.75</td><td>0.98</td><td>0.98</td><td>BUY</td></tr>
-<tr><td>PG</td><td>172.96</td><td>425</td><td>540</td><td>115</td><td>19,890</td><td>0.75</td><td>0.97</td><td>0.97</td><td>BUY</td></tr>
-<tr><td>KO</td><td>95.94</td><td>703</td><td>941</td><td>238</td><td>22,834</td><td>0.69</td><td>0.94</td><td>0.94</td><td>BUY</td></tr>
-<tr><td>UNH</td><td>355.13</td><td>164</td><td>245</td><td>81</td><td>28,766</td><td>0.59</td><td>0.9</td><td>0.9</td><td>BUY</td></tr>
-<tr><td>MRK</td><td>142.16</td><td>453</td><td>610</td><td>157</td><td>22,319</td><td>0.66</td><td>0.9</td><td>0.9</td><td>BUY</td></tr>
-<tr><td>HD</td><td>355.29</td><td>184</td><td>234</td><td>50</td><td>17,765</td><td>0.67</td><td>0.86</td><td>0.86</td><td>BUY</td></tr>
-<tr><td>GE</td><td>331.70</td><td>191</td><td>247</td><td>56</td><td>18,575</td><td>0.65</td><td>0.85</td><td>0.85</td><td>BUY</td></tr>
-<tr><td>BAC</td><td>48.64</td><td>1190</td><td>1615</td><td>425</td><td>20,672</td><td>0.59</td><td>0.81</td><td>0.81</td><td>BUY</td></tr>
-<tr><td>PM</td><td>182.96</td><td>285</td><td>401</td><td>116</td><td>21,223</td><td>0.53</td><td>0.76</td><td>0.76</td><td>BUY</td></tr>
-<tr><td>INTC</td><td>59.20</td><td>942</td><td>1229</td><td>287</td><td>16,990</td><td>0.57</td><td>0.75</td><td>0.75</td><td>BUY</td></tr>
-<tr><td>AMAT</td><td>331.63</td><td>150</td><td>218</td><td>68</td><td>22,551</td><td>0.51</td><td>0.75</td><td>0.75</td><td>BUY</td></tr>
-<tr><td>LRCX</td><td>198.08</td><td>238</td><td>353</td><td>115</td><td>22,779</td><td>0.48</td><td>0.72</td><td>0.72</td><td>BUY</td></tr>
-<tr><td>TXN</td><td>284.44</td><td>173</td><td>240</td><td>67</td><td>19,057</td><td>0.5</td><td>0.71</td><td>0.71</td><td>BUY</td></tr>
-<tr><td>CAT</td><td>572.28</td><td>85</td><td>116</td><td>31</td><td>17,741</td><td>0.5</td><td>0.69</td><td>0.69</td><td>BUY</td></tr>
-<tr><td>RTX</td><td>199.02</td><td>248</td><td>321</td><td>73</td><td>14,528</td><td>0.5</td><td>0.66</td><td>0.66</td><td>BUY</td></tr>
-<tr><td>GS</td><td>830.53</td><td>53</td><td>76</td><td>23</td><td>19,102</td><td>0.45</td><td>0.66</td><td>0.66</td><td>BUY</td></tr>
-<tr><td>PANW</td><td>403.96</td><td>150</td><td>150</td><td>0</td><td>0</td><td>0.62</td><td>0.65</td><td>0.65</td><td>-</td></tr>
-<tr><td>NFLX</td><td>61.58</td><td>776</td><td>1014</td><td>238</td><td>14,656</td><td>0.49</td><td>0.65</td><td>0.65</td><td>BUY</td></tr>
-<tr><td>WFC</td><td>81.39</td><td>557</td><td>763</td><td>206</td><td>16,766</td><td>0.46</td><td>0.64</td><td>0.64</td><td>BUY</td></tr>
-<tr><td>TMO</td><td>687.90</td><td>68</td><td>90</td><td>22</td><td>15,134</td><td>0.48</td><td>0.64</td><td>0.64</td><td>BUY</td></tr>
-<tr><td>AMGN</td><td>466.52</td><td>99</td><td>129</td><td>30</td><td>13,996</td><td>0.47</td><td>0.63</td><td>0.63</td><td>BUY</td></tr>
-<tr><td>LIN</td><td>530.34</td><td>84</td><td>108</td><td>24</td><td>12,728</td><td>0.45</td><td>0.6</td><td>0.6</td><td>BUY</td></tr>
-<tr><td>CRWD</td><td>235.24</td><td>191</td><td>238</td><td>47</td><td>11,056</td><td>0.46</td><td>0.58</td><td>0.58</td><td>BUY</td></tr>
-<tr><td>IBM</td><td>245.24</td><td>172</td><td>225</td><td>53</td><td>12,998</td><td>0.43</td><td>0.57</td><td>0.57</td><td>BUY</td></tr>
-<tr><td>MS</td><td>172.13</td><td>218</td><td>313</td><td>95</td><td>16,352</td><td>0.38</td><td>0.56</td><td>0.56</td><td>BUY</td></tr>
-<tr><td>GEV</td><td>776.26</td><td>49</td><td>67</td><td>18</td><td>13,973</td><td>0.39</td><td>0.54</td><td>0.54</td><td>BUY</td></tr>
-<tr><td>ANET</td><td>182.13</td><td>201</td><td>284</td><td>83</td><td>15,117</td><td>0.37</td><td>0.54</td><td>0.54</td><td>BUY</td></tr>
-<tr><td>GILD</td><td>175.06</td><td>228</td><td>228</td><td>0</td><td>0</td><td>0.41</td><td>0.52</td><td>0.52</td><td>-</td></tr>
-<tr><td>C</td><td>117.12</td><td>358</td><td>358</td><td>0</td><td>0</td><td>0.43</td><td>0.52</td><td>0.52</td><td>-</td></tr></tbody></table></div><p class="note">MarketWatch symbols, whole shares, market orders. Prices are the last close.</p><h2>4. Risk (5-day horizon, 97.5%)</h2><div class="tw"><table><thead><tr><th>Book</th><th>Measure</th><th>Absolute</th><th>Absolute, USD</th><th>Active vs S&amp;P</th></tr></thead><tbody><tr><td>Target</td><td>ES conditional (decision measure)</td><td>12.06%</td><td>1,182,644</td><td>2.27%</td></tr>
-<tr><td>Target</td><td>  90% interval</td><td>9.76% to 14.31%</td><td>956,764 to 1,403,509</td><td>1.92% to 2.61%</td></tr>
-<tr><td>Target</td><td>ES historical, unconditional</td><td>7.68%</td><td>752,797</td><td>1.51%</td></tr>
-<tr><td>Target</td><td>ES normal</td><td>6.05%</td><td>593,171</td><td>1.55%</td></tr>
-<tr><td>Target</td><td>ES Student-t, fitted (nu 3.3 / 4.6)</td><td>7.37%</td><td>722,836</td><td>1.86%</td></tr>
-<tr><td>Target</td><td>ES t(4), as in the reference code</td><td>7.31%</td><td>716,501</td><td>1.87%</td></tr>
-<tr><td>Target</td><td>VaR historical</td><td>4.50%</td><td>440,748</td><td>1.15%</td></tr>
-<tr><td>Target</td><td>Expectile</td><td>3.74%</td><td>366,764</td><td>0.79%</td></tr>
-<tr><td>Current</td><td>ES conditional (decision measure)</td><td>8.80%</td><td>863,208</td><td>3.88%</td></tr>
-<tr><td>Current</td><td>  90% interval</td><td>7.12% to 10.46%</td><td>698,134 to 1,025,741</td><td>3.11% to 4.63%</td></tr>
-<tr><td>Current</td><td>ES historical, unconditional</td><td>5.70%</td><td>558,780</td><td>1.90%</td></tr>
-<tr><td>Current</td><td>ES normal</td><td>4.49%</td><td>440,167</td><td>1.77%</td></tr>
-<tr><td>Current</td><td>ES Student-t, fitted (nu 3.2 / 5.4)</td><td>5.50%</td><td>539,041</td><td>2.02%</td></tr>
-<tr><td>Current</td><td>ES t(4), as in the reference code</td><td>5.42%</td><td>531,685</td><td>2.14%</td></tr>
-<tr><td>Current</td><td>VaR historical</td><td>3.28%</td><td>322,047</td><td>1.28%</td></tr>
-<tr><td>Current</td><td>Expectile</td><td>2.77%</td><td>272,062</td><td>0.95%</td></tr></tbody></table></div><p class="note">The decision measure restates the last 504 days at today's volatility (filtered historical simulation), the model that passed the backtest in validate.py. The t(4) row is the measure of the reference code, shown for comparison.</p><h2>5. Where the active risk comes from</h2><img src="fig_legs.png" alt="Active ES by strategy leg, Euler and Shapley"><div class="tw"><table><thead><tr><th>Leg</th><th>Euler</th><th>Euler share</th><th>Shapley</th><th>Shapley share</th><th>Stand-alone ES</th></tr></thead><tbody><tr><td>Replica tracking error</td><td>2.272%</td><td>100.0%</td><td>2.272%</td><td>100.0%</td><td>2.272%</td></tr></tbody></table></div><p class="note">Legs add up to the book minus the S&amp;P. Euler is the marginal contribution. Shapley is the exact value of the game v(S) = ES of the legs in S, over all 2 coalitions.</p><img src="fig_euler_positions.png" alt="Euler contribution by position"><div class="tw"><table><thead><tr><th>Position</th><th>Weight</th><th>Active ES contribution</th><th>90% interval</th><th>Share of active ES</th></tr></thead><tbody><tr><td>AAPL</td><td>12.8%</td><td>0.865%</td><td>0.119% to 1.608%</td><td>38.1%</td></tr>
-<tr><td>AMZN</td><td>6.5%</td><td>0.524%</td><td>0.232% to 0.905%</td><td>23.1%</td></tr>
-<tr><td>GOOGL</td><td>7.8%</td><td>0.340%</td><td>-0.201% to 0.960%</td><td>15.0%</td></tr>
-<tr><td>BRK.B</td><td>10.0%</td><td>0.333%</td><td>0.087% to 0.719%</td><td>14.7%</td></tr>
-<tr><td>SP500</td><td>-100.0%</td><td>0.184%</td><td>-3.853% to 3.806%</td><td>8.1%</td></tr>
-<tr><td>LLY</td><td>2.8%</td><td>0.133%</td><td>-0.060% to 0.257%</td><td>5.9%</td></tr>
-<tr><td>TSLA</td><td>2.8%</td><td>0.116%</td><td>-0.151% to 0.421%</td><td>5.1%</td></tr>
-<tr><td>META</td><td>3.4%</td><td>0.062%</td><td>-0.201% to 0.330%</td><td>2.7%</td></tr>
-<tr><td>AMAT</td><td>0.7%</td><td>-0.057%</td><td>-0.130% to 0.009%</td><td>-2.5%</td></tr>
-<tr><td>JNJ</td><td>1.7%</td><td>-0.045%</td><td>-0.085% to -0.003%</td><td>-2.0%</td></tr>
-<tr><td>MSFT</td><td>9.6%</td><td>-0.043%</td><td>-0.413% to 0.380%</td><td>-1.9%</td></tr>
-<tr><td>MU</td><td>2.2%</td><td>-0.032%</td><td>-0.376% to 0.249%</td><td>-1.4%</td></tr>
-<tr><td>XOM</td><td>1.7%</td><td>0.025%</td><td>-0.043% to 0.099%</td><td>1.1%</td></tr>
-<tr><td>PLTR</td><td>1.0%</td><td>-0.024%</td><td>-0.112% to 0.081%</td><td>-1.1%</td></tr></tbody></table></div><h2>6. Stress tests</h2><img src="fig_stress.png" alt="Active return in stress scenarios"><div class="tw"><table><thead><tr><th>Scenario</th><th>Type</th><th>S&amp;P 500</th><th>Target book</th><th>Book minus S&amp;P</th><th>Book minus max(0, S&amp;P)</th></tr></thead><tbody><tr><td>Q4 2018 sell-off (3 Oct - 24 Dec 2018)</td><td>Historical replay</td><td>-19.6%</td><td>-20.7%</td><td>-1.1%</td><td>-20.7%</td></tr>
+<tr><td>Target</td><td>Active ES (5-day, 97.5%)</td><td>2.20%</td><td>3.00%</td><td class="OK">OK</td></tr></tbody></table></div><p class="note">Limits are set in config.py (LIMITS, exposure band, active-ES limits). The case says constraints are assessed daily, so run this every day the book changes.</p><h2>2. Bonus probability and equity exposure</h2><img src="fig_pbonus.png" alt="Bonus probability by equity exposure"><div class="tw"><table><thead><tr><th>Exposure</th><th>Beta</th><th>P(bonus)</th><th>Expected excess</th><th>Excess, 5% to 95%</th><th>Expected final return</th><th>Final return, 5% to 95%</th></tr></thead><tbody><tr><td>40%</td><td>0.42</td><td>0.3%</td><td>-2.48%</td><td>-4.6% to -0.9%</td><td>-1.35%</td><td>-3.5% to 0.9%</td></tr>
+<tr><td>45%</td><td>0.47</td><td>0.6%</td><td>-2.47%</td><td>-4.6% to -0.8%</td><td>-1.33%</td><td>-3.8% to 1.2%</td></tr>
+<tr><td>50%</td><td>0.52</td><td>0.9%</td><td>-2.46%</td><td>-4.5% to -0.7%</td><td>-1.32%</td><td>-4.0% to 1.5%</td></tr>
+<tr><td>55%</td><td>0.57</td><td>1.4%</td><td>-2.45%</td><td>-4.6% to -0.6%</td><td>-1.31%</td><td>-4.3% to 1.8%</td></tr>
+<tr><td>60%</td><td>0.62</td><td>2.0%</td><td>-2.44%</td><td>-4.7% to -0.5%</td><td>-1.30%</td><td>-4.6% to 2.1%</td></tr>
+<tr><td>65%</td><td>0.68</td><td>2.7%</td><td>-2.43%</td><td>-4.9% to -0.4%</td><td>-1.29%</td><td>-4.8% to 2.3%</td></tr>
+<tr><td>70%</td><td>0.73</td><td>3.6%</td><td>-2.42%</td><td>-5.1% to -0.2%</td><td>-1.28%</td><td>-5.1% to 2.6%</td></tr>
+<tr><td>75%</td><td>0.78</td><td>4.6%</td><td>-2.41%</td><td>-5.3% to -0.1%</td><td>-1.27%</td><td>-5.3% to 2.9%</td></tr>
+<tr><td>80%</td><td>0.83</td><td>5.8%</td><td>-2.40%</td><td>-5.6% to 0.1%</td><td>-1.26%</td><td>-5.6% to 3.2%</td></tr>
+<tr><td>85%</td><td>0.88</td><td>7.2%</td><td>-2.38%</td><td>-5.8% to 0.3%</td><td>-1.25%</td><td>-5.8% to 3.5%</td></tr>
+<tr><td>90%</td><td>0.94</td><td>8.9%</td><td>-2.37%</td><td>-6.1% to 0.5%</td><td>-1.23%</td><td>-6.1% to 3.8%</td></tr>
+<tr><td>95%</td><td>0.99</td><td>10.6%</td><td>-2.36%</td><td>-6.4% to 0.7%</td><td>-1.22%</td><td>-6.4% to 4.1%</td></tr>
+<tr><td>100%</td><td>1.04</td><td>12.4%</td><td>-2.35%</td><td>-6.6% to 0.9%</td><td>-1.21%</td><td>-6.6% to 4.4%</td></tr></tbody></table></div><p class="note">20,000 paths to the last close. Each path strings together 5-day blocks of real past days, so the book and the index move together as they did historically. Market volatility is set to VIX x 0.8 = 15.4% a year, drift 6% a year, alpha view 0.0%.</p><p>The starting S&amp;P level is still to be confirmed. It changes the picture this much:</p><div class="tw"><table><thead><tr><th>S&amp;P start level</th><th>S&amp;P return so far</th><th>Excess vs benchmark</th><th>Best P(bonus)</th><th>at exposure</th></tr></thead><tbody><tr><td>Open 9 Nov (7422.24)</td><td>-0.24%</td><td>-1.44%</td><td>12.4%</td><td>100%</td></tr>
+<tr><td>Close 6 Nov (7376.86)</td><td>0.37%</td><td>-1.81%</td><td>7.6%</td><td>100%</td></tr>
+<tr><td>Close 9 Nov (7549.94)</td><td>-1.93%</td><td>-1.44%</td><td>29.3%</td><td>100%</td></tr></tbody></table></div><h2>3. Trade list</h2><div class="tw"><table><thead><tr><th>ticker</th><th>price</th><th>cur_shares</th><th>tgt_shares</th><th>trade</th><th>trade_usd</th><th>cur_w</th><th>tgt_w</th><th>replica_w</th><th>action</th></tr></thead><tbody><tr><td>AAPL</td><td>351.19</td><td>2690</td><td>3549</td><td>859</td><td>301,672</td><td>9.58</td><td>12.84</td><td>12.84</td><td>BUY</td></tr>
+<tr><td>BRK.B</td><td>573.72</td><td>1723</td><td>1723</td><td>0</td><td>0</td><td>10.03</td><td>10.0</td><td>10.0</td><td>-</td></tr>
+<tr><td>MSFT</td><td>475.46</td><td>1371</td><td>1966</td><td>595</td><td>282,899</td><td>6.61</td><td>9.63</td><td>9.63</td><td>BUY</td></tr>
+<tr><td>GOOGL</td><td>299.98</td><td>1975</td><td>2533</td><td>558</td><td>167,386</td><td>6.01</td><td>7.83</td><td>7.83</td><td>BUY</td></tr>
+<tr><td>AMZN</td><td>262.48</td><td>1821</td><td>2407</td><td>586</td><td>153,813</td><td>4.85</td><td>6.51</td><td>6.51</td><td>BUY</td></tr>
+<tr><td>AVGO</td><td>341.86</td><td>924</td><td>1220</td><td>296</td><td>101,191</td><td>3.2</td><td>4.3</td><td>4.3</td><td>BUY</td></tr>
+<tr><td>META</td><td>647.97</td><td>396</td><td>510</td><td>114</td><td>73,869</td><td>2.6</td><td>3.41</td><td>3.41</td><td>BUY</td></tr>
+<tr><td>LLY</td><td>1376.94</td><td>145</td><td>199</td><td>54</td><td>74,355</td><td>2.03</td><td>2.83</td><td>2.83</td><td>BUY</td></tr>
+<tr><td>TSLA</td><td>424.46</td><td>530</td><td>635</td><td>105</td><td>44,568</td><td>2.28</td><td>2.78</td><td>2.78</td><td>BUY</td></tr>
+<tr><td>AMD</td><td>463.70</td><td>330</td><td>495</td><td>165</td><td>76,511</td><td>1.55</td><td>2.37</td><td>2.37</td><td>BUY</td></tr>
+<tr><td>JPM</td><td>324.11</td><td>487</td><td>676</td><td>189</td><td>61,257</td><td>1.6</td><td>2.26</td><td>2.26</td><td>BUY</td></tr>
+<tr><td>MU</td><td>731.58</td><td>213</td><td>296</td><td>83</td><td>60,721</td><td>1.58</td><td>2.24</td><td>2.24</td><td>BUY</td></tr>
+<tr><td>V</td><td>424.97</td><td>310</td><td>405</td><td>95</td><td>40,372</td><td>1.34</td><td>1.78</td><td>1.78</td><td>BUY</td></tr>
+<tr><td>XOM</td><td>162.11</td><td>756</td><td>1036</td><td>280</td><td>45,391</td><td>1.24</td><td>1.73</td><td>1.73</td><td>BUY</td></tr>
+<tr><td>JNJ</td><td>265.81</td><td>442</td><td>618</td><td>176</td><td>46,783</td><td>1.19</td><td>1.69</td><td>1.69</td><td>BUY</td></tr>
+<tr><td>WMT</td><td>127.35</td><td>811</td><td>1062</td><td>251</td><td>31,965</td><td>1.05</td><td>1.39</td><td>1.39</td><td>BUY</td></tr>
+<tr><td>MA</td><td>661.42</td><td>147</td><td>191</td><td>44</td><td>29,102</td><td>0.99</td><td>1.31</td><td>1.31</td><td>BUY</td></tr>
+<tr><td>ABBV</td><td>284.83</td><td>325</td><td>439</td><td>114</td><td>32,471</td><td>0.94</td><td>1.29</td><td>1.29</td><td>BUY</td></tr>
+<tr><td>COST</td><td>1077.06</td><td>80</td><td>108</td><td>28</td><td>30,158</td><td>0.87</td><td>1.2</td><td>1.2</td><td>BUY</td></tr>
+<tr><td>CVX</td><td>213.61</td><td>359</td><td>482</td><td>123</td><td>26,274</td><td>0.78</td><td>1.06</td><td>1.06</td><td>BUY</td></tr>
+<tr><td>CSCO</td><td>101.68</td><td>778</td><td>952</td><td>174</td><td>17,692</td><td>0.8</td><td>1.0</td><td>1.0</td><td>BUY</td></tr>
+<tr><td>PLTR</td><td>180.55</td><td>437</td><td>526</td><td>89</td><td>16,069</td><td>0.8</td><td>0.98</td><td>0.98</td><td>BUY</td></tr>
+<tr><td>PG</td><td>172.02</td><td>425</td><td>546</td><td>121</td><td>20,814</td><td>0.74</td><td>0.97</td><td>0.97</td><td>BUY</td></tr>
+<tr><td>KO</td><td>93.98</td><td>703</td><td>966</td><td>263</td><td>24,717</td><td>0.67</td><td>0.94</td><td>0.94</td><td>BUY</td></tr>
+<tr><td>UNH</td><td>350.60</td><td>164</td><td>249</td><td>85</td><td>29,801</td><td>0.58</td><td>0.9</td><td>0.9</td><td>BUY</td></tr>
+<tr><td>MRK</td><td>141.10</td><td>453</td><td>618</td><td>165</td><td>23,282</td><td>0.65</td><td>0.9</td><td>0.9</td><td>BUY</td></tr>
+<tr><td>HD</td><td>355.28</td><td>184</td><td>235</td><td>51</td><td>18,119</td><td>0.66</td><td>0.86</td><td>0.86</td><td>BUY</td></tr>
+<tr><td>GE</td><td>337.01</td><td>191</td><td>245</td><td>54</td><td>18,199</td><td>0.65</td><td>0.85</td><td>0.85</td><td>BUY</td></tr>
+<tr><td>BAC</td><td>48.70</td><td>1190</td><td>1622</td><td>432</td><td>21,038</td><td>0.59</td><td>0.81</td><td>0.81</td><td>BUY</td></tr>
+<tr><td>PM</td><td>179.74</td><td>285</td><td>410</td><td>125</td><td>22,468</td><td>0.52</td><td>0.76</td><td>0.76</td><td>BUY</td></tr>
+<tr><td>INTC</td><td>62.54</td><td>942</td><td>1170</td><td>228</td><td>14,259</td><td>0.6</td><td>0.75</td><td>0.75</td><td>BUY</td></tr>
+<tr><td>AMAT</td><td>345.56</td><td>150</td><td>210</td><td>60</td><td>20,734</td><td>0.53</td><td>0.75</td><td>0.75</td><td>BUY</td></tr>
+<tr><td>LRCX</td><td>207.14</td><td>238</td><td>339</td><td>101</td><td>20,921</td><td>0.5</td><td>0.72</td><td>0.72</td><td>BUY</td></tr>
+<tr><td>TXN</td><td>295.00</td><td>173</td><td>233</td><td>60</td><td>17,700</td><td>0.52</td><td>0.71</td><td>0.71</td><td>BUY</td></tr>
+<tr><td>CAT</td><td>590.01</td><td>85</td><td>113</td><td>28</td><td>16,520</td><td>0.51</td><td>0.69</td><td>0.69</td><td>BUY</td></tr>
+<tr><td>RTX</td><td>200.21</td><td>248</td><td>321</td><td>73</td><td>14,615</td><td>0.5</td><td>0.66</td><td>0.66</td><td>BUY</td></tr>
+<tr><td>GS</td><td>849.02</td><td>53</td><td>75</td><td>22</td><td>18,678</td><td>0.46</td><td>0.66</td><td>0.66</td><td>BUY</td></tr>
+<tr><td>PANW</td><td>397.57</td><td>150</td><td>150</td><td>0</td><td>0</td><td>0.61</td><td>0.65</td><td>0.65</td><td>-</td></tr>
+<tr><td>NFLX</td><td>61.02</td><td>776</td><td>1028</td><td>252</td><td>15,377</td><td>0.48</td><td>0.65</td><td>0.65</td><td>BUY</td></tr>
+<tr><td>WFC</td><td>81.49</td><td>557</td><td>766</td><td>209</td><td>17,031</td><td>0.46</td><td>0.64</td><td>0.64</td><td>BUY</td></tr>
+<tr><td>TMO</td><td>676.96</td><td>68</td><td>92</td><td>24</td><td>16,247</td><td>0.47</td><td>0.64</td><td>0.64</td><td>BUY</td></tr>
+<tr><td>AMGN</td><td>466.63</td><td>99</td><td>130</td><td>31</td><td>14,466</td><td>0.47</td><td>0.63</td><td>0.63</td><td>BUY</td></tr>
+<tr><td>LIN</td><td>523.75</td><td>84</td><td>110</td><td>26</td><td>13,618</td><td>0.45</td><td>0.6</td><td>0.6</td><td>BUY</td></tr>
+<tr><td>CRWD</td><td>232.97</td><td>191</td><td>241</td><td>50</td><td>11,649</td><td>0.45</td><td>0.58</td><td>0.58</td><td>BUY</td></tr>
+<tr><td>IBM</td><td>246.54</td><td>172</td><td>225</td><td>53</td><td>13,067</td><td>0.43</td><td>0.57</td><td>0.57</td><td>BUY</td></tr>
+<tr><td>MS</td><td>174.82</td><td>218</td><td>310</td><td>92</td><td>16,083</td><td>0.39</td><td>0.56</td><td>0.56</td><td>BUY</td></tr>
+<tr><td>GEV</td><td>802.72</td><td>49</td><td>65</td><td>16</td><td>12,844</td><td>0.4</td><td>0.54</td><td>0.54</td><td>BUY</td></tr>
+<tr><td>ANET</td><td>195.71</td><td>201</td><td>265</td><td>64</td><td>12,525</td><td>0.4</td><td>0.54</td><td>0.54</td><td>BUY</td></tr>
+<tr><td>GILD</td><td>174.36</td><td>228</td><td>287</td><td>59</td><td>10,287</td><td>0.4</td><td>0.52</td><td>0.52</td><td>BUY</td></tr>
+<tr><td>C</td><td>119.09</td><td>358</td><td>358</td><td>0</td><td>0</td><td>0.43</td><td>0.52</td><td>0.52</td><td>-</td></tr></tbody></table></div><p class="note">MarketWatch symbols, whole shares, market orders. Prices are the last close.</p><h2>4. Risk (5-day horizon, 97.5%)</h2><div class="tw"><table><thead><tr><th>Book</th><th>Measure</th><th>Absolute</th><th>Absolute, USD</th><th>Active vs S&amp;P</th></tr></thead><tbody><tr><td>Target</td><td>ES conditional (decision measure)</td><td>11.76%</td><td>1,159,295</td><td>2.20%</td></tr>
+<tr><td>Target</td><td>  90% interval</td><td>9.52% to 13.79%</td><td>938,776 to 1,359,361</td><td>1.87% to 2.51%</td></tr>
+<tr><td>Target</td><td>ES historical, unconditional</td><td>7.68%</td><td>756,712</td><td>1.51%</td></tr>
+<tr><td>Target</td><td>ES normal</td><td>6.05%</td><td>596,314</td><td>1.55%</td></tr>
+<tr><td>Target</td><td>ES Student-t, fitted (nu 3.3 / 4.5)</td><td>7.37%</td><td>726,266</td><td>1.87%</td></tr>
+<tr><td>Target</td><td>ES t(4), as in the reference code</td><td>7.31%</td><td>720,298</td><td>1.87%</td></tr>
+<tr><td>Target</td><td>VaR historical</td><td>4.50%</td><td>443,040</td><td>1.15%</td></tr>
+<tr><td>Target</td><td>Expectile</td><td>3.74%</td><td>368,652</td><td>0.79%</td></tr>
+<tr><td>Current</td><td>ES conditional (decision measure)</td><td>8.76%</td><td>863,810</td><td>3.64%</td></tr>
+<tr><td>Current</td><td>  90% interval</td><td>7.02% to 10.37%</td><td>691,978 to 1,022,111</td><td>2.84% to 4.35%</td></tr>
+<tr><td>Current</td><td>ES historical, unconditional</td><td>5.77%</td><td>568,626</td><td>1.84%</td></tr>
+<tr><td>Current</td><td>ES normal</td><td>4.54%</td><td>447,957</td><td>1.72%</td></tr>
+<tr><td>Current</td><td>ES Student-t, fitted (nu 3.2 / 5.6)</td><td>5.56%</td><td>547,882</td><td>1.95%</td></tr>
+<tr><td>Current</td><td>ES t(4), as in the reference code</td><td>5.49%</td><td>541,095</td><td>2.07%</td></tr>
+<tr><td>Current</td><td>VaR historical</td><td>3.31%</td><td>326,565</td><td>1.23%</td></tr>
+<tr><td>Current</td><td>Expectile</td><td>2.81%</td><td>276,939</td><td>0.92%</td></tr></tbody></table></div><p class="note">The decision measure restates the last 504 days at today's volatility (filtered historical simulation), the model that passed the backtest in validate.py. The t(4) row is the measure of the reference code, shown for comparison.</p><h2>5. Where the active risk comes from</h2><img src="fig_legs.png" alt="Active ES by strategy leg, Euler and Shapley"><div class="tw"><table><thead><tr><th>Leg</th><th>Euler</th><th>Euler share</th><th>Shapley</th><th>Shapley share</th><th>Stand-alone ES</th></tr></thead><tbody><tr><td>Replica tracking error</td><td>2.204%</td><td>100.0%</td><td>2.204%</td><td>100.0%</td><td>2.204%</td></tr></tbody></table></div><p class="note">Legs add up to the book minus the S&amp;P. Euler is the marginal contribution. Shapley is the exact value of the game v(S) = ES of the legs in S, over all 2 coalitions.</p><img src="fig_euler_positions.png" alt="Euler contribution by position"><div class="tw"><table><thead><tr><th>Position</th><th>Weight</th><th>Active ES contribution</th><th>90% interval</th><th>Share of active ES</th></tr></thead><tbody><tr><td>AAPL</td><td>12.8%</td><td>0.839%</td><td>0.187% to 1.559%</td><td>38.1%</td></tr>
+<tr><td>AMZN</td><td>6.5%</td><td>0.508%</td><td>0.244% to 0.884%</td><td>23.1%</td></tr>
+<tr><td>GOOGL</td><td>7.8%</td><td>0.330%</td><td>-0.195% to 0.946%</td><td>15.0%</td></tr>
+<tr><td>BRK.B</td><td>10.0%</td><td>0.323%</td><td>0.085% to 0.695%</td><td>14.7%</td></tr>
+<tr><td>SP500</td><td>-100.0%</td><td>0.178%</td><td>-4.058% to 3.680%</td><td>8.1%</td></tr>
+<tr><td>LLY</td><td>2.8%</td><td>0.129%</td><td>-0.045% to 0.248%</td><td>5.9%</td></tr>
+<tr><td>TSLA</td><td>2.8%</td><td>0.113%</td><td>-0.146% to 0.395%</td><td>5.1%</td></tr>
+<tr><td>META</td><td>3.4%</td><td>0.060%</td><td>-0.183% to 0.330%</td><td>2.7%</td></tr>
+<tr><td>AMAT</td><td>0.7%</td><td>-0.056%</td><td>-0.126% to 0.016%</td><td>-2.5%</td></tr>
+<tr><td>JNJ</td><td>1.7%</td><td>-0.044%</td><td>-0.083% to -0.005%</td><td>-2.0%</td></tr>
+<tr><td>MSFT</td><td>9.6%</td><td>-0.042%</td><td>-0.394% to 0.366%</td><td>-1.9%</td></tr>
+<tr><td>MU</td><td>2.2%</td><td>-0.031%</td><td>-0.369% to 0.259%</td><td>-1.4%</td></tr>
+<tr><td>XOM</td><td>1.7%</td><td>0.024%</td><td>-0.039% to 0.093%</td><td>1.1%</td></tr>
+<tr><td>PLTR</td><td>1.0%</td><td>-0.023%</td><td>-0.111% to 0.076%</td><td>-1.1%</td></tr></tbody></table></div><h2>6. Stress tests</h2><img src="fig_stress.png" alt="Active return in stress scenarios"><div class="tw"><table><thead><tr><th>Scenario</th><th>Type</th><th>S&amp;P 500</th><th>Target book</th><th>Book minus S&amp;P</th><th>Book minus max(0, S&amp;P)</th></tr></thead><tbody><tr><td>Q4 2018 sell-off (3 Oct - 24 Dec 2018)</td><td>Historical replay</td><td>-19.6%</td><td>-20.7%</td><td>-1.1%</td><td>-20.7%</td></tr>
 <tr><td>COVID crash (19 Feb - 23 Mar 2020)</td><td>Historical replay</td><td>-33.6%</td><td>-29.9%</td><td>3.7%</td><td>-29.9%</td></tr>
 <tr><td>2022 bear market (3 Jan - 14 Oct 2022)</td><td>Historical replay</td><td>-25.3%</td><td>-24.5%</td><td>0.8%</td><td>-24.5%</td></tr>
 <tr><td>Volatility spike (1 - 5 Aug 2024)</td><td>Historical replay</td><td>-6.1%</td><td>-6.9%</td><td>-0.8%</td><td>-6.9%</td></tr>
