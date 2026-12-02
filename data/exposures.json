@@ -2,84 +2,84 @@
  "sector": [
   {
    "name": "Technology",
-   "weight": 0.281429
+   "weight": 0.28153
   },
   {
    "name": "Financial Services",
-   "weight": 0.163615
+   "weight": 0.163674
   },
   {
    "name": "Communication Services",
-   "weight": 0.08893
+   "weight": 0.088941
   },
   {
    "name": "Consumer Cyclical",
-   "weight": 0.077809
+   "weight": 0.077741
   },
   {
    "name": "Healthcare",
-   "weight": 0.068427
+   "weight": 0.068418
   },
   {
    "name": "Consumer Defensive",
-   "weight": 0.03897
+   "weight": 0.03893
   },
   {
    "name": "Industrials",
-   "weight": 0.02076
+   "weight": 0.020769
   },
   {
    "name": "Energy",
-   "weight": 0.020381
+   "weight": 0.020356
   },
   {
    "name": "Basic Materials",
-   "weight": 0.004456
+   "weight": 0.004453
   },
   {
    "name": "Cash",
-   "weight": 0.235222,
+   "weight": 0.235188,
    "is_cash": true
   }
  ],
  "country": [
   {
    "name": "United States",
-   "weight": 0.760322
+   "weight": 0.760358
   },
   {
    "name": "Ireland",
-   "weight": 0.004456
+   "weight": 0.004453
   },
   {
    "name": "Cash",
-   "weight": 0.235222,
+   "weight": 0.235188,
    "is_cash": true
   }
  ],
  "region": [
   {
    "name": "North America",
-   "weight": 0.760322
+   "weight": 0.760358
   },
   {
    "name": "Europe",
-   "weight": 0.004456
+   "weight": 0.004453
   },
   {
    "name": "Cash",
-   "weight": 0.235222,
+   "weight": 0.235188,
    "is_cash": true
   }
  ],
  "asset_class": [
   {
    "name": "Equity",
-   "weight": 0.764778
+   "weight": 0.764812
   },
   {
    "name": "Cash",
-   "weight": 0.235222,
+   "weight": 0.235188,
    "is_cash": true
   }
  ]
