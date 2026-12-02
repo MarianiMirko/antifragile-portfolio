@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T21:15:38.969798+00:00",
+ "generated_at": "2026-12-02T22:30:45.465413+00:00",
  "alerts": [
   {
    "severity": "breach",
    "title": "Active risk above its limit",
-   "message": "Active expected shortfall is 3.64%; the limit is 3%. Sell the positions that contribute most to it.",
+   "message": "Active expected shortfall is 3.59%; the limit is 3%. Sell the positions that contribute most to it.",
    "ticker": null
   },
   {
@@ -124,7 +124,7 @@
   {
    "severity": "warning",
    "title": "Rebalance CVX: buy 126 shares",
-   "message": "CVX is 0.3% below its 1.1% target (orders under $10,000 are skipped). Proposed: buy 126 shares (about $27,174).",
+   "message": "CVX is 0.3% below its 1.1% target (orders under $10,000 are skipped). Proposed: buy 126 shares (about $27,176).",
    "ticker": "CVX"
   },
   {
@@ -147,8 +147,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance MRK: buy 168 shares",
-   "message": "MRK is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 168 shares (about $23,977).",
+   "title": "Rebalance MRK: buy 167 shares",
+   "message": "MRK is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 167 shares (about $23,839).",
    "ticker": "MRK"
   },
   {
@@ -292,7 +292,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,859,500; MarketWatch showed $9,666,664 at its last sync.",
+   "message": "We compute $9,859,518; MarketWatch showed $9,666,664 at its last sync.",
    "ticker": null
   }
  ],
@@ -315,7 +315,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "3.64% (after rebalancing 2.20%)",
+   "current": "3.59% (after rebalancing 2.14%)",
    "status": "breach"
   },
   {
