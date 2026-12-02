@@ -1,19 +1,19 @@
 {
  "status": "ok",
  "message": null,
- "generated_at": "2026-12-01T22:30:29+00:00",
- "checked_at": "2026-12-01T22:30:29+00:00",
+ "generated_at": "2026-12-02T12:36:22+00:00",
+ "checked_at": "2026-12-02T12:36:22+00:00",
  "asof": "2026-12-01",
  "origin": "live Yahoo Finance prices, last date 2026-12-01 (copy saved as data/snapshots/prices_2026-12-01.csv)",
  "days_left": 12,
  "holdings_as_of": "2026-11-27T16:07:00+01:00",
  "has_positions": true,
  "standing": {
-  "net_worth": 9856196.989527587,
-  "fund_return": -0.014380301047241306,
+  "net_worth": 9856206.874171142,
+  "fund_return": -0.014379312582885828,
   "sp_return": -0.002430506786024189,
   "benchmark": 0.0,
-  "excess": -0.014380301047241306,
+  "excess": -0.014379312582885828,
   "sp_level": 7404.2001953125,
   "sp_start_level": 7422.24,
   "vix": 0.19260000228881835
@@ -50,32 +50,32 @@
    "NVDA",
    "ORCL"
   ],
-  "beta": 1.0402837078845264,
-  "tracking_error": 0.0469605988722971
+  "beta": 1.0402838814061866,
+  "tracking_error": 0.04696058242713464
  },
  "exposure": {
   "chosen": 1.0,
   "min": 0.4,
   "max": 1.0,
   "fully_invested": true,
-  "p_bonus": 0.1244,
-  "beta": 1.0402837078845264,
+  "p_bonus": 0.12445,
+  "beta": 1.0402838814061866,
   "p_market_up": 0.505,
-  "expected_return": -0.012128040495634184,
-  "return_q05": -0.06611418364653437,
-  "return_q95": 0.0440659647875458
+  "expected_return": -0.01212708417198375,
+  "return_q05": -0.06611323037200344,
+  "return_q95": 0.04406693304660926
  },
  "active_es": {
-  "with_sleeve": 0.022036384919529715,
-  "replica_only": 0.022036384919529715,
+  "with_sleeve": 0.022036325151783494,
+  "replica_only": 0.022036325151783494,
   "limit": 0.03,
-  "target_book": 0.022036384919529715,
-  "current_book": 0.03644755825852027
+  "target_book": 0.022036325151783494,
+  "current_book": 0.0364473546385093
  },
  "orders": {
   "count": 47,
-  "turnover": 0.22012323843620632,
-  "cash_after": 151544.4986599721,
+  "turnover": 0.22012332205460644,
+  "cash_after": 151541.70593536273,
   "min_order_usd": 10000.0
  },
  "constraints_status": "BREACH",
@@ -393,7 +393,7 @@
      "1975",
      "2533",
      "558",
-     "167,386",
+     "167,389",
      6.01,
      7.83,
      7.83,
@@ -966,28 +966,28 @@
      "Target",
      "ES conditional (decision measure)",
      "11.76%",
-     "1,159,295",
+     "1,159,299",
      "2.20%"
     ],
     [
      "Target",
      "  90% interval",
      "9.52% to 13.79%",
-     "938,776 to 1,359,361",
+     "938,780 to 1,359,366",
      "1.87% to 2.51%"
     ],
     [
      "Target",
      "ES historical, unconditional",
      "7.68%",
-     "756,712",
+     "756,713",
      "1.51%"
     ],
     [
      "Target",
      "ES normal",
      "6.05%",
-     "596,314",
+     "596,315",
      "1.55%"
     ],
     [
@@ -1001,14 +1001,14 @@
      "Target",
      "ES t(4), as in the reference code",
      "7.31%",
-     "720,298",
+     "720,299",
      "1.87%"
     ],
     [
      "Target",
      "VaR historical",
      "4.50%",
-     "443,040",
+     "443,041",
      "1.15%"
     ],
     [
@@ -1022,49 +1022,49 @@
      "Current",
      "ES conditional (decision measure)",
      "8.76%",
-     "863,810",
+     "863,813",
      "3.64%"
     ],
     [
      "Current",
      "  90% interval",
      "7.02% to 10.37%",
-     "691,978 to 1,022,111",
+     "691,981 to 1,022,115",
      "2.84% to 4.35%"
     ],
     [
      "Current",
      "ES historical, unconditional",
      "5.77%",
-     "568,626",
+     "568,627",
      "1.84%"
     ],
     [
      "Current",
      "ES normal",
      "4.54%",
-     "447,957",
+     "447,958",
      "1.72%"
     ],
     [
      "Current",
      "ES Student-t, fitted (nu 3.2 / 5.6)",
      "5.56%",
-     "547,882",
+     "547,883",
      "1.95%"
     ],
     [
      "Current",
      "ES t(4), as in the reference code",
      "5.49%",
-     "541,095",
+     "541,096",
      "2.07%"
     ],
     [
      "Current",
      "VaR historical",
      "3.31%",
-     "326,565",
+     "326,566",
      "1.23%"
     ],
     [

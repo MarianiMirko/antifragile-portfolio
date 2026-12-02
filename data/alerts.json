@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:30:36.982868+00:00",
+ "generated_at": "2026-12-02T12:36:38.215775+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -16,7 +16,7 @@
   {
    "severity": "warning",
    "title": "Rebalance MSFT: buy 625 shares",
-   "message": "MSFT is 3.0% below its 9.6% target (orders under $10,000 are skipped). Proposed: buy 625 shares (about $297,225).",
+   "message": "MSFT is 3.0% below its 9.6% target (orders under $10,000 are skipped). Proposed: buy 625 shares (about $297,237).",
    "ticker": "MSFT"
   },
   {
@@ -76,7 +76,7 @@
   {
    "severity": "warning",
    "title": "Rebalance TSLA: buy 114 shares",
-   "message": "TSLA is 0.5% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 114 shares (about $48,448).",
+   "message": "TSLA is 0.5% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 114 shares (about $48,449).",
    "ticker": "TSLA"
   },
   {
@@ -136,7 +136,7 @@
   {
    "severity": "warning",
    "title": "Rebalance MRK: buy 174 shares",
-   "message": "MRK is 0.3% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 174 shares (about $24,565).",
+   "message": "MRK is 0.3% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 174 shares (about $24,567).",
    "ticker": "MRK"
   },
   {
@@ -274,7 +274,7 @@
   {
    "severity": "warning",
    "title": "Rebalance ANET: buy 69 shares",
-   "message": "ANET is 0.1% below its 0.5% target (orders under $10,000 are skipped). Proposed: buy 69 shares (about $13,505).",
+   "message": "ANET is 0.1% below its 0.5% target (orders under $10,000 are skipped). Proposed: buy 69 shares (about $13,504).",
    "ticker": "ANET"
   },
   {
@@ -292,7 +292,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,859,209; MarketWatch showed $9,666,664 at its last sync.",
+   "message": "We compute $9,859,246; MarketWatch showed $9,666,664 at its last sync.",
    "ticker": null
   }
  ],
