@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:40:51.730104+00:00",
+ "generated_at": "2026-12-04T11:09:20.272295+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -16,7 +16,7 @@
   {
    "severity": "warning",
    "title": "Rebalance MSFT: buy 662 shares",
-   "message": "MSFT is 3.1% below its 9.6% target (orders under $10,000 are skipped). Proposed: buy 662 shares (about $309,247).",
+   "message": "MSFT is 3.1% below its 9.6% target (orders under $10,000 are skipped). Proposed: buy 662 shares (about $309,200).",
    "ticker": "MSFT"
   },
   {
@@ -46,7 +46,7 @@
   {
    "severity": "warning",
    "title": "Rebalance LLY: buy 55 shares",
-   "message": "LLY is 0.8% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 55 shares (about $76,495).",
+   "message": "LLY is 0.8% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 55 shares (about $76,490).",
    "ticker": "LLY"
   },
   {
@@ -64,7 +64,7 @@
   {
    "severity": "warning",
    "title": "Rebalance MU: buy 76 shares",
-   "message": "MU is 0.6% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 76 shares (about $57,855).",
+   "message": "MU is 0.6% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 76 shares (about $57,821).",
    "ticker": "MU"
   },
   {
@@ -117,8 +117,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance UNH: buy 80 shares",
-   "message": "UNH is 0.3% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 80 shares (about $29,046).",
+   "title": "Rebalance UNH: buy 81 shares",
+   "message": "UNH is 0.3% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 81 shares (about $29,409).",
    "ticker": "UNH"
   },
   {
@@ -184,7 +184,7 @@
   {
    "severity": "warning",
    "title": "Rebalance GE: buy 56 shares",
-   "message": "GE is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 56 shares (about $19,010).",
+   "message": "GE is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 56 shares (about $19,009).",
    "ticker": "GE"
   },
   {
@@ -280,7 +280,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,861,920; MarketWatch showed $9,666,664 at its last sync.",
+   "message": "We compute $9,861,853; MarketWatch showed $9,666,664 at its last sync.",
    "ticker": null
   }
  ],
