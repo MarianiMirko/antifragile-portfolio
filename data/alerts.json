@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:06:49.181646+00:00",
+ "generated_at": "2026-12-04T22:30:39.446048+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -123,8 +123,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance CVX: buy 129 shares",
-   "message": "CVX is 0.3% below its 1.1% target (orders under $10,000 are skipped). Proposed: buy 129 shares (about $27,376).",
+   "title": "Rebalance CVX: buy 128 shares",
+   "message": "CVX is 0.3% below its 1.1% target (orders under $10,000 are skipped). Proposed: buy 128 shares (about $27,167).",
    "ticker": "CVX"
   },
   {
@@ -250,7 +250,7 @@
   {
    "severity": "warning",
    "title": "Rebalance LIN: buy 26 shares",
-   "message": "LIN is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 26 shares (about $13,751).",
+   "message": "LIN is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 26 shares (about $13,750).",
    "ticker": "LIN"
   },
   {
@@ -286,7 +286,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,761,320; MarketWatch showed $9,666,664 at its last sync.",
+   "message": "We compute $9,761,316; MarketWatch showed $9,666,664 at its last sync.",
    "ticker": null
   }
  ],
