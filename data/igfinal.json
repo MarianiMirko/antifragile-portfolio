@@ -1,8 +1,8 @@
 {
  "status": "ok",
  "message": null,
- "generated_at": "2026-12-04T20:35:35+00:00",
- "checked_at": "2026-12-04T20:35:35+00:00",
+ "generated_at": "2026-12-04T20:50:31+00:00",
+ "checked_at": "2026-12-04T20:50:31+00:00",
  "asof": "2026-12-03",
  "origin": "live Yahoo Finance prices, last date 2026-12-03 (copy saved as data/snapshots/prices_2026-12-03.csv)",
  "days_left": 10,
@@ -51,7 +51,7 @@
    "ORCL"
   ],
   "beta": 1.040058659237848,
-  "tracking_error": 0.046936493015059394
+  "tracking_error": 0.04693649301505939
  },
  "exposure": {
   "chosen": 1.0,
@@ -61,9 +61,9 @@
   "p_bonus": 0.11015,
   "beta": 1.040058659237848,
   "p_market_up": 0.5011,
-  "expected_return": -0.01194122957515946,
+  "expected_return": -0.011941229575159458,
   "return_q05": -0.05791853139485321,
-  "return_q95": 0.037031953802880484
+  "return_q95": 0.0370319538028805
  },
  "active_es": {
   "with_sleeve": 0.02071929871090079,
