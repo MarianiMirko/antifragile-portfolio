@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T21:15:48.306595+00:00",
+ "generated_at": "2026-12-04T22:06:49.181646+00:00",
  "alerts": [
   {
    "severity": "breach",
    "title": "Active risk above its limit",
-   "message": "Active expected shortfall is 3.38%; the limit is 3%. Sell the positions that contribute most to it.",
+   "message": "Active expected shortfall is 3.51%; the limit is 3%. Sell the positions that contribute most to it.",
    "ticker": null
   },
   {
@@ -123,8 +123,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance CVX: buy 128 shares",
-   "message": "CVX is 0.3% below its 1.1% target (orders under $10,000 are skipped). Proposed: buy 128 shares (about $27,167).",
+   "title": "Rebalance CVX: buy 129 shares",
+   "message": "CVX is 0.3% below its 1.1% target (orders under $10,000 are skipped). Proposed: buy 129 shares (about $27,376).",
    "ticker": "CVX"
   },
   {
@@ -250,7 +250,7 @@
   {
    "severity": "warning",
    "title": "Rebalance LIN: buy 26 shares",
-   "message": "LIN is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 26 shares (about $13,750).",
+   "message": "LIN is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 26 shares (about $13,751).",
    "ticker": "LIN"
   },
   {
@@ -286,7 +286,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,761,316; MarketWatch showed $9,666,664 at its last sync.",
+   "message": "We compute $9,761,320; MarketWatch showed $9,666,664 at its last sync.",
    "ticker": null
   }
  ],
@@ -309,7 +309,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "3.38% (after rebalancing 2.07%)",
+   "current": "3.51% (after rebalancing 2.01%)",
    "status": "breach"
   },
   {
