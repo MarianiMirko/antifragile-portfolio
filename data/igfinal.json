@@ -1,8 +1,8 @@
 {
  "status": "ok",
  "message": null,
- "generated_at": "2026-12-05T02:55:53+00:00",
- "checked_at": "2026-12-05T02:55:53+00:00",
+ "generated_at": "2026-12-05T03:43:10+00:00",
+ "checked_at": "2026-12-05T03:43:10+00:00",
  "asof": "2026-12-04",
  "origin": "live Yahoo Finance prices, last date 2026-12-04 (copy saved as data/snapshots/prices_2026-12-04.csv)",
  "days_left": 9,
@@ -50,8 +50,8 @@
    "NVDA",
    "ORCL"
   ],
-  "beta": 1.0399819616754455,
-  "tracking_error": 0.04693533725042907
+  "beta": 1.0399819616754462,
+  "tracking_error": 0.04693533725042906
  },
  "exposure": {
   "chosen": 1.0,
@@ -59,17 +59,17 @@
   "max": 1.0,
   "fully_invested": true,
   "p_bonus": 0.1096,
-  "beta": 1.0399819616754455,
+  "beta": 1.0399819616754462,
   "p_market_up": 0.27785,
-  "expected_return": -0.021776201684781355,
-  "return_q05": -0.07148325166691503,
+  "expected_return": -0.021776201684781348,
+  "return_q05": -0.07148325166691494,
   "return_q95": 0.02968622864061882
  },
  "active_es": {
-  "with_sleeve": 0.020097210147684726,
-  "replica_only": 0.020097210147684726,
+  "with_sleeve": 0.02009721014768472,
+  "replica_only": 0.02009721014768472,
   "limit": 0.03,
-  "target_book": 0.020097210147684726,
+  "target_book": 0.02009721014768472,
   "current_book": 0.0350598386835073
  },
  "orders": {
@@ -994,7 +994,7 @@
      "Target",
      "ES Student-t, fitted (nu 3.3 / 4.5)",
      "7.40%",
-     "722,676",
+     "722,677",
      "1.87%"
     ],
     [
