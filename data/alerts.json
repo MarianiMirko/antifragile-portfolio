@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:15:47.589169+00:00",
+ "generated_at": "2026-12-07T22:30:45.198754+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -28,13 +28,13 @@
   {
    "severity": "warning",
    "title": "Rebalance GOOGL: buy 682 shares",
-   "message": "GOOGL is 2.0% below its 7.8% target (orders under $10,000 are skipped). Proposed: buy 682 shares (about $196,252).",
+   "message": "GOOGL is 2.0% below its 7.8% target (orders under $10,000 are skipped). Proposed: buy 682 shares (about $196,259).",
    "ticker": "GOOGL"
   },
   {
    "severity": "warning",
    "title": "Rebalance AMZN: buy 669 shares",
-   "message": "AMZN is 1.7% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 669 shares (about $170,809).",
+   "message": "AMZN is 1.8% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 669 shares (about $170,802).",
    "ticker": "AMZN"
   },
   {
@@ -52,7 +52,7 @@
   {
    "severity": "warning",
    "title": "Rebalance TSLA: buy 207 shares",
-   "message": "TSLA is 0.8% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 207 shares (about $76,193).",
+   "message": "TSLA is 0.8% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 207 shares (about $76,192).",
    "ticker": "TSLA"
   },
   {
@@ -64,7 +64,7 @@
   {
    "severity": "warning",
    "title": "Rebalance MU: buy 109 shares",
-   "message": "MU is 0.8% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 109 shares (about $73,852).",
+   "message": "MU is 0.8% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 109 shares (about $73,846).",
    "ticker": "MU"
   },
   {
@@ -172,13 +172,13 @@
   {
    "severity": "warning",
    "title": "Rebalance TXN: buy 79 shares",
-   "message": "TXN is 0.2% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 79 shares (about $21,670).",
+   "message": "TXN is 0.2% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 79 shares (about $21,674).",
    "ticker": "TXN"
   },
   {
    "severity": "warning",
    "title": "Rebalance INTC: buy 382 shares",
-   "message": "INTC is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 382 shares (about $21,245).",
+   "message": "INTC is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 382 shares (about $21,243).",
    "ticker": "INTC"
   },
   {
@@ -189,8 +189,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance GE: buy 59 shares",
-   "message": "GE is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 59 shares (about $19,619).",
+   "title": "Rebalance GE: buy 58 shares",
+   "message": "GE is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 58 shares (about $19,288).",
    "ticker": "GE"
   },
   {
