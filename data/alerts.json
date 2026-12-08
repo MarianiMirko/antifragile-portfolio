@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:15:33.875445+00:00",
+ "generated_at": "2026-12-08T21:32:50.136107+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -58,7 +58,7 @@
   {
    "severity": "warning",
    "title": "Rebalance MU: buy 116 shares",
-   "message": "MU is 0.8% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 116 shares (about $77,140).",
+   "message": "MU is 0.8% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 116 shares (about $77,142).",
    "ticker": "MU"
   },
   {
@@ -70,7 +70,7 @@
   {
    "severity": "warning",
    "title": "Rebalance LLY: buy 49 shares",
-   "message": "LLY is 0.7% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 49 shares (about $69,781).",
+   "message": "LLY is 0.7% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 49 shares (about $69,741).",
    "ticker": "LLY"
   },
   {
@@ -214,13 +214,13 @@
   {
    "severity": "warning",
    "title": "Rebalance WFC: buy 237 shares",
-   "message": "WFC is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 237 shares (about $18,818).",
+   "message": "WFC is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 237 shares (about $18,820).",
    "ticker": "WFC"
   },
   {
    "severity": "warning",
    "title": "Rebalance MS: buy 107 shares",
-   "message": "MS is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 107 shares (about $18,030).",
+   "message": "MS is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 107 shares (about $18,023).",
    "ticker": "MS"
   },
   {
@@ -282,12 +282,6 @@
    "title": "Rebalance GILD: buy 67 shares",
    "message": "GILD is 0.1% below its 0.5% target (orders under $10,000 are skipped). Proposed: buy 67 shares (about $11,505).",
    "ticker": "GILD"
-  },
-  {
-   "severity": "warning",
-   "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,806,821; MarketWatch showed $9,737,167 at its last sync.",
-   "ticker": null
   }
  ],
  "rules": [
