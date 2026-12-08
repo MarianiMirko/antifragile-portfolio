@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T21:32:50.136107+00:00",
+ "generated_at": "2026-12-08T22:30:33.388766+00:00",
  "alerts": [
   {
    "severity": "breach",
    "title": "Active risk above its limit",
-   "message": "Active expected shortfall is 3.61%; the limit is 3%. Sell the positions that contribute most to it.",
+   "message": "Active expected shortfall is 3.52%; the limit is 3%. Sell the positions that contribute most to it.",
    "ticker": null
   },
   {
@@ -58,7 +58,7 @@
   {
    "severity": "warning",
    "title": "Rebalance MU: buy 116 shares",
-   "message": "MU is 0.8% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 116 shares (about $77,142).",
+   "message": "MU is 0.8% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 116 shares (about $77,140).",
    "ticker": "MU"
   },
   {
@@ -303,7 +303,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "3.61% (after rebalancing 2.04%)",
+   "current": "3.52% (after rebalancing 2.02%)",
    "status": "breach"
   },
   {
