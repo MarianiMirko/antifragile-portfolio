@@ -18,6 +18,10 @@
   "start_date": "2026-11-08",
   "end_date": "2026-12-17",
   "risk_free_rate": 0.04,
+  "risk_exclude": [
+    "ANT"
+  ],
+  "risk_exclude_note": "Left out of the risk figures and of the allocation model: listed on 19 Nov 2026, too little price history (decision of the portfolio manager, 8 Dec 2026).",
   "display_timezone": "Europe/Amsterdam",
   "marketwatch_game": "iim202627",
   "demo_mode": false,

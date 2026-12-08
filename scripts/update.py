@@ -532,10 +532,13 @@ def compute(cfg, rules, targets, holdings, txs, po, pc, daily, meta, out_dir, no
     ex = {"available": False}
     pos_risk, corr = [], None
     sim_df, scenarios = None, []
-    if daily is not None and held:
-        R = daily[held].pct_change().dropna(how="any")
+    excluded = {x.upper() for x in cfg.get("risk_exclude", [])}
+    risk_held = [t for t in held if t.upper() not in excluded]
+    risk_excluded = [t for t in held if t.upper() in excluded]
+    if daily is not None and risk_held:
+        R = daily[risk_held].pct_change().dropna(how="any")
         if len(R) >= 30:
-            w = np.array([book[t]["shares"] * float(pc[t].iloc[-1]) / nav for t in held])
+            w = np.array([book[t]["shares"] * float(pc[t].iloc[-1]) / nav for t in risk_held])
             sim = R.values @ w
             cov = R.cov().values
             var_p = float(w @ cov @ w)
@@ -549,7 +552,7 @@ def compute(cfg, rules, targets, holdings, txs, po, pc, daily, meta, out_dir, no
                 ex["beta"] = float(np.cov(sim, bser.fillna(0).values)[0, 1] / bser.var(ddof=1))
             sim_df = pd.DataFrame({"p": sim, "b": bser.values if bser is not None else np.nan}, index=R.index)
             mrc = cov @ w
-            for i, t in enumerate(held):
+            for i, t in enumerate(risk_held):
                 beta_i = None
                 if bser is not None and bser.notna().sum() > 30:
                     beta_i = float(np.cov(R[t].values, bser.fillna(0).values)[0, 1] / bser.var(ddof=1))
@@ -586,7 +589,7 @@ def compute(cfg, rules, targets, holdings, txs, po, pc, daily, meta, out_dir, no
                      "beta": realised_beta, "max_drawdown": max_dd, "sharpe": sharpe,
                      "rolling_vol_20d": [[d.strftime("%Y-%m-%d"), v] for d, v in rolling.items()],
                      "drawdown": [[int(k), v] for k, v in hdd.items()]},
-        "ex_ante": ex, "positions": pos_risk, "correlation": corr, "scenarios": scenarios,
+        "ex_ante": ex, "positions": pos_risk, "correlation": corr, "scenarios": scenarios, "excluded": risk_excluded,
     }
     write_json(out_dir / "risk.json", risk)
 

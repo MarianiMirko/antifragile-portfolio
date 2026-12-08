@@ -99,7 +99,9 @@ def write_holdings():
     if cash is None:
         cash = cfg.get("initial_capital", 0)
     cash = float(cash) - float(h.get("cash_borrowed") or 0)
-    lines = ["ticker,shares"] + [f"{p['ticker']},{float(p['shares']):g}" for p in h.get("positions", []) if float(p.get("shares") or 0)]
+    excluded = {x.upper() for x in cfg.get("risk_exclude", [])}       # names left out of the model (too little history)
+    lines = ["ticker,shares"] + [f"{p['ticker']},{float(p['shares']):g}" for p in h.get("positions", [])
+                                 if float(p.get("shares") or 0) and p["ticker"].upper() not in excluded]
     lines.append(f"CASH,{cash:.2f}")
     (MODEL / "input" / "holdings.csv").write_text("\n".join(lines) + "\n", encoding="utf-8")
     return h
