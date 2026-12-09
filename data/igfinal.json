@@ -1,19 +1,19 @@
 {
  "status": "ok",
  "message": null,
- "generated_at": "2026-12-09T00:54:20+00:00",
- "checked_at": "2026-12-09T00:54:20+00:00",
+ "generated_at": "2026-12-09T05:51:33+00:00",
+ "checked_at": "2026-12-09T05:51:33+00:00",
  "asof": "2026-12-08",
  "origin": "live Yahoo Finance prices, last date 2026-12-08 (copy saved as data/snapshots/prices_2026-12-08.csv)",
  "days_left": 7,
  "holdings_as_of": "2026-12-08T22:32:00+01:00",
  "has_positions": true,
  "standing": {
-  "net_worth": 9776876.793569641,
-  "fund_return": -0.0223123206430359,
+  "net_worth": 9776877.98473175,
+  "fund_return": -0.022312201526824893,
   "sp_return": -0.022252031984279608,
   "benchmark": 0.0,
-  "excess": -0.0223123206430359,
+  "excess": -0.022312201526824893,
   "sp_level": 7257.080078125,
   "sp_start_level": 7422.24,
   "vix": 0.21829999923706056
@@ -50,8 +50,8 @@
    "NVDA",
    "ORCL"
   ],
-  "beta": 1.039150505575764,
-  "tracking_error": 0.046914711531186815
+  "beta": 1.0391505197670188,
+  "tracking_error": 0.04691471607004807
  },
  "exposure": {
   "chosen": 1.0,
@@ -59,23 +59,23 @@
   "max": 1.0,
   "fully_invested": true,
   "p_bonus": 0.1533,
-  "beta": 1.039150505575764,
+  "beta": 1.0391505197670188,
   "p_market_up": 0.1757,
-  "expected_return": -0.021048088239851596,
-  "return_q05": -0.06485426203470741,
-  "return_q95": 0.02599688945809345
+  "expected_return": -0.02104797205420422,
+  "return_q05": -0.0648541777970032,
+  "return_q95": 0.025997022964468094
  },
  "active_es": {
-  "with_sleeve": 0.020173766942930764,
-  "replica_only": 0.020173766942930764,
+  "with_sleeve": 0.02017381383207644,
+  "replica_only": 0.02017381383207644,
   "limit": 0.03,
-  "target_book": 0.020173766942930764,
-  "current_book": 0.035226720001479375
+  "target_book": 0.02017381383207644,
+  "current_book": 0.035226699267745375
  },
  "orders": {
   "count": 44,
-  "turnover": 0.22278791540388504,
-  "cash_after": 144315.38873107918,
+  "turnover": 0.22278799054274612,
+  "cash_after": 144314.73309143074,
   "min_order_usd": 10000.0
  },
  "constraints_status": "BREACH",
@@ -737,11 +737,11 @@
     ],
     [
      "LRCX",
-     "188.96",
+     "188.97",
      "238",
      "369",
      "131",
-     "24,754",
+     "24,755",
      0.46,
      0.72,
      0.72,
@@ -973,14 +973,14 @@
      "Target",
      "  90% interval",
      "8.47% to 12.05%",
-     "827,923 to 1,178,146",
+     "827,923 to 1,178,147",
      "1.70% to 2.31%"
     ],
     [
      "Target",
      "ES historical, unconditional",
      "7.68%",
-     "750,622",
+     "750,623",
      "1.51%"
     ],
     [
@@ -1015,7 +1015,7 @@
      "Target",
      "Expectile",
      "3.75%",
-     "366,198",
+     "366,199",
      "0.79%"
     ],
     [
@@ -1029,7 +1029,7 @@
      "Current",
      "  90% interval",
      "6.00% to 8.80%",
-     "586,269 to 860,385",
+     "586,270 to 860,385",
      "2.79% to 4.21%"
     ],
     [
