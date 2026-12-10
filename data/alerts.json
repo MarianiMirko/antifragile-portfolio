@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T21:46:21.039930+00:00",
+ "generated_at": "2026-12-10T22:30:43.913405+00:00",
  "alerts": [
   {
    "severity": "breach",
    "title": "Active risk above its limit",
-   "message": "Active expected shortfall is 3.35%; the limit is 3%. Sell the positions that contribute most to it.",
+   "message": "Active expected shortfall is 3.62%; the limit is 3%. Sell the positions that contribute most to it.",
    "ticker": null
   },
   {
@@ -40,7 +40,7 @@
   {
    "severity": "warning",
    "title": "Rebalance AVGO: buy 356 shares",
-   "message": "AVGO is 1.2% below its 4.3% target (orders under $10,000 are skipped). Proposed: buy 356 shares (about $114,721).",
+   "message": "AVGO is 1.2% below its 4.3% target (orders under $10,000 are skipped). Proposed: buy 356 shares (about $114,710).",
    "ticker": "AVGO"
   },
   {
@@ -76,13 +76,13 @@
   {
    "severity": "warning",
    "title": "Rebalance MU: buy 89 shares",
-   "message": "MU is 0.7% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 89 shares (about $63,101).",
+   "message": "MU is 0.7% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 89 shares (about $63,097).",
    "ticker": "MU"
   },
   {
    "severity": "warning",
    "title": "Rebalance JNJ: buy 190 shares",
-   "message": "JNJ is 0.5% below its 1.7% target (orders under $10,000 are skipped). Proposed: buy 190 shares (about $48,853).",
+   "message": "JNJ is 0.5% below its 1.7% target (orders under $10,000 are skipped). Proposed: buy 190 shares (about $48,851).",
    "ticker": "JNJ"
   },
   {
@@ -147,8 +147,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance BAC: buy 535 shares",
-   "message": "BAC is 0.3% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 535 shares (about $24,233).",
+   "title": "Rebalance BAC: buy 534 shares",
+   "message": "BAC is 0.3% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 534 shares (about $24,188).",
    "ticker": "BAC"
   },
   {
@@ -286,7 +286,7 @@
   {
    "severity": "warning",
    "title": "Rebalance CRWD: buy 46 shares",
-   "message": "CRWD is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 46 shares (about $10,793).",
+   "message": "CRWD is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 46 shares (about $10,794).",
    "ticker": "CRWD"
   },
   {
@@ -315,7 +315,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "3.35% (after rebalancing 2.01%)",
+   "current": "3.62% (after rebalancing 1.98%)",
    "status": "breach"
   },
   {
