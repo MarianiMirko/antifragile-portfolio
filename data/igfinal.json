@@ -1,8 +1,8 @@
 {
  "status": "ok",
  "message": null,
- "generated_at": "2026-12-10T19:05:30+00:00",
- "checked_at": "2026-12-10T19:05:30+00:00",
+ "generated_at": "2026-12-10T19:20:25+00:00",
+ "checked_at": "2026-12-10T19:20:25+00:00",
  "asof": "2026-12-09",
  "origin": "live Yahoo Finance prices, last date 2026-12-09 (copy saved as data/snapshots/prices_2026-12-09.csv)",
  "days_left": 6,
@@ -50,8 +50,8 @@
    "NVDA",
    "ORCL"
   ],
-  "beta": 1.039301785302957,
-  "tracking_error": 0.046990217697441286
+  "beta": 1.0393017853029574,
+  "tracking_error": 0.04699021769744129
  },
  "exposure": {
   "chosen": 1.0,
@@ -59,9 +59,9 @@
   "max": 1.0,
   "fully_invested": true,
   "p_bonus": 0.09235,
-  "beta": 1.039301785302957,
+  "beta": 1.0393017853029574,
   "p_market_up": 0.1426,
-  "expected_return": -0.024077233910447166,
+  "expected_return": -0.024077233910447172,
   "return_q05": -0.06275028876233028,
   "return_q95": 0.016572592425572717
  },
