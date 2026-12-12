@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T22:30:39.764443+00:00",
+ "generated_at": "2026-12-12T01:11:46.856651+00:00",
  "alerts": [
   {
    "severity": "breach",
    "title": "Active risk above its limit",
-   "message": "Active expected shortfall is 3.43%; the limit is 3%. Sell the positions that contribute most to it.",
+   "message": "Active expected shortfall is 3.54%; the limit is 3%. Sell the positions that contribute most to it.",
    "ticker": null
   },
   {
@@ -15,8 +15,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance MSFT: buy 715 shares",
-   "message": "MSFT is 3.3% below its 9.6% target (orders under $10,000 are skipped). Proposed: buy 715 shares (about $314,421).",
+   "title": "Rebalance MSFT: buy 714 shares",
+   "message": "MSFT is 3.3% below its 9.6% target (orders under $10,000 are skipped). Proposed: buy 714 shares (about $314,003).",
    "ticker": "MSFT"
   },
   {
@@ -40,13 +40,13 @@
   {
    "severity": "warning",
    "title": "Rebalance AMD: buy 207 shares",
-   "message": "AMD is 0.9% below its 2.4% target (orders under $10,000 are skipped). Proposed: buy 207 shares (about $86,919).",
+   "message": "AMD is 0.9% below its 2.4% target (orders under $10,000 are skipped). Proposed: buy 207 shares (about $86,832).",
    "ticker": "AMD"
   },
   {
    "severity": "warning",
    "title": "Rebalance AVGO: buy 243 shares",
-   "message": "AVGO is 0.9% below its 4.3% target (orders under $10,000 are skipped). Proposed: buy 243 shares (about $85,261).",
+   "message": "AVGO is 0.9% below its 4.3% target (orders under $10,000 are skipped). Proposed: buy 243 shares (about $85,244).",
    "ticker": "AVGO"
   },
   {
@@ -58,7 +58,7 @@
   {
    "severity": "warning",
    "title": "Rebalance LLY: buy 51 shares",
-   "message": "LLY is 0.7% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 51 shares (about $70,105).",
+   "message": "LLY is 0.7% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 51 shares (about $70,086).",
    "ticker": "LLY"
   },
   {
@@ -70,7 +70,7 @@
   {
    "severity": "warning",
    "title": "Rebalance META: buy 76 shares",
-   "message": "META is 0.6% below its 3.4% target (orders under $10,000 are skipped). Proposed: buy 76 shares (about $52,250).",
+   "message": "META is 0.6% below its 3.4% target (orders under $10,000 are skipped). Proposed: buy 76 shares (about $52,248).",
    "ticker": "META"
   },
   {
@@ -130,7 +130,7 @@
   {
    "severity": "warning",
    "title": "Rebalance MA: buy 41 shares",
-   "message": "MA is 0.3% below its 1.3% target (orders under $10,000 are skipped). Proposed: buy 41 shares (about $27,119).",
+   "message": "MA is 0.3% below its 1.3% target (orders under $10,000 are skipped). Proposed: buy 41 shares (about $27,115).",
    "ticker": "MA"
   },
   {
@@ -274,7 +274,7 @@
   {
    "severity": "warning",
    "title": "Rebalance RTX: buy 58 shares",
-   "message": "RTX is 0.1% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 58 shares (about $11,954).",
+   "message": "RTX is 0.1% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 58 shares (about $11,953).",
    "ticker": "RTX"
   },
   {
@@ -294,12 +294,6 @@
    "title": "Rebalance C: buy 97 shares",
    "message": "C is 0.1% below its 0.5% target (orders under $10,000 are skipped). Proposed: buy 97 shares (about $10,446).",
    "ticker": "C"
-  },
-  {
-   "severity": "warning",
-   "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,525,176; MarketWatch showed $9,601,503 at its last sync.",
-   "ticker": null
   }
  ],
  "rules": [
@@ -321,7 +315,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "3.43% (after rebalancing 1.94%)",
+   "current": "3.54% (after rebalancing 1.96%)",
    "status": "breach"
   },
   {
