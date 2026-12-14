@@ -744,7 +744,7 @@
    "ticker": "MU",
    "weight": 0.016917,
    "vol": 0.890945,
-   "beta": 3.432759,
+   "beta": 3.432758,
    "risk_contribution": 0.064598
   },
   {
@@ -820,8 +820,8 @@
   {
    "ticker": "LLY",
    "weight": 0.02092,
-   "vol": 0.352693,
-   "beta": 0.305615,
+   "vol": 0.352694,
+   "beta": 0.305616,
    "risk_contribution": 0.012273
   },
   {
@@ -876,7 +876,7 @@
   {
    "ticker": "V",
    "weight": 0.013969,
-   "vol": 0.233383,
+   "vol": 0.233384,
    "beta": 0.331346,
    "risk_contribution": 0.00822
   },
@@ -891,7 +891,7 @@
    "ticker": "MS",
    "weight": 0.003712,
    "vol": 0.30334,
-   "beta": 1.388967,
+   "beta": 1.388968,
    "risk_contribution": 0.006433
   },
   {
@@ -905,7 +905,7 @@
    "ticker": "IBM",
    "weight": 0.004975,
    "vol": 0.498758,
-   "beta": 0.766977,
+   "beta": 0.766978,
    "risk_contribution": 0.005819
   },
   {
@@ -919,21 +919,21 @@
    "ticker": "BAC",
    "weight": 0.005663,
    "vol": 0.226172,
-   "beta": 0.727742,
+   "beta": 0.727741,
    "risk_contribution": 0.00549
   },
   {
    "ticker": "HD",
    "weight": 0.006684,
    "vol": 0.269121,
-   "beta": 0.553299,
+   "beta": 0.5533,
    "risk_contribution": 0.004863
   },
   {
    "ticker": "TMO",
    "weight": 0.004792,
    "vol": 0.306276,
-   "beta": 0.664514,
+   "beta": 0.664515,
    "risk_contribution": 0.003986
   },
   {
@@ -961,7 +961,7 @@
    "ticker": "UNH",
    "weight": 0.005883,
    "vol": 0.364588,
-   "beta": 0.306567,
+   "beta": 0.306566,
    "risk_contribution": 0.002646
   },
   {
@@ -982,7 +982,7 @@
    "ticker": "RTX",
    "weight": 0.005366,
    "vol": 0.256861,
-   "beta": 0.327773,
+   "beta": 0.327772,
    "risk_contribution": 0.00226
   },
   {
@@ -1052,7 +1052,7 @@
    "ticker": "XOM",
    "weight": 0.012106,
    "vol": 0.277983,
-   "beta": -0.471143,
+   "beta": -0.471142,
    "risk_contribution": -0.007975
   }
  ],
@@ -3721,7 +3721,7 @@
    "benchmark_return": -0.33925,
    "benchmark_is_approximate": false,
    "fund_return": -0.235046,
-   "fund_usd": -2238788.153115,
+   "fund_usd": -2238788.483023,
    "estimated_positions": 2,
    "positions": [
     {
@@ -3738,7 +3738,7 @@
     },
     {
      "ticker": "MSFT",
-     "return": -0.273921,
+     "return": -0.273922,
      "impact": -0.01734,
      "estimated": false
     },
@@ -3870,7 +3870,7 @@
     },
     {
      "ticker": "CSCO",
-     "return": -0.252538,
+     "return": -0.252539,
      "impact": -0.002425,
      "estimated": false
     },
@@ -4020,7 +4020,7 @@
     },
     {
      "ticker": "GILD",
-     "return": 0.088139,
+     "return": 0.08814,
      "impact": 0.000351,
      "estimated": false
     }
@@ -4034,7 +4034,7 @@
    "benchmark_return": -0.254251,
    "benchmark_is_approximate": false,
    "fund_return": -0.181694,
-   "fund_usd": -1730615.617927,
+   "fund_usd": -1730615.695845,
    "estimated_positions": 1,
    "positions": [
     {
@@ -4183,7 +4183,7 @@
     },
     {
      "ticker": "COST",
-     "return": -0.173026,
+     "return": -0.173027,
      "impact": -0.001523,
      "estimated": false
     },
@@ -4243,13 +4243,13 @@
     },
     {
      "ticker": "WFC",
-     "return": -0.187937,
+     "return": -0.187938,
      "impact": -0.000831,
      "estimated": false
     },
     {
      "ticker": "MS",
-     "return": -0.216151,
+     "return": -0.21615,
      "impact": -0.000802,
      "estimated": false
     },
@@ -4315,7 +4315,7 @@
     },
     {
      "ticker": "MRK",
-     "return": 0.206092,
+     "return": 0.206093,
      "impact": 0.001364,
      "estimated": false
     },
@@ -4347,7 +4347,7 @@
    "benchmark_return": -0.189022,
    "benchmark_is_approximate": false,
    "fund_return": -0.142365,
-   "fund_usd": -1356012.574418,
+   "fund_usd": -1356012.591322,
    "estimated_positions": 0,
    "positions": [
     {
@@ -4454,7 +4454,7 @@
     },
     {
      "ticker": "MA",
-     "return": -0.155814,
+     "return": -0.155813,
      "impact": -0.00159,
      "estimated": false
     },
@@ -4508,7 +4508,7 @@
     },
     {
      "ticker": "AMAT",
-     "return": -0.257399,
+     "return": -0.2574,
      "impact": -0.001257,
      "estimated": false
     },
