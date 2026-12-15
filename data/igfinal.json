@@ -1,8 +1,8 @@
 {
  "status": "ok",
  "message": null,
- "generated_at": "2026-12-15T17:05:30+00:00",
- "checked_at": "2026-12-15T17:05:30+00:00",
+ "generated_at": "2026-12-15T17:20:31+00:00",
+ "checked_at": "2026-12-15T17:20:31+00:00",
  "asof": "2026-12-14",
  "origin": "live Yahoo Finance prices, last date 2026-12-14 (copy saved as data/snapshots/prices_2026-12-14.csv)",
  "days_left": 3,
@@ -51,7 +51,7 @@
    "ORCL"
   ],
   "beta": 1.0377683978650494,
-  "tracking_error": 0.04689470715032898
+  "tracking_error": 0.04689470715032897
  },
  "exposure": {
   "chosen": 1.0,
@@ -61,16 +61,16 @@
   "p_bonus": 0.0127,
   "beta": 1.0377683978650494,
   "p_market_up": 0.0065,
-  "expected_return": -0.04852117362113335,
+  "expected_return": -0.04852117362113334,
   "return_q05": -0.07930709634148336,
   "return_q95": -0.0176428019152981
  },
  "active_es": {
-  "with_sleeve": 0.01879345100355925,
-  "replica_only": 0.01879345100355925,
+  "with_sleeve": 0.018793451003559246,
+  "replica_only": 0.018793451003559246,
   "limit": 0.03,
-  "target_book": 0.01879345100355925,
-  "current_book": 0.033971369692930374
+  "target_book": 0.018793451003559246,
+  "current_book": 0.03397136969293039
  },
  "orders": {
   "count": 46,
