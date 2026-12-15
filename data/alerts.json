@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:30:29.657190+00:00",
+ "generated_at": "2026-12-15T08:05:29.561449+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -294,12 +294,6 @@
    "title": "Rebalance C: buy 98 shares",
    "message": "C is 0.1% below its 0.5% target (orders under $10,000 are skipped). Proposed: buy 98 shares (about $10,417).",
    "ticker": "C"
-  },
-  {
-   "severity": "warning",
-   "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,418,611; MarketWatch showed $9,531,047 at its last sync.",
-   "ticker": null
   }
  ],
  "rules": [
