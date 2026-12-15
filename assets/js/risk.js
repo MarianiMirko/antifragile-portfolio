@@ -82,7 +82,7 @@
       const el = document.getElementById("stress-result");
       el.className = "stress-result " + App.sign(tot);
       el.textContent = `${App.usdSigned(tot * nav)} (${App.pctSigned(tot)})`;
-      document.getElementById("stress-sub").textContent = `Estimated change in the fund value. Cash, ${pct(1 - sp.reduce((a, p) => a + p.weight, 0), 1)} of the fund, does not move.`;
+      document.getElementById("stress-sub").textContent = `Estimated change in the fund value. Cash and short reserve, ${pct(1 - sp.reduce((a, p) => a + p.weight, 0), 1)} of the fund, does not move.`;
       rows.sort((a, b) => Math.abs(b.impact) - Math.abs(a.impact));
       const max = Math.max(...rows.map((r) => Math.abs(r.impact)), 1e-9);
       document.getElementById("stress-bars").innerHTML = rows.slice(0, 8).map((r) => `<li class="bar-row" style="grid-template-columns:4em minmax(40px,1fr) 7em"><span class="bar-name">${esc(r.name)}</span>

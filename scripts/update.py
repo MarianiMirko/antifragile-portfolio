@@ -141,7 +141,7 @@ def reconcile_cash(txs, holdings, capital):
     if mw_pos != ours or to_utc(holdings.get("as_of")) < txs[-1]["ts"]:
         print("cash not reconciled: MarketWatch positions differ from the trade log", file=sys.stderr)
         return txs
-    gap = cash - float(mw_cash)
+    gap = cash - short_reserve(book) - float(mw_cash)   # MarketWatch keeps short proceeds out of its cash
     if abs(gap) > 50 * len(txs):                  # far more than commissions and rounding: leave it visible
         print(f"cash not reconciled: gap {gap:,.2f} too large", file=sys.stderr)
         return txs
@@ -168,6 +168,12 @@ def replay_book(txs, capital):
             b["shares"], b["avg_cost"] = 0.0, 0.0
         cash -= d * p + t["fee"]
     return book, cash
+
+
+def short_reserve(book):
+    """Money received from open short sales. MarketWatch holds it as 'Short Reserve' to buy the shares back:
+    it is part of the fund value but not free cash."""
+    return sum(-b["shares"] * b["avg_cost"] for b in book.values() if b["shares"] < 0)
 
 
 def position_series(txs, grid, tickers, capital):
@@ -497,7 +503,9 @@ def compute(cfg, rules, targets, holdings, txs, po, pc, daily, meta, out_dir, no
         })
     positions.sort(key=lambda p: -p["value"])
     invested = sum(p["value"] for p in positions)
-    cash_now = nav - invested
+    reserve = short_reserve(book)
+    reserve_w = reserve / nav
+    cash_now = nav - invested - reserve           # free cash, as MarketWatch's "Cash Remaining"
     cash_w = cash_now / nav
     closed = [{"ticker": t, "name": meta.get(t, {}).get("name", t), "realized": b["realized"],
                "contribution": b["realized"] / capital} for t, b in book.items() if b["shares"] == 0 and b["realized"] != 0]
@@ -505,6 +513,7 @@ def compute(cfg, rules, targets, holdings, txs, po, pc, daily, meta, out_dir, no
     unreal_total = sum(p["unrealized"] for p in positions)
     write_json(out_dir / "positions.json", {
         "as_of": as_of, "nav": nav, "cash": cash_now, "cash_weight": cash_w, "invested": invested,
+        "short_reserve": reserve, "short_reserve_weight": reserve_w,
         "unrealized_total": unreal_total, "realized_total": realized_total,
         "positions": positions, "closed": closed,
         "transactions": [{"date": t["ts"], "ticker": t["ticker"], "side": t["side"], "shares": t["shares"],
@@ -518,7 +527,8 @@ def compute(cfg, rules, targets, holdings, txs, po, pc, daily, meta, out_dir, no
             k = key(p)
             agg[k] = agg.get(k, 0.0) + p["weight"]
         rows_ = sorted(({"name": k, "weight": v} for k, v in agg.items()), key=lambda r: -r["weight"])
-        return rows_ + [{"name": cash_label, "weight": cash_w, "is_cash": True}]
+        extra = [{"name": "Short reserve", "weight": reserve_w, "is_cash": True}] if reserve > 0 else []
+        return rows_ + [{"name": cash_label, "weight": cash_w, "is_cash": True}] + extra
 
     exposures = {
         "sector": bucket(lambda p: p["sector"]),
@@ -834,6 +844,7 @@ def compute(cfg, rules, targets, holdings, txs, po, pc, daily, meta, out_dir, no
     write_json(out_dir / "summary.json", {
         "generated_at": now, "as_of": as_of, "status": status, "price_source": price_source, "demo": demo,
         "initial_capital": capital, "nav": nav, "cash": cash_now, "cash_weight": cash_w, "invested": invested,
+        "short_reserve": reserve, "short_reserve_weight": reserve_w,
         "n_positions": n_pos, "day_change": nav - prev_nav, "day_change_pct": nav / prev_nav - 1,
         "total_change": nav - capital, "total_return": total_return,
         "benchmark": {"ticker": bench, "name": cfg["benchmark"].get("name", bench), "return": bench_return},

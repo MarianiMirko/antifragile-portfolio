@@ -14,8 +14,9 @@
   const stat = (label, value, sub = "", cls = "") => `<div class="stat"><dt>${label}</dt><dd class="${cls}">${value}${sub ? `<small>${sub}</small>` : ""}</dd></div>`;
   document.getElementById("totals").innerHTML = [
     stat("Fund value", usd(pos.nav), `started with ${usd(s.initial_capital)}`),
-    stat("Invested", usd(pos.invested), `${pct(1 - pos.cash_weight, 1)} of the fund`),
+    stat("Invested", usd(pos.invested), `${pct(pos.invested / pos.nav, 1)} of the fund`),
     stat("Cash", usd(pos.cash), `${pct(pos.cash_weight, 1)} of the fund`),
+    ...(pos.short_reserve > 0 ? [stat("Short reserve", usd(pos.short_reserve), `${pct(pos.short_reserve_weight, 1)}, held to buy back short shares`)] : []),
     stat("Unrealised P&amp;L", usdSigned(pos.unrealized_total), "on open positions", sign(pos.unrealized_total)),
     stat("Realised P&amp;L", usdSigned(pos.realized_total), "on closed trades", sign(pos.realized_total)),
   ].join("");
@@ -39,11 +40,13 @@
       <td data-v="${p.contribution}" class="${sign(p.contribution)}">${pctSigned(p.contribution)}</td></tr>`).join("");
     const day = pos.positions.reduce((a, p) => a + p.day_pnl, 0), contr = pos.positions.reduce((a, p) => a + p.contribution, 0);
     document.querySelector("#positions tfoot").innerHTML = `<tr><td class="l" colspan="5">Open positions</td>
-      <td>${usd(pos.invested)}</td><td>${pct(1 - pos.cash_weight, 1)}</td>
+      <td>${usd(pos.invested)}</td><td>${pct(pos.invested / pos.nav, 1)}</td>
       <td class="${sign(pos.unrealized_total)}">${usdSigned(pos.unrealized_total)}</td>
       <td class="${sign(day)}">${usdSigned(day)}</td><td class="${sign(contr)}">${pctSigned(contr)}</td></tr>
       <tr><td class="l" colspan="5" style="border-top:0;font-weight:400">Cash</td><td style="border-top:0;font-weight:400">${usd(pos.cash)}</td>
-      <td style="border-top:0;font-weight:400">${pct(pos.cash_weight, 1)}</td><td colspan="3" style="border-top:0"></td></tr>`;
+      <td style="border-top:0;font-weight:400">${pct(pos.cash_weight, 1)}</td><td colspan="3" style="border-top:0"></td></tr>${pos.short_reserve > 0 ? `
+      <tr><td class="l" colspan="5" style="border-top:0;font-weight:400">Short reserve</td><td style="border-top:0;font-weight:400">${usd(pos.short_reserve)}</td>
+      <td style="border-top:0;font-weight:400">${pct(pos.short_reserve_weight, 1)}</td><td colspan="3" style="border-top:0"></td></tr>` : ""}`;
     App.sortable(document.getElementById("positions"));
   }
 
