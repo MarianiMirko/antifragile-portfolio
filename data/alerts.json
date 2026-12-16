@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T22:30:42.632190+00:00",
+ "generated_at": "2026-12-16T01:22:36.754832+00:00",
  "alerts": [
   {
    "severity": "breach",
    "title": "Active risk above its limit",
-   "message": "Active expected shortfall is 3.35%; the limit is 3%. Sell the positions that contribute most to it.",
+   "message": "Active expected shortfall is 3.80%; the limit is 3%. Sell the positions that contribute most to it.",
    "ticker": null
   },
   {
@@ -148,7 +148,7 @@
   {
    "severity": "warning",
    "title": "Rebalance AMAT: buy 88 shares",
-   "message": "AMAT is 0.3% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 88 shares (about $25,529).",
+   "message": "AMAT is 0.3% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 88 shares (about $25,528).",
    "ticker": "AMAT"
   },
   {
@@ -288,12 +288,6 @@
    "title": "Rebalance C: buy 97 shares",
    "message": "C is 0.1% below its 0.5% target (orders under $10,000 are skipped). Proposed: buy 97 shares (about $10,118).",
    "ticker": "C"
-  },
-  {
-   "severity": "warning",
-   "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,230,007; MarketWatch showed $9,420,170 at its last sync.",
-   "ticker": null
   }
  ],
  "rules": [
@@ -315,7 +309,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "3.35% (after rebalancing 1.84%)",
+   "current": "3.80% (after rebalancing 2.51%)",
    "status": "breach"
   },
   {
