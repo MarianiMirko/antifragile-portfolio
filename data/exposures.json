@@ -2,104 +2,104 @@
  "sector": [
   {
    "name": "Financial Services",
-   "weight": 0.165354
+   "weight": 0.165897
   },
   {
    "name": "Communication Services",
-   "weight": 0.089293
+   "weight": 0.090035
   },
   {
    "name": "Consumer Cyclical",
-   "weight": 0.077108
+   "weight": 0.076994
   },
   {
    "name": "Healthcare",
-   "weight": 0.069637
+   "weight": 0.069162
   },
   {
    "name": "Consumer Defensive",
-   "weight": 0.039942
-  },
-  {
-   "name": "Technology",
-   "weight": 0.022564
+   "weight": 0.039918
   },
   {
    "name": "Industrials",
-   "weight": 0.020795
+   "weight": 0.021209
   },
   {
    "name": "Energy",
-   "weight": 0.019459
+   "weight": 0.019656
+  },
+  {
+   "name": "Technology",
+   "weight": 0.017804
   },
   {
    "name": "Basic Materials",
-   "weight": 0.00444
+   "weight": 0.004441
   },
   {
    "name": "Cash",
-   "weight": 0.251543,
+   "weight": 0.253322,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.239865,
+   "weight": 0.241562,
    "is_cash": true
   }
  ],
  "country": [
   {
    "name": "United States",
-   "weight": 0.504152
+   "weight": 0.500676
   },
   {
    "name": "Ireland",
-   "weight": 0.00444
+   "weight": 0.004441
   },
   {
    "name": "Cash",
-   "weight": 0.251543,
+   "weight": 0.253322,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.239865,
+   "weight": 0.241562,
    "is_cash": true
   }
  ],
  "region": [
   {
    "name": "North America",
-   "weight": 0.504152
+   "weight": 0.500676
   },
   {
    "name": "Europe",
-   "weight": 0.00444
+   "weight": 0.004441
   },
   {
    "name": "Cash",
-   "weight": 0.251543,
+   "weight": 0.253322,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.239865,
+   "weight": 0.241562,
    "is_cash": true
   }
  ],
  "asset_class": [
   {
    "name": "Equity",
-   "weight": 0.508592
+   "weight": 0.505116
   },
   {
    "name": "Cash",
-   "weight": 0.251543,
+   "weight": 0.253322,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.239865,
+   "weight": 0.241562,
    "is_cash": true
   }
  ]
