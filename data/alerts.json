@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:15:42.382481+00:00",
+ "generated_at": "2026-12-16T21:36:48.969975+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -21,8 +21,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance AAPL: buy 953 shares",
-   "message": "AAPL is 3.4% below its 12.8% target (orders under $10,000 are skipped). Proposed: buy 953 shares (about $311,145).",
+   "title": "Rebalance AAPL: buy 952 shares",
+   "message": "AAPL is 3.4% below its 12.8% target (orders under $10,000 are skipped). Proposed: buy 952 shares (about $310,818).",
    "ticker": "AAPL"
   },
   {
@@ -57,8 +57,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance AVGO: buy 183 shares",
-   "message": "AVGO is 0.7% below its 4.3% target (orders under $10,000 are skipped). Proposed: buy 183 shares (about $65,831).",
+   "title": "Rebalance AVGO: buy 182 shares",
+   "message": "AVGO is 0.7% below its 4.3% target (orders under $10,000 are skipped). Proposed: buy 182 shares (about $65,471).",
    "ticker": "AVGO"
   },
   {
@@ -69,8 +69,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance XOM: buy 335 shares",
-   "message": "XOM is 0.5% below its 1.7% target (orders under $10,000 are skipped). Proposed: buy 335 shares (about $49,211).",
+   "title": "Rebalance XOM: buy 336 shares",
+   "message": "XOM is 0.5% below its 1.7% target (orders under $10,000 are skipped). Proposed: buy 336 shares (about $49,305).",
    "ticker": "XOM"
   },
   {
@@ -117,8 +117,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance CVX: buy 150 shares",
-   "message": "CVX is 0.3% below its 1.1% target (orders under $10,000 are skipped). Proposed: buy 150 shares (about $28,921).",
+   "title": "Rebalance CVX: buy 151 shares",
+   "message": "CVX is 0.3% below its 1.1% target (orders under $10,000 are skipped). Proposed: buy 151 shares (about $29,084).",
    "ticker": "CVX"
   },
   {
@@ -154,7 +154,7 @@
   {
    "severity": "warning",
    "title": "Rebalance MRK: buy 167 shares",
-   "message": "MRK is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 167 shares (about $22,423).",
+   "message": "MRK is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 167 shares (about $22,408).",
    "ticker": "MRK"
   },
   {
