@@ -2,11 +2,11 @@
  "sector": [
   {
    "name": "Financial Services",
-   "weight": 0.170139
+   "weight": 0.169802
   },
   {
    "name": "Communication Services",
-   "weight": 0.094616
+   "weight": 0.094725
   },
   {
    "name": "Consumer Cyclical",
@@ -14,92 +14,92 @@
   },
   {
    "name": "Healthcare",
-   "weight": 0.06899
+   "weight": 0.068967
   },
   {
    "name": "Consumer Defensive",
-   "weight": 0.039992
+   "weight": 0.03994
   },
   {
    "name": "Industrials",
-   "weight": 0.021605
+   "weight": 0.021681
   },
   {
    "name": "Energy",
-   "weight": 0.020032
+   "weight": 0.020008
   },
   {
    "name": "Technology",
-   "weight": 0.012868
+   "weight": 0.014907
   },
   {
    "name": "Basic Materials",
-   "weight": 0.004458
+   "weight": 0.004454
   },
   {
    "name": "Cash",
-   "weight": 0.2493,
+   "weight": 0.248387,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.237748,
+   "weight": 0.236877,
    "is_cash": true
   }
  ],
  "country": [
   {
    "name": "United States",
-   "weight": 0.508494
+   "weight": 0.510282
   },
   {
    "name": "Ireland",
-   "weight": 0.004458
+   "weight": 0.004454
   },
   {
    "name": "Cash",
-   "weight": 0.2493,
+   "weight": 0.248387,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.237748,
+   "weight": 0.236877,
    "is_cash": true
   }
  ],
  "region": [
   {
    "name": "North America",
-   "weight": 0.508494
+   "weight": 0.510282
   },
   {
    "name": "Europe",
-   "weight": 0.004458
+   "weight": 0.004454
   },
   {
    "name": "Cash",
-   "weight": 0.2493,
+   "weight": 0.248387,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.237748,
+   "weight": 0.236877,
    "is_cash": true
   }
  ],
  "asset_class": [
   {
    "name": "Equity",
-   "weight": 0.512952
+   "weight": 0.514736
   },
   {
    "name": "Cash",
-   "weight": 0.2493,
+   "weight": 0.248387,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.237748,
+   "weight": 0.236877,
    "is_cash": true
   }
  ]
