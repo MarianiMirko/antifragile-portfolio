@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T21:15:43.510418+00:00",
+ "generated_at": "2026-12-18T22:30:40.314233+00:00",
  "alerts": [
   {
    "severity": "breach",
    "title": "Active risk above its limit",
-   "message": "Active expected shortfall is 3.15%; the limit is 3%. Sell the positions that contribute most to it.",
+   "message": "Active expected shortfall is 3.11%; the limit is 3%. Sell the positions that contribute most to it.",
    "ticker": null
   },
   {
@@ -34,13 +34,13 @@
   {
    "severity": "warning",
    "title": "Rebalance AMZN: buy 432 shares",
-   "message": "AMZN is 1.2% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 432 shares (about $114,355).",
+   "message": "AMZN is 1.2% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 432 shares (about $114,337).",
    "ticker": "AMZN"
   },
   {
    "severity": "warning",
    "title": "Rebalance BRK.B: sell 134 shares",
-   "message": "BRK.B is 0.8% above its 10.0% target (orders under $10,000 are skipped). Proposed: sell 134 shares (about $77,302).",
+   "message": "BRK.B is 0.8% above its 10.0% target (orders under $10,000 are skipped). Proposed: sell 134 shares (about $77,307).",
    "ticker": "BRK.B"
   },
   {
@@ -64,7 +64,7 @@
   {
    "severity": "warning",
    "title": "Rebalance TSLA: buy 117 shares",
-   "message": "TSLA is 0.5% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 117 shares (about $46,020).",
+   "message": "TSLA is 0.5% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 117 shares (about $46,031).",
    "ticker": "TSLA"
   },
   {
@@ -142,7 +142,7 @@
   {
    "severity": "warning",
    "title": "Rebalance MRK: buy 152 shares",
-   "message": "MRK is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 152 shares (about $20,675).",
+   "message": "MRK is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 152 shares (about $20,692).",
    "ticker": "MRK"
   },
   {
@@ -208,7 +208,7 @@
   {
    "severity": "warning",
    "title": "Rebalance MS: buy 86 shares",
-   "message": "MS is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 86 shares (about $14,464).",
+   "message": "MS is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 86 shares (about $14,465).",
    "ticker": "MS"
   },
   {
@@ -268,7 +268,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,163,536; MarketWatch showed $9,372,756 at its last sync.",
+   "message": "We compute $9,163,631; MarketWatch showed $9,372,756 at its last sync.",
    "ticker": null
   }
  ],
@@ -291,7 +291,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "3.15% (after rebalancing 1.74%)",
+   "current": "3.11% (after rebalancing 1.70%)",
    "status": "breach"
   },
   {
