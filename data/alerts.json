@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T00:33:40.628992+00:00",
+ "generated_at": "2026-12-19T01:28:30.441760+00:00",
  "alerts": [
   {
    "severity": "breach",
    "title": "Active risk above its limit",
-   "message": "Active expected shortfall is 3.11%; the limit is 3%. Sell the positions that contribute most to it.",
+   "message": "Active expected shortfall is 3.82%; the limit is 3%. Sell the positions that contribute most to it.",
    "ticker": null
   },
   {
@@ -34,7 +34,7 @@
   {
    "severity": "warning",
    "title": "Rebalance AMZN: buy 432 shares",
-   "message": "AMZN is 1.2% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 432 shares (about $114,355).",
+   "message": "AMZN is 1.2% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 432 shares (about $114,337).",
    "ticker": "AMZN"
   },
   {
@@ -64,7 +64,7 @@
   {
    "severity": "warning",
    "title": "Rebalance TSLA: buy 117 shares",
-   "message": "TSLA is 0.5% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 117 shares (about $46,020).",
+   "message": "TSLA is 0.5% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 117 shares (about $46,031).",
    "ticker": "TSLA"
   },
   {
@@ -268,7 +268,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,163,654; MarketWatch showed $9,372,756 at its last sync.",
+   "message": "We compute $9,163,631; MarketWatch showed $9,372,756 at its last sync.",
    "ticker": null
   }
  ],
@@ -291,7 +291,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "3.11% (after rebalancing 1.70%)",
+   "current": "3.82% (after rebalancing 2.80%)",
    "status": "breach"
   },
   {
