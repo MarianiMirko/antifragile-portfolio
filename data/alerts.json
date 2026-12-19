@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:59:24.761860+00:00",
+ "generated_at": "2026-12-19T00:33:40.628992+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -34,7 +34,7 @@
   {
    "severity": "warning",
    "title": "Rebalance AMZN: buy 432 shares",
-   "message": "AMZN is 1.2% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 432 shares (about $114,337).",
+   "message": "AMZN is 1.2% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 432 shares (about $114,355).",
    "ticker": "AMZN"
   },
   {
@@ -64,7 +64,7 @@
   {
    "severity": "warning",
    "title": "Rebalance TSLA: buy 117 shares",
-   "message": "TSLA is 0.5% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 117 shares (about $46,031).",
+   "message": "TSLA is 0.5% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 117 shares (about $46,020).",
    "ticker": "TSLA"
   },
   {
@@ -268,7 +268,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,163,631; MarketWatch showed $9,372,756 at its last sync.",
+   "message": "We compute $9,163,654; MarketWatch showed $9,372,756 at its last sync.",
    "ticker": null
   }
  ],
