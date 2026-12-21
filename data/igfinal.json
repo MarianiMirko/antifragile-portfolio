@@ -1,8 +1,8 @@
 {
  "status": "ok",
  "message": null,
- "generated_at": "2026-12-21T20:35:33+00:00",
- "checked_at": "2026-12-21T20:35:33+00:00",
+ "generated_at": "2026-12-21T20:50:36+00:00",
+ "checked_at": "2026-12-21T20:50:36+00:00",
  "asof": "2026-12-18",
  "origin": "live Yahoo Finance prices, last date 2026-12-18 (copy saved as data/snapshots/prices_2026-12-18.csv)",
  "days_left": 0,
@@ -50,7 +50,7 @@
    "NVDA",
    "ORCL"
   ],
-  "beta": 1.0354268222953857,
+  "beta": 1.035426822295385,
   "tracking_error": 0.04633566583822565
  },
  "exposure": {
@@ -70,7 +70,7 @@
   "replica_only": 0.01697460153265769,
   "limit": 0.03,
   "target_book": 0.01697460153265769,
-  "current_book": 0.03110876985741828
+  "current_book": 0.031108769857418273
  },
  "orders": {
   "count": 44,
@@ -1050,7 +1050,7 @@
      "Current",
      "ES Student-t, fitted (nu 3.2 / 5.9)",
      "5.78%",
-     "568,981",
+     "568,982",
      "1.89%"
     ],
     [
