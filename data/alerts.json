@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T21:15:50.583312+00:00",
+ "generated_at": "2026-12-22T22:30:42.590658+00:00",
  "alerts": [
   {
    "severity": "breach",
    "title": "Active risk above its limit",
-   "message": "Active expected shortfall is 3.03%; the limit is 3%. Sell the positions that contribute most to it.",
+   "message": "Active expected shortfall is 3.06%; the limit is 3%. Sell the positions that contribute most to it.",
    "ticker": null
   },
   {
@@ -280,7 +280,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,548,062; MarketWatch showed $9,372,756 at its last sync.",
+   "message": "We compute $9,548,068; MarketWatch showed $9,372,756 at its last sync.",
    "ticker": null
   }
  ],
@@ -303,7 +303,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "3.03% (after rebalancing 1.68%)",
+   "current": "3.06% (after rebalancing 1.68%)",
    "status": "breach"
   },
   {
