@@ -2,104 +2,104 @@
  "sector": [
   {
    "name": "Financial Services",
-   "weight": 0.169011
+   "weight": 0.169072
   },
   {
    "name": "Communication Services",
-   "weight": 0.095624
+   "weight": 0.095809
   },
   {
    "name": "Consumer Cyclical",
-   "weight": 0.080035
+   "weight": 0.080233
   },
   {
    "name": "Healthcare",
-   "weight": 0.068373
+   "weight": 0.06845
   },
   {
    "name": "Consumer Defensive",
-   "weight": 0.039448
+   "weight": 0.03942
   },
   {
    "name": "Technology",
-   "weight": 0.023322
+   "weight": 0.022495
   },
   {
    "name": "Industrials",
-   "weight": 0.021563
+   "weight": 0.021574
   },
   {
    "name": "Energy",
-   "weight": 0.020546
+   "weight": 0.020541
   },
   {
    "name": "Basic Materials",
-   "weight": 0.004442
+   "weight": 0.004444
   },
   {
    "name": "Cash",
-   "weight": 0.244483,
+   "weight": 0.244649,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.233154,
+   "weight": 0.233313,
    "is_cash": true
   }
  ],
  "country": [
   {
    "name": "United States",
-   "weight": 0.517921
+   "weight": 0.517594
   },
   {
    "name": "Ireland",
-   "weight": 0.004442
+   "weight": 0.004444
   },
   {
    "name": "Cash",
-   "weight": 0.244483,
+   "weight": 0.244649,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.233154,
+   "weight": 0.233313,
    "is_cash": true
   }
  ],
  "region": [
   {
    "name": "North America",
-   "weight": 0.517921
+   "weight": 0.517594
   },
   {
    "name": "Europe",
-   "weight": 0.004442
+   "weight": 0.004444
   },
   {
    "name": "Cash",
-   "weight": 0.244483,
+   "weight": 0.244649,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.233154,
+   "weight": 0.233313,
    "is_cash": true
   }
  ],
  "asset_class": [
   {
    "name": "Equity",
-   "weight": 0.522363
+   "weight": 0.522038
   },
   {
    "name": "Cash",
-   "weight": 0.244483,
+   "weight": 0.244649,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.233154,
+   "weight": 0.233313,
    "is_cash": true
   }
  ]
