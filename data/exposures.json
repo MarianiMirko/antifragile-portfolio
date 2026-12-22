@@ -2,19 +2,19 @@
  "sector": [
   {
    "name": "Financial Services",
-   "weight": 0.168165
+   "weight": 0.168259
   },
   {
    "name": "Communication Services",
-   "weight": 0.095129
+   "weight": 0.095308
   },
   {
    "name": "Consumer Cyclical",
-   "weight": 0.079659
+   "weight": 0.079813
   },
   {
    "name": "Healthcare",
-   "weight": 0.068075
+   "weight": 0.068082
   },
   {
    "name": "Consumer Defensive",
@@ -22,11 +22,11 @@
   },
   {
    "name": "Technology",
-   "weight": 0.027292
+   "weight": 0.027063
   },
   {
    "name": "Industrials",
-   "weight": 0.021478
+   "weight": 0.021494
   },
   {
    "name": "Energy",
@@ -34,72 +34,72 @@
   },
   {
    "name": "Basic Materials",
-   "weight": 0.004424
+   "weight": 0.004423
   },
   {
    "name": "Cash",
-   "weight": 0.2437,
+   "weight": 0.243587,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.232408,
+   "weight": 0.2323,
    "is_cash": true
   }
  ],
  "country": [
   {
    "name": "United States",
-   "weight": 0.519468
+   "weight": 0.519689
   },
   {
    "name": "Ireland",
-   "weight": 0.004424
+   "weight": 0.004423
   },
   {
    "name": "Cash",
-   "weight": 0.2437,
+   "weight": 0.243587,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.232408,
+   "weight": 0.2323,
    "is_cash": true
   }
  ],
  "region": [
   {
    "name": "North America",
-   "weight": 0.519468
+   "weight": 0.519689
   },
   {
    "name": "Europe",
-   "weight": 0.004424
+   "weight": 0.004423
   },
   {
    "name": "Cash",
-   "weight": 0.2437,
+   "weight": 0.243587,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.232408,
+   "weight": 0.2323,
    "is_cash": true
   }
  ],
  "asset_class": [
   {
    "name": "Equity",
-   "weight": 0.523891
+   "weight": 0.524112
   },
   {
    "name": "Cash",
-   "weight": 0.2437,
+   "weight": 0.243587,
    "is_cash": true
   },
   {
    "name": "Short reserve",
-   "weight": 0.232408,
+   "weight": 0.2323,
    "is_cash": true
   }
  ]
