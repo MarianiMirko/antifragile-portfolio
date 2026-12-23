@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-23T21:15:53.719540+00:00",
+ "generated_at": "2026-12-23T22:30:53.285231+00:00",
  "alerts": [
-  {
-   "severity": "breach",
-   "title": "Active risk above its limit",
-   "message": "Active expected shortfall is 3.03%; the limit is 3%. Sell the positions that contribute most to it.",
-   "ticker": null
-  },
   {
    "severity": "breach",
    "title": "Short positions open",
    "message": "Short in ANT; our rules do not allow short selling.",
+   "ticker": null
+  },
+  {
+   "severity": "warning",
+   "title": "Active risk close to its limit",
+   "message": "Active expected shortfall is 2.99%; the limit is 3%.",
    "ticker": null
   },
   {
@@ -106,7 +106,7 @@
   {
    "severity": "warning",
    "title": "Rebalance META: buy 38 shares",
-   "message": "META is 0.3% below its 3.4% target (orders under $10,000 are skipped). Proposed: buy 38 shares (about $27,748).",
+   "message": "META is 0.3% below its 3.4% target (orders under $10,000 are skipped). Proposed: buy 38 shares (about $27,749).",
    "ticker": "META"
   },
   {
@@ -262,7 +262,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,300,103; MarketWatch showed $9,372,756 at its last sync.",
+   "message": "We compute $9,300,117; MarketWatch showed $9,372,756 at its last sync.",
    "ticker": null
   }
  ],
@@ -285,8 +285,8 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "3.03% (after rebalancing 1.68%)",
-   "status": "breach"
+   "current": "2.99% (after rebalancing 1.63%)",
+   "status": "warning"
   },
   {
    "id": "margin",
