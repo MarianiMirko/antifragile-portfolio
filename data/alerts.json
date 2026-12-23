@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:05:47.254279+00:00",
+ "generated_at": "2026-12-23T16:20:37.208141+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -15,267 +15,267 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance AAPL: buy 823 shares",
-   "message": "AAPL is 3.0% below its 12.8% target (orders under $10,000 are skipped). Proposed: buy 823 shares (about $280,915).",
+   "title": "Rebalance AAPL: buy 814 shares",
+   "message": "AAPL is 3.0% below its 12.8% target (orders under $10,000 are skipped). Proposed: buy 814 shares (about $277,715).",
    "ticker": "AAPL"
   },
   {
    "severity": "warning",
-   "title": "Rebalance MSFT: buy 599 shares",
-   "message": "MSFT is 2.9% below its 9.6% target (orders under $10,000 are skipped). Proposed: buy 599 shares (about $273,294).",
+   "title": "Rebalance MSFT: buy 591 shares",
+   "message": "MSFT is 2.9% below its 9.6% target (orders under $10,000 are skipped). Proposed: buy 591 shares (about $269,995).",
    "ticker": "MSFT"
   },
   {
    "severity": "warning",
-   "title": "Rebalance GOOGL: buy 565 shares",
-   "message": "GOOGL is 1.7% below its 7.8% target (orders under $10,000 are skipped). Proposed: buy 565 shares (about $162,584).",
+   "title": "Rebalance GOOGL: buy 557 shares",
+   "message": "GOOGL is 1.7% below its 7.8% target (orders under $10,000 are skipped). Proposed: buy 557 shares (about $160,305).",
    "ticker": "GOOGL"
   },
   {
    "severity": "warning",
-   "title": "Rebalance AMZN: buy 424 shares",
-   "message": "AMZN is 1.2% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 424 shares (about $114,760).",
+   "title": "Rebalance AMZN: buy 417 shares",
+   "message": "AMZN is 1.2% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 417 shares (about $112,865).",
    "ticker": "AMZN"
   },
   {
    "severity": "warning",
-   "title": "Rebalance BRK.B: sell 131 shares",
-   "message": "BRK.B is 0.8% above its 10.0% target (orders under $10,000 are skipped). Proposed: sell 131 shares (about $76,872).",
+   "title": "Rebalance BRK.B: sell 137 shares",
+   "message": "BRK.B is 0.9% above its 10.0% target (orders under $10,000 are skipped). Proposed: sell 137 shares (about $80,466).",
    "ticker": "BRK.B"
   },
   {
    "severity": "warning",
    "title": "Rebalance LLY: buy 53 shares",
-   "message": "LLY is 0.8% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 53 shares (about $70,469).",
+   "message": "LLY is 0.8% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 53 shares (about $70,414).",
    "ticker": "LLY"
   },
   {
    "severity": "warning",
-   "title": "Rebalance AMD: buy 133 shares",
-   "message": "AMD is 0.7% below its 2.4% target (orders under $10,000 are skipped). Proposed: buy 133 shares (about $63,402).",
+   "title": "Rebalance AMD: buy 132 shares",
+   "message": "AMD is 0.7% below its 2.4% target (orders under $10,000 are skipped). Proposed: buy 132 shares (about $62,932).",
    "ticker": "AMD"
   },
   {
    "severity": "warning",
-   "title": "Rebalance JPM: buy 199 shares",
-   "message": "JPM is 0.7% below its 2.3% target (orders under $10,000 are skipped). Proposed: buy 199 shares (about $61,209).",
+   "title": "Rebalance JPM: buy 196 shares",
+   "message": "JPM is 0.7% below its 2.3% target (orders under $10,000 are skipped). Proposed: buy 196 shares (about $60,302).",
    "ticker": "JPM"
   },
   {
    "severity": "warning",
-   "title": "Rebalance TSLA: buy 132 shares",
-   "message": "TSLA is 0.6% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 132 shares (about $51,708).",
+   "title": "Rebalance TSLA: buy 131 shares",
+   "message": "TSLA is 0.6% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 131 shares (about $51,239).",
    "ticker": "TSLA"
   },
   {
    "severity": "warning",
-   "title": "Rebalance MU: buy 60 shares",
-   "message": "MU is 0.5% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 60 shares (about $45,795).",
+   "title": "Rebalance MU: buy 59 shares",
+   "message": "MU is 0.5% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 59 shares (about $45,123).",
    "ticker": "MU"
   },
   {
    "severity": "warning",
-   "title": "Rebalance JNJ: buy 178 shares",
-   "message": "JNJ is 0.5% below its 1.7% target (orders under $10,000 are skipped). Proposed: buy 178 shares (about $45,424).",
+   "title": "Rebalance JNJ: buy 176 shares",
+   "message": "JNJ is 0.5% below its 1.7% target (orders under $10,000 are skipped). Proposed: buy 176 shares (about $44,912).",
    "ticker": "JNJ"
   },
   {
    "severity": "warning",
-   "title": "Rebalance XOM: buy 259 shares",
-   "message": "XOM is 0.4% below its 1.7% target (orders under $10,000 are skipped). Proposed: buy 259 shares (about $41,221).",
+   "title": "Rebalance XOM: buy 255 shares",
+   "message": "XOM is 0.4% below its 1.7% target (orders under $10,000 are skipped). Proposed: buy 255 shares (about $40,624).",
    "ticker": "XOM"
   },
   {
    "severity": "warning",
-   "title": "Rebalance AVGO: buy 92 shares",
-   "message": "AVGO is 0.4% below its 4.3% target (orders under $10,000 are skipped). Proposed: buy 92 shares (about $36,327).",
+   "title": "Rebalance AVGO: buy 89 shares",
+   "message": "AVGO is 0.4% below its 4.3% target (orders under $10,000 are skipped). Proposed: buy 89 shares (about $35,141).",
    "ticker": "AVGO"
   },
   {
    "severity": "warning",
    "title": "Rebalance META: buy 42 shares",
-   "message": "META is 0.3% below its 3.4% target (orders under $10,000 are skipped). Proposed: buy 42 shares (about $30,472).",
+   "message": "META is 0.3% below its 3.4% target (orders under $10,000 are skipped). Proposed: buy 42 shares (about $30,414).",
    "ticker": "META"
   },
   {
    "severity": "warning",
-   "title": "Rebalance WMT: buy 244 shares",
-   "message": "WMT is 0.3% below its 1.4% target (orders under $10,000 are skipped). Proposed: buy 244 shares (about $30,078).",
+   "title": "Rebalance WMT: buy 241 shares",
+   "message": "WMT is 0.3% below its 1.4% target (orders under $10,000 are skipped). Proposed: buy 241 shares (about $29,707).",
    "ticker": "WMT"
   },
   {
    "severity": "warning",
    "title": "Rebalance V: buy 65 shares",
-   "message": "V is 0.3% below its 1.8% target (orders under $10,000 are skipped). Proposed: buy 65 shares (about $28,670).",
+   "message": "V is 0.3% below its 1.8% target (orders under $10,000 are skipped). Proposed: buy 65 shares (about $28,636).",
    "ticker": "V"
   },
   {
    "severity": "warning",
    "title": "Rebalance COST: buy 26 shares",
-   "message": "COST is 0.3% below its 1.2% target (orders under $10,000 are skipped). Proposed: buy 26 shares (about $27,284).",
+   "message": "COST is 0.3% below its 1.2% target (orders under $10,000 are skipped). Proposed: buy 26 shares (about $27,250).",
    "ticker": "COST"
   },
   {
    "severity": "warning",
-   "title": "Rebalance UNH: buy 78 shares",
-   "message": "UNH is 0.3% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 78 shares (about $27,141).",
+   "title": "Rebalance UNH: buy 77 shares",
+   "message": "UNH is 0.3% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 77 shares (about $26,819).",
    "ticker": "UNH"
   },
   {
    "severity": "warning",
-   "title": "Rebalance AMAT: buy 88 shares",
-   "message": "AMAT is 0.3% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 88 shares (about $25,844).",
-   "ticker": "AMAT"
-  },
-  {
-   "severity": "warning",
-   "title": "Rebalance ABBV: buy 88 shares",
-   "message": "ABBV is 0.3% below its 1.3% target (orders under $10,000 are skipped). Proposed: buy 88 shares (about $25,619).",
+   "title": "Rebalance ABBV: buy 87 shares",
+   "message": "ABBV is 0.3% below its 1.3% target (orders under $10,000 are skipped). Proposed: buy 87 shares (about $25,303).",
    "ticker": "ABBV"
   },
   {
    "severity": "warning",
-   "title": "Rebalance LRCX: buy 143 shares",
-   "message": "LRCX is 0.3% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 143 shares (about $25,352).",
+   "title": "Rebalance AMAT: buy 86 shares",
+   "message": "AMAT is 0.3% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 86 shares (about $25,331).",
+   "ticker": "AMAT"
+  },
+  {
+   "severity": "warning",
+   "title": "Rebalance LRCX: buy 142 shares",
+   "message": "LRCX is 0.3% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 142 shares (about $25,220).",
    "ticker": "LRCX"
   },
   {
    "severity": "warning",
-   "title": "Rebalance CVX: buy 116 shares",
-   "message": "CVX is 0.3% below its 1.1% target (orders under $10,000 are skipped). Proposed: buy 116 shares (about $24,188).",
+   "title": "Rebalance CVX: buy 114 shares",
+   "message": "CVX is 0.3% below its 1.1% target (orders under $10,000 are skipped). Proposed: buy 114 shares (about $23,804).",
    "ticker": "CVX"
   },
   {
    "severity": "warning",
    "title": "Rebalance MA: buy 34 shares",
-   "message": "MA is 0.2% below its 1.3% target (orders under $10,000 are skipped). Proposed: buy 34 shares (about $22,886).",
+   "message": "MA is 0.2% below its 1.3% target (orders under $10,000 are skipped). Proposed: buy 34 shares (about $22,863).",
    "ticker": "MA"
   },
   {
    "severity": "warning",
-   "title": "Rebalance MRK: buy 157 shares",
-   "message": "MRK is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 157 shares (about $21,580).",
+   "title": "Rebalance MRK: buy 155 shares",
+   "message": "MRK is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 155 shares (about $21,307).",
    "ticker": "MRK"
   },
   {
    "severity": "warning",
-   "title": "Rebalance KO: buy 229 shares",
-   "message": "KO is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 229 shares (about $21,462).",
+   "title": "Rebalance KO: buy 226 shares",
+   "message": "KO is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 226 shares (about $21,189).",
    "ticker": "KO"
   },
   {
    "severity": "warning",
-   "title": "Rebalance BAC: buy 439 shares",
-   "message": "BAC is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 439 shares (about $20,475).",
+   "title": "Rebalance BAC: buy 435 shares",
+   "message": "BAC is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 435 shares (about $20,282).",
    "ticker": "BAC"
   },
   {
    "severity": "warning",
-   "title": "Rebalance HD: buy 59 shares",
-   "message": "HD is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 59 shares (about $19,492).",
+   "title": "Rebalance HD: buy 58 shares",
+   "message": "HD is 0.2% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 58 shares (about $19,147).",
    "ticker": "HD"
   },
   {
    "severity": "warning",
    "title": "Rebalance GS: buy 23 shares",
-   "message": "GS is 0.2% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 23 shares (about $18,554).",
+   "message": "GS is 0.2% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 23 shares (about $18,546).",
    "ticker": "GS"
   },
   {
    "severity": "warning",
    "title": "Rebalance PM: buy 99 shares",
-   "message": "PM is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 99 shares (about $18,252).",
+   "message": "PM is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 99 shares (about $18,228).",
    "ticker": "PM"
   },
   {
    "severity": "warning",
-   "title": "Rebalance INTC: buy 305 shares",
-   "message": "INTC is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 305 shares (about $17,214).",
+   "title": "Rebalance INTC: buy 300 shares",
+   "message": "INTC is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 300 shares (about $16,952).",
    "ticker": "INTC"
   },
   {
    "severity": "warning",
-   "title": "Rebalance WFC: buy 206 shares",
-   "message": "WFC is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 206 shares (about $16,200).",
+   "title": "Rebalance WFC: buy 204 shares",
+   "message": "WFC is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 204 shares (about $16,032).",
    "ticker": "WFC"
   },
   {
    "severity": "warning",
-   "title": "Rebalance TXN: buy 55 shares",
-   "message": "TXN is 0.2% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 55 shares (about $15,932).",
-   "ticker": "TXN"
-  },
-  {
-   "severity": "warning",
-   "title": "Rebalance MS: buy 96 shares",
-   "message": "MS is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 96 shares (about $15,946).",
+   "title": "Rebalance MS: buy 94 shares",
+   "message": "MS is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 94 shares (about $15,632).",
    "ticker": "MS"
   },
   {
    "severity": "warning",
-   "title": "Rebalance PG: buy 90 shares",
-   "message": "PG is 0.2% below its 1.0% target (orders under $10,000 are skipped). Proposed: buy 90 shares (about $15,782).",
+   "title": "Rebalance TXN: buy 53 shares",
+   "message": "TXN is 0.2% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 53 shares (about $15,392).",
+   "ticker": "TXN"
+  },
+  {
+   "severity": "warning",
+   "title": "Rebalance PG: buy 89 shares",
+   "message": "PG is 0.2% below its 1.0% target (orders under $10,000 are skipped). Proposed: buy 89 shares (about $15,595).",
    "ticker": "PG"
   },
   {
    "severity": "warning",
-   "title": "Rebalance CAT: buy 27 shares",
-   "message": "CAT is 0.2% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 27 shares (about $15,530).",
+   "title": "Rebalance CAT: buy 26 shares",
+   "message": "CAT is 0.2% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 26 shares (about $14,973).",
    "ticker": "CAT"
   },
   {
    "severity": "warning",
-   "title": "Rebalance PANW: sell 27 shares",
-   "message": "PANW is 0.1% above its 0.7% target (orders under $10,000 are skipped). Proposed: sell 27 shares (about $13,449).",
+   "title": "Rebalance PANW: sell 28 shares",
+   "message": "PANW is 0.2% above its 0.7% target (orders under $10,000 are skipped). Proposed: sell 28 shares (about $13,990).",
    "ticker": "PANW"
   },
   {
    "severity": "warning",
    "title": "Rebalance LIN: buy 26 shares",
-   "message": "LIN is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 26 shares (about $13,103).",
+   "message": "LIN is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 26 shares (about $13,102).",
    "ticker": "LIN"
   },
   {
    "severity": "warning",
-   "title": "Rebalance GE: buy 35 shares",
-   "message": "GE is 0.1% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 35 shares (about $12,303).",
+   "title": "Rebalance GE: buy 34 shares",
+   "message": "GE is 0.1% below its 0.9% target (orders under $10,000 are skipped). Proposed: buy 34 shares (about $11,964).",
    "ticker": "GE"
   },
   {
    "severity": "warning",
    "title": "Rebalance AMGN: buy 25 shares",
-   "message": "AMGN is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 25 shares (about $11,775).",
+   "message": "AMGN is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 25 shares (about $11,756).",
    "ticker": "AMGN"
   },
   {
    "severity": "warning",
-   "title": "Rebalance GILD: buy 71 shares",
-   "message": "GILD is 0.1% below its 0.5% target (orders under $10,000 are skipped). Proposed: buy 71 shares (about $11,455).",
+   "title": "Rebalance GILD: buy 70 shares",
+   "message": "GILD is 0.1% below its 0.5% target (orders under $10,000 are skipped). Proposed: buy 70 shares (about $11,301).",
    "ticker": "GILD"
   },
   {
    "severity": "warning",
-   "title": "Rebalance GEV: buy 14 shares",
-   "message": "GEV is 0.1% below its 0.5% target (orders under $10,000 are skipped). Proposed: buy 14 shares (about $11,215).",
+   "title": "Rebalance GEV: buy 13 shares",
+   "message": "GEV is 0.1% below its 0.5% target (orders under $10,000 are skipped). Proposed: buy 13 shares (about $10,452).",
    "ticker": "GEV"
   },
   {
    "severity": "warning",
    "title": "Rebalance TMO: buy 15 shares",
-   "message": "TMO is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 15 shares (about $10,758).",
+   "message": "TMO is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 15 shares (about $10,765).",
    "ticker": "TMO"
   },
   {
    "severity": "warning",
-   "title": "Rebalance RTX: buy 49 shares",
-   "message": "RTX is 0.1% below its 0.7% target (orders under $10,000 are skipped). Proposed: buy 49 shares (about $10,186).",
-   "ticker": "RTX"
+   "title": "Rebalance NFLX: buy 159 shares",
+   "message": "NFLX is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 159 shares (about $10,239).",
+   "ticker": "NFLX"
   },
   {
    "severity": "warning",
-   "title": "Rebalance NFLX: buy 159 shares",
-   "message": "NFLX is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 159 shares (about $10,266).",
-   "ticker": "NFLX"
+   "title": "Fund value differs from MarketWatch",
+   "message": "We compute $9,309,671; MarketWatch showed $9,372,756 at its last sync.",
+   "ticker": null
   }
  ],
  "rules": [
@@ -283,7 +283,7 @@
    "id": "position",
    "rule": "Largest single position",
    "limit": "at most 15%",
-   "current": "10.8% (BRK.B)",
+   "current": "10.9% (BRK.B)",
    "status": "ok"
   },
   {
