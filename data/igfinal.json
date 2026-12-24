@@ -1,8 +1,8 @@
 {
  "status": "ok",
  "message": null,
- "generated_at": "2026-12-24T19:50:38+00:00",
- "checked_at": "2026-12-24T19:50:38+00:00",
+ "generated_at": "2026-12-24T20:05:47+00:00",
+ "checked_at": "2026-12-24T20:05:47+00:00",
  "asof": "2026-12-23",
  "origin": "live Yahoo Finance prices, last date 2026-12-23 (copy saved as data/snapshots/prices_2026-12-23.csv)",
  "days_left": 0,
@@ -51,7 +51,7 @@
    "ORCL"
   ],
   "beta": 1.0336497745733824,
-  "tracking_error": 0.04596378041339618
+  "tracking_error": 0.045963780413396195
  },
  "exposure": {
   "chosen": 1.0,
@@ -994,7 +994,7 @@
      "Target",
      "ES Student-t, fitted (nu 3.3 / 4.8)",
      "7.44%",
-     "740,126",
+     "740,125",
      "1.80%"
     ],
     [
