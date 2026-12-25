@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:20:56.591727+00:00",
+ "generated_at": "2026-12-25T19:35:41.368530+00:00",
  "as_of": "2026-12-24T18:00:00+00:00",
  "status": "ok",
  "price_source": "yfinance",
@@ -12,8 +12,8 @@
  "short_reserve": 2213956.71,
  "short_reserve_weight": 0.238812,
  "n_positions": 51,
- "day_change": -29414.19,
- "day_change_pct": -0.003163,
+ "day_change": -29402.33,
+ "day_change_pct": -0.003162,
  "total_change": -729297.12,
  "total_return": -0.07293,
  "benchmark": {
@@ -22,10 +22,10 @@
   "return": 0.001436
  },
  "excess_return": -0.074366,
- "volatility": 0.208519,
+ "volatility": 0.208189,
  "volatility_basis": "realised",
- "sharpe": -2.860617,
- "max_drawdown": -0.083635,
+ "sharpe": -2.865474,
+ "max_drawdown": -0.083637,
  "trading_days": 33,
  "realized_pnl": -37612.88,
  "unrealized_pnl": -694123.493651,
