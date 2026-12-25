@@ -1006,7 +1006,7 @@
    "ticker": "AVGO",
    "weight": 0.039703,
    "vol": 0.496413,
-   "beta": 1.95893,
+   "beta": 1.958929,
    "risk_contribution": 0.093609
   },
   {
@@ -1027,7 +1027,7 @@
    "ticker": "MU",
    "weight": 0.017482,
    "vol": 0.887726,
-   "beta": 3.222631,
+   "beta": 3.222632,
    "risk_contribution": 0.057247
   },
   {
@@ -1090,7 +1090,7 @@
    "ticker": "AMAT",
    "weight": 0.004815,
    "vol": 0.685641,
-   "beta": 2.853981,
+   "beta": 2.853982,
    "risk_contribution": 0.013912
   },
   {
@@ -1125,7 +1125,7 @@
    "ticker": "CAT",
    "weight": 0.005402,
    "vol": 0.434685,
-   "beta": 1.760572,
+   "beta": 1.760571,
    "risk_contribution": 0.009601
   },
   {
@@ -1160,13 +1160,13 @@
    "ticker": "V",
    "weight": 0.014937,
    "vol": 0.228272,
-   "beta": 0.343836,
+   "beta": 0.343835,
    "risk_contribution": 0.007863
   },
   {
    "ticker": "MS",
    "weight": 0.003969,
-   "vol": 0.305317,
+   "vol": 0.305316,
    "beta": 1.371624,
    "risk_contribution": 0.006208
   },
@@ -1174,7 +1174,7 @@
    "ticker": "C",
    "weight": 0.004329,
    "vol": 0.303505,
-   "beta": 1.202841,
+   "beta": 1.20284,
    "risk_contribution": 0.005966
   },
   {
@@ -1195,7 +1195,7 @@
    "ticker": "MA",
    "weight": 0.010838,
    "vol": 0.233899,
-   "beta": 0.305211,
+   "beta": 0.30521,
    "risk_contribution": 0.005346
   },
   {
@@ -1236,7 +1236,7 @@
   {
    "ticker": "UNH",
    "weight": 0.006198,
-   "vol": 0.364364,
+   "vol": 0.364363,
    "beta": 0.344887,
    "risk_contribution": 0.002681
   },
@@ -1258,7 +1258,7 @@
    "ticker": "GILD",
    "weight": 0.004019,
    "vol": 0.279082,
-   "beta": 0.357096,
+   "beta": 0.357095,
    "risk_contribution": 0.002025
   },
   {
@@ -1286,7 +1286,7 @@
    "ticker": "PM",
    "weight": 0.005663,
    "vol": 0.284804,
-   "beta": 0.056181,
+   "beta": 0.05618,
    "risk_contribution": 0.000665
   },
   {
@@ -3997,7 +3997,7 @@
    "benchmark_return": -0.33925,
    "benchmark_is_approximate": false,
    "fund_return": -0.255703,
-   "fund_usd": -2370542.566637,
+   "fund_usd": -2370542.715242,
    "estimated_positions": 2,
    "positions": [
     {
@@ -4146,7 +4146,7 @@
     },
     {
      "ticker": "GEV",
-     "return": -0.632444,
+     "return": -0.632445,
      "impact": -0.002726,
      "estimated": true
     },
@@ -4170,13 +4170,13 @@
     },
     {
      "ticker": "WFC",
-     "return": -0.463793,
+     "return": -0.463792,
      "impact": -0.002222,
      "estimated": false
     },
     {
      "ticker": "HD",
-     "return": -0.329024,
+     "return": -0.329025,
      "impact": -0.002172,
      "estimated": false
     },
@@ -4200,13 +4200,13 @@
     },
     {
      "ticker": "AMAT",
-     "return": -0.404095,
+     "return": -0.404094,
      "impact": -0.001946,
      "estimated": false
     },
     {
      "ticker": "LRCX",
-     "return": -0.422345,
+     "return": -0.422346,
      "impact": -0.001943,
      "estimated": false
     },
@@ -4278,7 +4278,7 @@
     },
     {
      "ticker": "AMGN",
-     "return": -0.166084,
+     "return": -0.166083,
      "impact": -0.000845,
      "estimated": false
     },
@@ -4310,7 +4310,7 @@
    "benchmark_return": -0.254251,
    "benchmark_is_approximate": false,
    "fund_return": -0.200363,
-   "fund_usd": -1857501.457706,
+   "fund_usd": -1857501.451622,
    "estimated_positions": 1,
    "positions": [
     {
@@ -4519,7 +4519,7 @@
     },
     {
      "ticker": "LIN",
-     "return": -0.188464,
+     "return": -0.188465,
      "impact": -0.000869,
      "estimated": false
     },
@@ -4549,7 +4549,7 @@
     },
     {
      "ticker": "PM",
-     "return": -0.068479,
+     "return": -0.06848,
      "impact": -0.000388,
      "estimated": false
     },
@@ -4567,7 +4567,7 @@
     },
     {
      "ticker": "RTX",
-     "return": -0.029103,
+     "return": -0.029104,
      "impact": -0.000164,
      "estimated": false
     },
@@ -4623,7 +4623,7 @@
    "benchmark_return": -0.189022,
    "benchmark_is_approximate": false,
    "fund_return": -0.155856,
-   "fund_usd": -1444891.45229,
+   "fund_usd": -1444891.63383,
    "estimated_positions": 0,
    "positions": [
     {
