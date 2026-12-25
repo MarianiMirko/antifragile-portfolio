@@ -1,8 +1,8 @@
 {
  "status": "ok",
  "message": null,
- "generated_at": "2026-12-25T18:20:34+00:00",
- "checked_at": "2026-12-25T18:20:34+00:00",
+ "generated_at": "2026-12-25T18:35:47+00:00",
+ "checked_at": "2026-12-25T18:35:47+00:00",
  "asof": "2026-12-24",
  "origin": "live Yahoo Finance prices, last date 2026-12-24 (copy saved as data/snapshots/prices_2026-12-24.csv)",
  "days_left": 0,
@@ -51,7 +51,7 @@
    "ORCL"
   ],
   "beta": 1.0334282366795282,
-  "tracking_error": 0.04591795107221238
+  "tracking_error": 0.04591795107221239
  },
  "exposure": {
   "chosen": 1.0,
@@ -66,10 +66,10 @@
   "return_q95": -0.0009056933001402312
  },
  "active_es": {
-  "with_sleeve": 0.016245672237909254,
-  "replica_only": 0.016245672237909254,
+  "with_sleeve": 0.01624567223790926,
+  "replica_only": 0.01624567223790926,
   "limit": 0.03,
-  "target_book": 0.016245672237909254,
+  "target_book": 0.01624567223790926,
   "current_book": 0.029526573327806994
  },
  "orders": {
@@ -994,7 +994,7 @@
      "Target",
      "ES Student-t, fitted (nu 3.3 / 4.7)",
      "7.44%",
-     "743,742",
+     "743,741",
      "1.81%"
     ],
     [
@@ -1050,7 +1050,7 @@
      "Current",
      "ES Student-t, fitted (nu 3.3 / 5.7)",
      "5.67%",
-     "566,125",
+     "566,126",
      "1.93%"
     ],
     [
