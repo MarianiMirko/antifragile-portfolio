@@ -992,7 +992,7 @@
    "ticker": "MSFT",
    "weight": 0.069034,
    "vol": 0.351866,
-   "beta": 0.992166,
+   "beta": 0.992165,
    "risk_contribution": 0.102265
   },
   {
@@ -1006,7 +1006,7 @@
    "ticker": "AVGO",
    "weight": 0.039703,
    "vol": 0.496413,
-   "beta": 1.95893,
+   "beta": 1.958929,
    "risk_contribution": 0.093609
   },
   {
@@ -1027,7 +1027,7 @@
    "ticker": "MU",
    "weight": 0.017482,
    "vol": 0.887726,
-   "beta": 3.222631,
+   "beta": 3.222632,
    "risk_contribution": 0.057247
   },
   {
@@ -1188,14 +1188,14 @@
    "ticker": "BAC",
    "weight": 0.006085,
    "vol": 0.22886,
-   "beta": 0.75218,
+   "beta": 0.752179,
    "risk_contribution": 0.005494
   },
   {
    "ticker": "MA",
    "weight": 0.010838,
    "vol": 0.233899,
-   "beta": 0.30521,
+   "beta": 0.305211,
    "risk_contribution": 0.005346
   },
   {
@@ -1237,7 +1237,7 @@
    "ticker": "UNH",
    "weight": 0.006198,
    "vol": 0.364363,
-   "beta": 0.344887,
+   "beta": 0.344886,
    "risk_contribution": 0.002681
   },
   {
@@ -1251,7 +1251,7 @@
    "ticker": "MRK",
    "weight": 0.006784,
    "vol": 0.295125,
-   "beta": 0.243077,
+   "beta": 0.243078,
    "risk_contribution": 0.002071
   },
   {
@@ -1279,14 +1279,14 @@
    "ticker": "PG",
    "weight": 0.008068,
    "vol": 0.204121,
-   "beta": 0.01158,
+   "beta": 0.011581,
    "risk_contribution": 0.000872
   },
   {
    "ticker": "PM",
    "weight": 0.005663,
    "vol": 0.284804,
-   "beta": 0.05618,
+   "beta": 0.056181,
    "risk_contribution": 0.000665
   },
   {
@@ -1328,7 +1328,7 @@
    "ticker": "XOM",
    "weight": 0.013051,
    "vol": 0.279608,
-   "beta": -0.378545,
+   "beta": -0.378546,
    "risk_contribution": -0.00639
   }
  ],
@@ -3997,7 +3997,7 @@
    "benchmark_return": -0.33925,
    "benchmark_is_approximate": false,
    "fund_return": -0.255703,
-   "fund_usd": -2370542.78299,
+   "fund_usd": -2370542.887523,
    "estimated_positions": 2,
    "positions": [
     {
@@ -4020,7 +4020,7 @@
     },
     {
      "ticker": "MSFT",
-     "return": -0.273921,
+     "return": -0.273922,
      "impact": -0.01891,
      "estimated": false
     },
@@ -4044,7 +4044,7 @@
     },
     {
      "ticker": "JPM",
-     "return": -0.425195,
+     "return": -0.425194,
      "impact": -0.006962,
      "estimated": false
     },
@@ -4122,7 +4122,7 @@
     },
     {
      "ticker": "JNJ",
-     "return": -0.249035,
+     "return": -0.249036,
      "impact": -0.003059,
      "estimated": false
     },
@@ -4176,7 +4176,7 @@
     },
     {
      "ticker": "HD",
-     "return": -0.329025,
+     "return": -0.329024,
      "impact": -0.002172,
      "estimated": false
     },
@@ -4200,7 +4200,7 @@
     },
     {
      "ticker": "AMAT",
-     "return": -0.404095,
+     "return": -0.404094,
      "impact": -0.001946,
      "estimated": false
     },
@@ -4212,7 +4212,7 @@
     },
     {
      "ticker": "PG",
-     "return": -0.221142,
+     "return": -0.221141,
      "impact": -0.001784,
      "estimated": false
     },
@@ -4296,7 +4296,7 @@
     },
     {
      "ticker": "GILD",
-     "return": 0.08814,
+     "return": 0.088139,
      "impact": 0.000354,
      "estimated": false
     }
@@ -4310,7 +4310,7 @@
    "benchmark_return": -0.254251,
    "benchmark_is_approximate": false,
    "fund_return": -0.200363,
-   "fund_usd": -1857501.260219,
+   "fund_usd": -1857501.246748,
    "estimated_positions": 1,
    "positions": [
     {
@@ -4322,7 +4322,7 @@
     {
      "ticker": "MSFT",
      "return": -0.32121,
-     "impact": -0.022175,
+     "impact": -0.022174,
      "estimated": false
     },
     {
@@ -4573,7 +4573,7 @@
     },
     {
      "ticker": "UNH",
-     "return": 0.00503,
+     "return": 0.005031,
      "impact": 3.1e-05,
      "estimated": false
     },
@@ -4591,7 +4591,7 @@
     },
     {
      "ticker": "MRK",
-     "return": 0.206093,
+     "return": 0.206092,
      "impact": 0.001398,
      "estimated": false
     },
@@ -4623,7 +4623,7 @@
    "benchmark_return": -0.189022,
    "benchmark_is_approximate": false,
    "fund_return": -0.155856,
-   "fund_usd": -1444891.457921,
+   "fund_usd": -1444891.442442,
    "estimated_positions": 0,
    "positions": [
     {
@@ -4682,7 +4682,7 @@
     },
     {
      "ticker": "JPM",
-     "return": -0.2186,
+     "return": -0.218601,
      "impact": -0.003579,
      "estimated": false
     },
@@ -4730,7 +4730,7 @@
     },
     {
      "ticker": "MA",
-     "return": -0.155814,
+     "return": -0.155813,
      "impact": -0.001689,
      "estimated": false
     },
@@ -4790,7 +4790,7 @@
     },
     {
      "ticker": "AMAT",
-     "return": -0.257399,
+     "return": -0.2574,
      "impact": -0.001239,
      "estimated": false
     },
@@ -4814,7 +4814,7 @@
     },
     {
      "ticker": "ABBV",
-     "return": -0.109856,
+     "return": -0.109855,
      "impact": -0.001127,
      "estimated": false
     },
