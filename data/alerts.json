@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:15:48.292463+00:00",
+ "generated_at": "2026-12-28T22:30:44.753755+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -10,7 +10,7 @@
   {
    "severity": "warning",
    "title": "Active risk close to its limit",
-   "message": "Active expected shortfall is 2.95%; the limit is 3%.",
+   "message": "Active expected shortfall is 2.87%; the limit is 3%.",
    "ticker": null
   },
   {
@@ -196,13 +196,13 @@
   {
    "severity": "warning",
    "title": "Rebalance WFC: buy 195 shares",
-   "message": "WFC is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 195 shares (about $15,524).",
+   "message": "WFC is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 195 shares (about $15,526).",
    "ticker": "WFC"
   },
   {
    "severity": "warning",
    "title": "Rebalance MS: buy 92 shares",
-   "message": "MS is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 92 shares (about $15,451).",
+   "message": "MS is 0.2% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 92 shares (about $15,450).",
    "ticker": "MS"
   },
   {
@@ -268,7 +268,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,314,203; MarketWatch showed $9,372,756 at its last sync.",
+   "message": "We compute $9,314,204; MarketWatch showed $9,372,756 at its last sync.",
    "ticker": null
   }
  ],
@@ -291,7 +291,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "2.95% (after rebalancing 1.62%)",
+   "current": "2.87% (after rebalancing 1.57%)",
    "status": "warning"
   },
   {
