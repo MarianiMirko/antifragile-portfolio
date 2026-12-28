@@ -87,7 +87,7 @@ th{color:var(--ink2);font-weight:600}img{max-width:100%;background:#fff;border:1
 <tr><td>Target</td><td>  90% interval</td><td>7.90% to 11.92%</td><td>789,323 to 1,191,420</td><td>1.36% to 1.89%</td></tr>
 <tr><td>Target</td><td>ES historical, unconditional</td><td>7.58%</td><td>757,198</td><td>1.51%</td></tr>
 <tr><td>Target</td><td>ES normal</td><td>6.09%</td><td>608,861</td><td>1.51%</td></tr>
-<tr><td>Target</td><td>ES Student-t, fitted (nu 3.3 / 4.7)</td><td>7.44%</td><td>743,742</td><td>1.81%</td></tr>
+<tr><td>Target</td><td>ES Student-t, fitted (nu 3.3 / 4.7)</td><td>7.44%</td><td>743,741</td><td>1.81%</td></tr>
 <tr><td>Target</td><td>ES t(4), as in the reference code</td><td>7.36%</td><td>735,453</td><td>1.83%</td></tr>
 <tr><td>Target</td><td>VaR historical</td><td>4.50%</td><td>449,097</td><td>1.15%</td></tr>
 <tr><td>Target</td><td>Expectile</td><td>3.71%</td><td>370,233</td><td>0.79%</td></tr>
@@ -95,7 +95,7 @@ th{color:var(--ink2);font-weight:600}img{max-width:100%;background:#fff;border:1
 <tr><td>Current</td><td>  90% interval</td><td>6.05% to 8.99%</td><td>604,904 to 898,167</td><td>2.33% to 3.48%</td></tr>
 <tr><td>Current</td><td>ES historical, unconditional</td><td>5.75%</td><td>574,031</td><td>1.87%</td></tr>
 <tr><td>Current</td><td>ES normal</td><td>4.62%</td><td>461,696</td><td>1.70%</td></tr>
-<tr><td>Current</td><td>ES Student-t, fitted (nu 3.3 / 5.7)</td><td>5.67%</td><td>566,125</td><td>1.93%</td></tr>
+<tr><td>Current</td><td>ES Student-t, fitted (nu 3.3 / 5.7)</td><td>5.67%</td><td>566,126</td><td>1.93%</td></tr>
 <tr><td>Current</td><td>ES t(4), as in the reference code</td><td>5.58%</td><td>557,690</td><td>2.06%</td></tr>
 <tr><td>Current</td><td>VaR historical</td><td>3.36%</td><td>335,792</td><td>1.26%</td></tr>
 <tr><td>Current</td><td>Expectile</td><td>2.81%</td><td>281,033</td><td>0.93%</td></tr></tbody></table></div><p class="note">The decision measure restates the last 504 days at today's volatility (filtered historical simulation), the model that passed the backtest in validate.py. The t(4) row is the measure of the reference code, shown for comparison.</p><h2>5. Where the active risk comes from</h2><img src="fig_legs.png" alt="Active ES by strategy leg, Euler and Shapley"><div class="tw"><table><thead><tr><th>Leg</th><th>Euler</th><th>Euler share</th><th>Shapley</th><th>Shapley share</th><th>Stand-alone ES</th></tr></thead><tbody><tr><td>Replica tracking error</td><td>1.625%</td><td>100.0%</td><td>1.625%</td><td>100.0%</td><td>1.625%</td></tr></tbody></table></div><p class="note">Legs add up to the book minus the S&amp;P. Euler is the marginal contribution. Shapley is the exact value of the game v(S) = ES of the legs in S, over all 2 coalitions.</p><img src="fig_euler_positions.png" alt="Euler contribution by position"><div class="tw"><table><thead><tr><th>Position</th><th>Weight</th><th>Active ES contribution</th><th>90% interval</th><th>Share of active ES</th></tr></thead><tbody><tr><td>AAPL</td><td>12.8%</td><td>0.651%</td><td>0.094% to 1.168%</td><td>40.1%</td></tr>
