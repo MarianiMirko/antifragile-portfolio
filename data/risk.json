@@ -1031,7 +1031,7 @@
    "ticker": "AVGO",
    "weight": 0.040107,
    "vol": 0.496591,
-   "beta": 1.958078,
+   "beta": 1.958079,
    "risk_contribution": 0.095449
   },
   {
@@ -1059,7 +1059,7 @@
    "ticker": "MU",
    "weight": 0.017051,
    "vol": 0.887459,
-   "beta": 3.221337,
+   "beta": 3.221336,
    "risk_contribution": 0.056298
   },
   {
@@ -1157,7 +1157,7 @@
    "ticker": "CAT",
    "weight": 0.005351,
    "vol": 0.434706,
-   "beta": 1.761042,
+   "beta": 1.761041,
    "risk_contribution": 0.009603
   },
   {
@@ -1185,7 +1185,7 @@
    "ticker": "GS",
    "weight": 0.00465,
    "vol": 0.339411,
-   "beta": 1.535915,
+   "beta": 1.535914,
    "risk_contribution": 0.007934
   },
   {
@@ -1199,7 +1199,7 @@
    "ticker": "MS",
    "weight": 0.00393,
    "vol": 0.305109,
-   "beta": 1.370814,
+   "beta": 1.370813,
    "risk_contribution": 0.006189
   },
   {
@@ -1220,7 +1220,7 @@
    "ticker": "BAC",
    "weight": 0.006033,
    "vol": 0.228832,
-   "beta": 0.752006,
+   "beta": 0.752005,
    "risk_contribution": 0.005486
   },
   {
@@ -1255,7 +1255,7 @@
    "ticker": "WFC",
    "weight": 0.004761,
    "vol": 0.263395,
-   "beta": 0.680498,
+   "beta": 0.680499,
    "risk_contribution": 0.003884
   },
   {
@@ -1311,7 +1311,7 @@
    "ticker": "PG",
    "weight": 0.008001,
    "vol": 0.204094,
-   "beta": 0.011216,
+   "beta": 0.011215,
    "risk_contribution": 0.000865
   },
   {
@@ -1346,7 +1346,7 @@
    "ticker": "KO",
    "weight": 0.007158,
    "vol": 0.189485,
-   "beta": -0.185349,
+   "beta": -0.18535,
    "risk_contribution": -0.001001
   },
   {
@@ -1360,7 +1360,7 @@
    "ticker": "XOM",
    "weight": 0.0131,
    "vol": 0.279662,
-   "beta": -0.378744,
+   "beta": -0.378743,
    "risk_contribution": -0.006449
   }
  ],
@@ -4029,7 +4029,7 @@
    "benchmark_return": -0.33925,
    "benchmark_is_approximate": false,
    "fund_return": -0.254067,
-   "fund_usd": -2366428.399942,
+   "fund_usd": -2366428.48082,
    "estimated_positions": 2,
    "positions": [
     {
@@ -4142,7 +4142,7 @@
     },
     {
      "ticker": "LLY",
-     "return": -0.154654,
+     "return": -0.154655,
      "impact": -0.003241,
      "estimated": false
     },
@@ -4172,7 +4172,7 @@
     },
     {
      "ticker": "CSCO",
-     "return": -0.252538,
+     "return": -0.252539,
      "impact": -0.002788,
      "estimated": false
     },
@@ -4214,7 +4214,7 @@
     },
     {
      "ticker": "LRCX",
-     "return": -0.422346,
+     "return": -0.422345,
      "impact": -0.002007,
      "estimated": false
     },
@@ -4310,7 +4310,7 @@
     },
     {
      "ticker": "AMGN",
-     "return": -0.166083,
+     "return": -0.166084,
      "impact": -0.000838,
      "estimated": false
     },
@@ -4342,7 +4342,7 @@
    "benchmark_return": -0.254251,
    "benchmark_is_approximate": false,
    "fund_return": -0.198607,
-   "fund_usd": -1849861.848419,
+   "fund_usd": -1849862.062228,
    "estimated_positions": 1,
    "positions": [
     {
@@ -4491,7 +4491,7 @@
     },
     {
      "ticker": "COST",
-     "return": -0.173026,
+     "return": -0.173027,
      "impact": -0.001565,
      "estimated": false
     },
@@ -4605,13 +4605,13 @@
     },
     {
      "ticker": "UNH",
-     "return": 0.005031,
+     "return": 0.00503,
      "impact": 3.1e-05,
      "estimated": false
     },
     {
      "ticker": "AMGN",
-     "return": 0.11379,
+     "return": 0.113789,
      "impact": 0.000574,
      "estimated": false
     },
@@ -4623,7 +4623,7 @@
     },
     {
      "ticker": "MRK",
-     "return": 0.206092,
+     "return": 0.206093,
      "impact": 0.001386,
      "estimated": false
     },
@@ -4655,7 +4655,7 @@
    "benchmark_return": -0.189022,
    "benchmark_is_approximate": false,
    "fund_return": -0.154611,
-   "fund_usd": -1440079.875533,
+   "fund_usd": -1440080.039296,
    "estimated_positions": 0,
    "positions": [
     {
@@ -4846,7 +4846,7 @@
     },
     {
      "ticker": "ABBV",
-     "return": -0.109855,
+     "return": -0.109856,
      "impact": -0.001124,
      "estimated": false
     },
@@ -4912,13 +4912,13 @@
     },
     {
      "ticker": "PG",
-     "return": -0.048652,
+     "return": -0.048651,
      "impact": -0.000389,
      "estimated": false
     },
     {
      "ticker": "AMGN",
-     "return": -0.047609,
+     "return": -0.04761,
      "impact": -0.00024,
      "estimated": false
     },
