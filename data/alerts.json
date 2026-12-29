@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:27:23.137828+00:00",
+ "generated_at": "2026-12-29T22:30:46.564551+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -10,7 +10,7 @@
   {
    "severity": "warning",
    "title": "Active risk close to its limit",
-   "message": "Active expected shortfall is 2.87%; the limit is 3%.",
+   "message": "Active expected shortfall is 2.82%; the limit is 3%.",
    "ticker": null
   },
   {
@@ -303,7 +303,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "2.87% (after rebalancing 1.57%)",
+   "current": "2.82% (after rebalancing 1.53%)",
    "status": "warning"
   },
   {
