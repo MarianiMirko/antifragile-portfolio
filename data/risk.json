@@ -1,14 +1,14 @@
 {
- "as_of": "2026-12-29T17:35:46.530005+00:00",
- "nav": 9277582.42,
+ "as_of": "2026-12-29T17:50:46.699931+00:00",
+ "nav": 9278498.11,
  "realised": {
   "n_days": 35,
   "min_days": 10,
-  "vol": 0.202885,
-  "vol_20d": 0.222117,
-  "beta": 0.453413,
+  "vol": 0.202878,
+  "vol_20d": 0.22211,
+  "beta": 0.453422,
   "max_drawdown": -0.083637,
-  "sharpe": -2.756638,
+  "sharpe": -2.753238,
   "rolling_vol_20d": [
    [
     "2026-12-07",
@@ -72,7 +72,7 @@
    ],
    [
     "2026-12-29",
-    0.222117
+    0.22211
    ]
   ],
   "drawdown": [
@@ -1014,374 +1014,374 @@
    ],
    [
     1798561800,
-    -0.073376
+    -0.073375
    ],
    [
     1798565400,
-    -0.072242
+    -0.07215
    ]
   ]
  },
  "ex_ante": {
   "available": true,
   "lookback_days": 252,
-  "vol": 0.127657,
-  "var_95_hist": 0.011506,
-  "es_95_hist": 0.017633,
-  "var_95_param": 0.013227,
-  "es_95_param": 0.016588,
-  "beta": 0.76453
+  "vol": 0.127738,
+  "var_95_hist": 0.011511,
+  "es_95_hist": 0.017646,
+  "var_95_param": 0.013236,
+  "es_95_param": 0.016598,
+  "beta": 0.765102
  },
  "positions": [
   {
    "ticker": "GOOGL",
-   "weight": 0.061011,
-   "vol": 0.34891,
-   "beta": 1.241245,
-   "risk_contribution": 0.102508
+   "weight": 0.061018,
+   "vol": 0.348902,
+   "beta": 1.241194,
+   "risk_contribution": 0.102432
   },
   {
    "ticker": "MSFT",
-   "weight": 0.067965,
-   "vol": 0.352014,
-   "beta": 0.99328,
-   "risk_contribution": 0.101912
+   "weight": 0.067992,
+   "vol": 0.351997,
+   "beta": 0.993155,
+   "risk_contribution": 0.101851
   },
   {
    "ticker": "AVGO",
-   "weight": 0.039955,
-   "vol": 0.496641,
-   "beta": 1.958195,
-   "risk_contribution": 0.095201
+   "weight": 0.039995,
+   "vol": 0.496627,
+   "beta": 1.958111,
+   "risk_contribution": 0.095271
   },
   {
    "ticker": "AMZN",
-   "weight": 0.053584,
-   "vol": 0.349467,
-   "beta": 1.225222,
-   "risk_contribution": 0.094987
+   "weight": 0.053604,
+   "vol": 0.349461,
+   "beta": 1.225187,
+   "risk_contribution": 0.09495
   },
   {
    "ticker": "AAPL",
-   "weight": 0.099108,
-   "vol": 0.253556,
-   "beta": 0.598051,
-   "risk_contribution": 0.09289
+   "weight": 0.099198,
+   "vol": 0.253526,
+   "beta": 0.597833,
+   "risk_contribution": 0.092858
   },
   {
    "ticker": "AMD",
-   "weight": 0.017028,
-   "vol": 0.782246,
-   "beta": 3.273241,
-   "risk_contribution": 0.064173
+   "weight": 0.017066,
+   "vol": 0.782205,
+   "beta": 3.272971,
+   "risk_contribution": 0.064305
   },
   {
    "ticker": "MU",
-   "weight": 0.016503,
-   "vol": 0.888368,
-   "beta": 3.225936,
-   "risk_contribution": 0.054335
+   "weight": 0.016539,
+   "vol": 0.888274,
+   "beta": 3.225485,
+   "risk_contribution": 0.054441
   },
   {
    "ticker": "META",
-   "weight": 0.03089,
-   "vol": 0.435311,
-   "beta": 1.333847,
-   "risk_contribution": 0.053238
+   "weight": 0.030933,
+   "vol": 0.435286,
+   "beta": 1.333622,
+   "risk_contribution": 0.053273
   },
   {
    "ticker": "TSLA",
-   "weight": 0.02202,
+   "weight": 0.022028,
    "vol": 0.482952,
-   "beta": 1.973747,
-   "risk_contribution": 0.051702
+   "beta": 1.973811,
+   "risk_contribution": 0.051699
   },
   {
    "ticker": "BRK.B",
-   "weight": 0.109343,
-   "vol": 0.15103,
-   "beta": 0.1279,
-   "risk_contribution": 0.033773
+   "weight": 0.109314,
+   "vol": 0.151031,
+   "beta": 0.127924,
+   "risk_contribution": 0.033701
   },
   {
    "ticker": "PLTR",
-   "weight": 0.009806,
-   "vol": 0.616572,
-   "beta": 1.853744,
-   "risk_contribution": 0.023493
+   "weight": 0.009804,
+   "vol": 0.616573,
+   "beta": 1.853887,
+   "risk_contribution": 0.023476
   },
   {
    "ticker": "INTC",
-   "weight": 0.005851,
-   "vol": 0.875685,
-   "beta": 3.131035,
-   "risk_contribution": 0.020153
+   "weight": 0.005865,
+   "vol": 0.875645,
+   "beta": 3.130752,
+   "risk_contribution": 0.020195
   },
   {
    "ticker": "CSCO",
-   "weight": 0.011297,
-   "vol": 0.398866,
-   "beta": 1.289832,
-   "risk_contribution": 0.017092
+   "weight": 0.011318,
+   "vol": 0.398949,
+   "beta": 1.289728,
+   "risk_contribution": 0.017119
   },
   {
    "ticker": "LRCX",
-   "weight": 0.004661,
-   "vol": 0.732604,
-   "beta": 3.146982,
-   "risk_contribution": 0.015416
+   "weight": 0.004665,
+   "vol": 0.732577,
+   "beta": 3.146864,
+   "risk_contribution": 0.015427
   },
   {
    "ticker": "JPM",
-   "weight": 0.016334,
-   "vol": 0.226733,
-   "beta": 0.767997,
-   "risk_contribution": 0.015135
+   "weight": 0.016339,
+   "vol": 0.226732,
+   "beta": 0.767977,
+   "risk_contribution": 0.015126
   },
   {
    "ticker": "AMAT",
-   "weight": 0.004829,
-   "vol": 0.6862,
-   "beta": 2.854143,
-   "risk_contribution": 0.014068
+   "weight": 0.004836,
+   "vol": 0.686157,
+   "beta": 2.853916,
+   "risk_contribution": 0.014086
   },
   {
    "ticker": "ANET",
-   "weight": 0.005058,
-   "vol": 0.600655,
-   "beta": 2.289974,
-   "risk_contribution": 0.013542
+   "weight": 0.005065,
+   "vol": 0.600642,
+   "beta": 2.289889,
+   "risk_contribution": 0.013556
   },
   {
    "ticker": "PANW",
-   "weight": 0.008233,
-   "vol": 0.555355,
-   "beta": 1.195112,
+   "weight": 0.008236,
+   "vol": 0.555368,
+   "beta": 1.195205,
    "risk_contribution": 0.013378
   },
   {
    "ticker": "TXN",
-   "weight": 0.005473,
-   "vol": 0.495545,
-   "beta": 1.804458,
-   "risk_contribution": 0.010433
+   "weight": 0.005479,
+   "vol": 0.495527,
+   "beta": 1.80432,
+   "risk_contribution": 0.010441
   },
   {
    "ticker": "LLY",
-   "weight": 0.021057,
-   "vol": 0.350756,
-   "beta": 0.278629,
-   "risk_contribution": 0.009701
+   "weight": 0.021039,
+   "vol": 0.350757,
+   "beta": 0.278757,
+   "risk_contribution": 0.009674
   },
   {
    "ticker": "GE",
-   "weight": 0.00728,
-   "vol": 0.352955,
-   "beta": 1.168494,
-   "risk_contribution": 0.009672
+   "weight": 0.007281,
+   "vol": 0.352942,
+   "beta": 1.168398,
+   "risk_contribution": 0.009665
   },
   {
    "ticker": "CAT",
-   "weight": 0.005369,
+   "weight": 0.005371,
    "vol": 0.434703,
-   "beta": 1.759859,
-   "risk_contribution": 0.009625
+   "beta": 1.759901,
+   "risk_contribution": 0.009626
   },
   {
    "ticker": "CRWD",
-   "weight": 0.005422,
-   "vol": 0.617652,
-   "beta": 1.227239,
-   "risk_contribution": 0.009019
+   "weight": 0.005418,
+   "vol": 0.617649,
+   "beta": 1.227434,
+   "risk_contribution": 0.009009
   },
   {
    "ticker": "GEV",
-   "weight": 0.004286,
-   "vol": 0.544043,
-   "beta": 1.863282,
-   "risk_contribution": 0.008427
+   "weight": 0.004283,
+   "vol": 0.54405,
+   "beta": 1.863435,
+   "risk_contribution": 0.008421
   },
   {
    "ticker": "V",
-   "weight": 0.014917,
-   "vol": 0.228254,
-   "beta": 0.343726,
-   "risk_contribution": 0.007974
+   "weight": 0.014909,
+   "vol": 0.22826,
+   "beta": 0.343804,
+   "risk_contribution": 0.007959
   },
   {
    "ticker": "GS",
-   "weight": 0.004658,
-   "vol": 0.339395,
-   "beta": 1.535073,
-   "risk_contribution": 0.00796
+   "weight": 0.00466,
+   "vol": 0.339392,
+   "beta": 1.535091,
+   "risk_contribution": 0.007958
   },
   {
    "ticker": "MS",
-   "weight": 0.003928,
-   "vol": 0.305141,
-   "beta": 1.370634,
-   "risk_contribution": 0.006205
+   "weight": 0.003929,
+   "vol": 0.305137,
+   "beta": 1.370639,
+   "risk_contribution": 0.006203
   },
   {
    "ticker": "C",
-   "weight": 0.004314,
-   "vol": 0.302829,
-   "beta": 1.200342,
-   "risk_contribution": 0.005992
+   "weight": 0.004315,
+   "vol": 0.302827,
+   "beta": 1.200365,
+   "risk_contribution": 0.005989
   },
   {
    "ticker": "IBM",
-   "weight": 0.005253,
-   "vol": 0.500183,
-   "beta": 0.777337,
-   "risk_contribution": 0.005668
+   "weight": 0.005255,
+   "vol": 0.50019,
+   "beta": 0.777324,
+   "risk_contribution": 0.005665
   },
   {
    "ticker": "BAC",
    "weight": 0.006054,
    "vol": 0.22883,
-   "beta": 0.751453,
-   "risk_contribution": 0.005527
+   "beta": 0.751484,
+   "risk_contribution": 0.005523
   },
   {
    "ticker": "MA",
-   "weight": 0.010824,
-   "vol": 0.233929,
-   "beta": 0.304806,
-   "risk_contribution": 0.00542
+   "weight": 0.010816,
+   "vol": 0.233928,
+   "beta": 0.304936,
+   "risk_contribution": 0.00541
   },
   {
    "ticker": "HD",
-   "weight": 0.006534,
-   "vol": 0.268908,
-   "beta": 0.566245,
-   "risk_contribution": 0.004308
+   "weight": 0.006532,
+   "vol": 0.268914,
+   "beta": 0.566277,
+   "risk_contribution": 0.0043
   },
   {
    "ticker": "TMO",
-   "weight": 0.005328,
-   "vol": 0.310839,
-   "beta": 0.670873,
-   "risk_contribution": 0.004084
+   "weight": 0.005324,
+   "vol": 0.310842,
+   "beta": 0.671006,
+   "risk_contribution": 0.004078
   },
   {
    "ticker": "WFC",
    "weight": 0.004785,
-   "vol": 0.2634,
-   "beta": 0.679735,
-   "risk_contribution": 0.003922
+   "vol": 0.263401,
+   "beta": 0.679751,
+   "risk_contribution": 0.003919
   },
   {
    "ticker": "NFLX",
-   "weight": 0.005307,
-   "vol": 0.358692,
-   "beta": 0.447527,
-   "risk_contribution": 0.00389
+   "weight": 0.005319,
+   "vol": 0.358596,
+   "beta": 0.447058,
+   "risk_contribution": 0.003889
   },
   {
    "ticker": "AMGN",
-   "weight": 0.005081,
-   "vol": 0.292123,
-   "beta": 0.474906,
-   "risk_contribution": 0.002844
+   "weight": 0.005078,
+   "vol": 0.292122,
+   "beta": 0.475063,
+   "risk_contribution": 0.002839
   },
   {
    "ticker": "UNH",
-   "weight": 0.006255,
-   "vol": 0.364337,
-   "beta": 0.343844,
-   "risk_contribution": 0.002749
+   "weight": 0.00625,
+   "vol": 0.364346,
+   "beta": 0.343945,
+   "risk_contribution": 0.002743
   },
   {
    "ticker": "RTX",
-   "weight": 0.005587,
-   "vol": 0.257706,
-   "beta": 0.324168,
-   "risk_contribution": 0.002099
+   "weight": 0.005584,
+   "vol": 0.257716,
+   "beta": 0.3242,
+   "risk_contribution": 0.002095
   },
   {
    "ticker": "MRK",
-   "weight": 0.006744,
-   "vol": 0.294939,
-   "beta": 0.242414,
-   "risk_contribution": 0.002092
+   "weight": 0.006735,
+   "vol": 0.29495,
+   "beta": 0.242612,
+   "risk_contribution": 0.002087
   },
   {
    "ticker": "GILD",
-   "weight": 0.004081,
-   "vol": 0.27921,
-   "beta": 0.35516,
-   "risk_contribution": 0.002072
+   "weight": 0.004073,
+   "vol": 0.279207,
+   "beta": 0.355484,
+   "risk_contribution": 0.002067
   },
   {
    "ticker": "WMT",
-   "weight": 0.010864,
-   "vol": 0.258985,
-   "beta": 0.053305,
-   "risk_contribution": 0.001244
+   "weight": 0.01086,
+   "vol": 0.258986,
+   "beta": 0.053348,
+   "risk_contribution": 0.001238
   },
   {
    "ticker": "LIN",
-   "weight": 0.004627,
-   "vol": 0.189209,
-   "beta": 0.209038,
-   "risk_contribution": 0.000998
+   "weight": 0.004624,
+   "vol": 0.189208,
+   "beta": 0.209164,
+   "risk_contribution": 0.000997
   },
   {
    "ticker": "PG",
-   "weight": 0.008008,
-   "vol": 0.204133,
-   "beta": 0.011926,
-   "risk_contribution": 0.000899
+   "weight": 0.008005,
+   "vol": 0.204137,
+   "beta": 0.011934,
+   "risk_contribution": 0.000895
   },
   {
    "ticker": "PM",
-   "weight": 0.005697,
-   "vol": 0.284867,
-   "beta": 0.055691,
-   "risk_contribution": 0.000693
+   "weight": 0.005696,
+   "vol": 0.284866,
+   "beta": 0.055668,
+   "risk_contribution": 0.000689
   },
   {
    "ticker": "JNJ",
-   "weight": 0.012326,
-   "vol": 0.215152,
-   "beta": -0.008653,
-   "risk_contribution": 0.000684
+   "weight": 0.012314,
+   "vol": 0.215166,
+   "beta": -0.008514,
+   "risk_contribution": 0.000679
   },
   {
    "ticker": "ABBV",
-   "weight": 0.010308,
-   "vol": 0.251626,
-   "beta": -0.002788,
-   "risk_contribution": 0.000661
+   "weight": 0.010295,
+   "vol": 0.251618,
+   "beta": -0.002579,
+   "risk_contribution": 0.000658
   },
   {
    "ticker": "COST",
-   "weight": 0.009086,
+   "weight": 0.009085,
    "vol": 0.203005,
-   "beta": -0.099595,
-   "risk_contribution": -0.000437
+   "beta": -0.099598,
+   "risk_contribution": -0.000441
   },
   {
    "ticker": "KO",
    "weight": 0.007164,
-   "vol": 0.189483,
-   "beta": -0.184519,
-   "risk_contribution": -0.000984
+   "vol": 0.18948,
+   "beta": -0.184584,
+   "risk_contribution": -0.000987
   },
   {
    "ticker": "CVX",
-   "weight": 0.008318,
-   "vol": 0.256131,
-   "beta": -0.361656,
-   "risk_contribution": -0.003885
+   "weight": 0.008317,
+   "vol": 0.256132,
+   "beta": -0.361638,
+   "risk_contribution": -0.003883
   },
   {
    "ticker": "XOM",
-   "weight": 0.013277,
-   "vol": 0.279768,
-   "beta": -0.379923,
-   "risk_contribution": -0.006552
+   "weight": 0.013282,
+   "vol": 0.279782,
+   "beta": -0.379963,
+   "risk_contribution": -0.006551
   }
  ],
  "correlation": {
@@ -1452,7 +1452,7 @@
     -0.249,
     0.336,
     0.404,
-    -0.019,
+    -0.02,
     0.245,
     -0.03,
     0.278,
@@ -1521,7 +1521,7 @@
     0.277,
     -0.059,
     0.307,
-    0.06,
+    0.059,
     0.24,
     0.088,
     0.131,
@@ -1531,14 +1531,14 @@
     0.178,
     0.182,
     0.275,
-    0.018,
+    0.017,
     -0.03,
     0.248,
     0.006,
     0.261,
     0.208,
     0.271,
-    0.051,
+    0.05,
     0.291,
     0.281
    ],
@@ -1586,9 +1586,9 @@
     0.218,
     0.078,
     0.187,
-    0.095,
+    0.094,
     0.227,
-    0.0,
+    0.001,
     0.262,
     0.066,
     0.101,
@@ -1604,8 +1604,8 @@
     0.326,
     0.362,
     0.061,
-    0.306,
-    0.219,
+    0.305,
+    0.218,
     0.219,
     0.105,
     -0.217,
@@ -1621,7 +1621,7 @@
     0.085,
     0.296,
     -0.076,
-    -0.011,
+    -0.01,
     0.151,
     0.066,
     0.219,
@@ -1653,10 +1653,10 @@
     0.622,
     1.0,
     0.306,
-    0.428,
+    0.427,
     0.36,
     0.007,
-    0.282,
+    0.281,
     0.175,
     0.239,
     0.216,
@@ -1683,7 +1683,7 @@
     0.195,
     0.131,
     0.2,
-    0.168,
+    0.169,
     0.219,
     0.107,
     0.006,
@@ -1755,7 +1755,7 @@
     0.17,
     0.212,
     0.326,
-    0.428,
+    0.427,
     0.249,
     1.0,
     0.334,
@@ -1775,7 +1775,7 @@
     -0.219,
     0.102,
     0.034,
-    0.217,
+    0.216,
     -0.125,
     -0.0,
     0.136,
@@ -1892,7 +1892,7 @@
     -0.052,
     0.022,
     0.276,
-    0.132,
+    0.133,
     0.078,
     0.593,
     -0.103,
@@ -1904,14 +1904,14 @@
     0.037,
     -0.078,
     0.456,
-    -0.003
+    -0.002
    ],
    [
     -0.157,
     0.081,
     0.175,
-    0.306,
-    0.282,
+    0.305,
+    0.281,
     0.631,
     0.269,
     0.515,
@@ -1941,7 +1941,7 @@
     -0.16,
     0.025,
     0.556,
-    0.235,
+    0.236,
     0.61,
     0.144,
     -0.056,
@@ -1962,7 +1962,7 @@
     -0.249,
     -0.036,
     0.045,
-    0.219,
+    0.218,
     0.175,
     0.551,
     0.15,
@@ -1985,18 +1985,18 @@
     -0.295,
     0.296,
     -0.311,
-    -0.041,
+    -0.04,
     -0.047,
     0.025,
     0.126,
     0.656,
     -0.204,
     0.046,
-    0.565,
+    0.564,
     0.155,
     0.614,
     0.105,
-    -0.091,
+    -0.092,
     -0.012,
     0.021,
     0.502,
@@ -2036,7 +2036,7 @@
     0.063,
     0.119,
     0.494,
-    -0.035,
+    -0.036,
     0.19,
     0.312,
     0.204,
@@ -2052,7 +2052,7 @@
     0.152,
     0.231,
     0.296,
-    0.294,
+    0.293,
     0.762,
     0.302,
     0.667,
@@ -2115,7 +2115,7 @@
     0.171
    ],
    [
-    -0.019,
+    -0.02,
     -0.081,
     -0.113,
     -0.217,
@@ -2129,7 +2129,7 @@
     -0.059,
     -0.029,
     1.0,
-    0.096,
+    0.095,
     0.039,
     0.067,
     -0.043,
@@ -2180,13 +2180,13 @@
     -0.205,
     0.144,
     0.183,
-    0.096,
+    0.095,
     1.0,
     -0.078,
     0.412,
     0.159,
     0.552,
-    -0.085,
+    -0.086,
     0.367,
     0.064,
     -0.183,
@@ -2236,7 +2236,7 @@
     -0.078,
     1.0,
     -0.051,
-    -0.009,
+    -0.01,
     -0.032,
     0.285,
     -0.098,
@@ -2257,15 +2257,15 @@
     0.469,
     0.079,
     -0.002,
-    0.249,
+    0.25,
     0.02,
     0.57,
     0.471,
     0.226,
     0.41,
     0.398,
-    0.002,
-    0.361,
+    0.001,
+    0.36,
     0.353,
     -0.047,
     0.419
@@ -2338,7 +2338,7 @@
     0.883,
     -0.043,
     0.159,
-    -0.009,
+    -0.01,
     0.148,
     1.0,
     0.199,
@@ -2346,12 +2346,12 @@
     0.243,
     -0.035,
     0.056,
-    0.278,
+    0.279,
     0.16,
     0.266,
     0.193,
-    0.324,
-    0.227,
+    0.325,
+    0.228,
     0.352,
     -0.157,
     0.169,
@@ -2407,7 +2407,7 @@
     0.054,
     -0.159,
     0.208,
-    0.187,
+    0.188,
     -0.118,
     -0.127,
     -0.067,
@@ -2422,7 +2422,7 @@
     -0.118,
     0.137,
     -0.008,
-    -0.166,
+    -0.165,
     0.496,
     -0.101
    ],
@@ -2441,7 +2441,7 @@
     0.183,
     0.17,
     -0.062,
-    -0.085,
+    -0.086,
     0.285,
     -0.052,
     0.15,
@@ -2466,7 +2466,7 @@
     0.2,
     0.198,
     0.315,
-    0.019,
+    0.018,
     0.324,
     0.201,
     0.114,
@@ -2571,7 +2571,7 @@
     -0.032,
     0.038,
     -0.102,
-    -0.098,
+    -0.097,
     -0.21,
     0.006,
     -0.23,
@@ -2652,7 +2652,7 @@
     0.447,
     -0.145,
     0.427,
-    0.278,
+    0.279,
     0.251,
     -0.105,
     0.395,
@@ -2693,7 +2693,7 @@
     0.296,
     0.271,
     0.272,
-    0.217,
+    0.216,
     0.232,
     0.167,
     0.329,
@@ -2726,7 +2726,7 @@
     0.21,
     0.107,
     0.052,
-    0.226,
+    0.227,
     0.217,
     0.4,
     0.383,
@@ -2750,7 +2750,7 @@
     0.236,
     -0.314,
     -0.311,
-    -0.035,
+    -0.036,
     0.25,
     0.153,
     0.43,
@@ -2771,7 +2771,7 @@
     -0.061,
     -0.254,
     0.467,
-    0.105,
+    0.106,
     -0.163,
     -0.308,
     -0.251,
@@ -2794,14 +2794,14 @@
     0.183,
     0.219,
     -0.072,
-    -0.011,
+    -0.01,
     0.054,
     -0.2,
     -0.0,
     0.026,
     0.455,
     -0.088,
-    -0.041,
+    -0.04,
     0.19,
     0.199,
     0.046,
@@ -2832,7 +2832,7 @@
     0.097,
     0.505,
     -0.095,
-    0.001,
+    0.002,
     0.124,
     -0.007,
     0.046,
@@ -2860,7 +2860,7 @@
     0.255,
     -0.003,
     0.4,
-    0.324,
+    0.325,
     0.193,
     0.037,
     0.302,
@@ -2891,7 +2891,7 @@
     0.326,
     0.218,
     -0.046,
-    0.354,
+    0.355,
     0.178
    ],
    [
@@ -2912,7 +2912,7 @@
     0.159,
     0.02,
     0.096,
-    0.227,
+    0.228,
     0.166,
     0.054,
     0.165,
@@ -3000,7 +3000,7 @@
    ],
    [
     -0.141,
-    0.06,
+    0.059,
     0.068,
     0.276,
     0.207,
@@ -3121,14 +3121,14 @@
     0.041,
     0.179,
     0.16,
-    0.187,
+    0.188,
     0.131,
     0.132,
     -0.047,
     -0.016,
     0.174,
     0.553,
-    0.105,
+    0.106,
     0.214,
     0.215,
     -0.01,
@@ -3138,7 +3138,7 @@
     1.0,
     0.104,
     -0.005,
-    0.21,
+    0.209,
     0.189,
     0.114,
     0.132,
@@ -3165,7 +3165,7 @@
     0.381,
     -0.043,
     0.556,
-    0.565,
+    0.564,
     0.279,
     -0.02,
     -0.103,
@@ -3194,7 +3194,7 @@
     -0.04,
     -0.077,
     -0.079,
-    0.032,
+    0.033,
     0.417,
     0.606,
     0.178,
@@ -3216,7 +3216,7 @@
     0.083,
     0.325,
     -0.052,
-    0.235,
+    0.236,
     0.155,
     0.077,
     0.018,
@@ -3244,7 +3244,7 @@
     1.0,
     0.101,
     0.135,
-    0.017,
+    0.018,
     0.236,
     -0.079,
     0.319,
@@ -3291,7 +3291,7 @@
     0.341,
     0.544,
     -0.029,
-    0.21,
+    0.209,
     0.616,
     0.101,
     1.0,
@@ -3315,7 +3315,7 @@
     0.081,
     0.244,
     0.123,
-    0.168,
+    0.169,
     0.102,
     0.217,
     0.082,
@@ -3371,9 +3371,9 @@
     0.02,
     0.192,
     0.003,
-    0.132,
+    0.133,
     -0.056,
-    -0.091,
+    -0.092,
     0.111,
     0.313,
     -0.03,
@@ -3397,21 +3397,21 @@
     0.095,
     0.114,
     -0.077,
-    0.017,
+    0.018,
     -0.194,
     0.103,
     1.0,
     0.208,
-    0.176,
+    0.177,
     -0.001,
-    -0.117,
+    -0.118,
     0.06,
-    -0.138,
+    -0.139,
     -0.02,
-    0.161,
+    0.162,
     0.055,
     -0.152,
-    0.214,
+    0.215,
     0.034
    ],
    [
@@ -3430,7 +3430,7 @@
     0.27,
     -0.032,
     0.023,
-    0.249,
+    0.25,
     -0.057,
     0.296,
     0.096,
@@ -3486,12 +3486,12 @@
     0.32,
     0.217,
     0.533,
-    0.019,
+    0.018,
     0.272,
     -0.102,
     -0.08,
     0.321,
-    0.226,
+    0.227,
     0.279,
     0.505,
     0.417,
@@ -3500,11 +3500,11 @@
     0.013,
     0.237,
     0.204,
-    0.032,
+    0.033,
     -0.079,
     0.09,
     0.279,
-    0.176,
+    0.177,
     0.109,
     1.0,
     -0.0,
@@ -3520,7 +3520,7 @@
    ],
    [
     -0.074,
-    0.018,
+    0.017,
     0.218,
     0.269,
     0.32,
@@ -3540,7 +3540,7 @@
     -0.103,
     0.324,
     -0.194,
-    -0.098,
+    -0.097,
     0.297,
     -0.254,
     0.217,
@@ -3582,7 +3582,7 @@
     -0.082,
     0.712,
     0.779,
-    0.294,
+    0.293,
     -0.127,
     -0.146,
     -0.151,
@@ -3597,7 +3597,7 @@
     -0.251,
     0.4,
     -0.298,
-    0.001,
+    0.002,
     0.047,
     0.008,
     0.268,
@@ -3608,7 +3608,7 @@
     0.175,
     0.73,
     0.152,
-    -0.117,
+    -0.118,
     -0.028,
     0.045,
     0.598,
@@ -3616,7 +3616,7 @@
     0.189,
     0.932,
     0.568,
-    0.0,
+    0.001,
     0.462,
     0.65,
     -0.045,
@@ -3677,7 +3677,7 @@
    [
     -0.177,
     0.006,
-    0.095,
+    0.094,
     0.278,
     0.253,
     0.623,
@@ -3712,7 +3712,7 @@
     0.181,
     0.72,
     0.173,
-    -0.138,
+    -0.139,
     -0.011,
     0.039,
     0.59,
@@ -3723,7 +3723,7 @@
     -0.011,
     0.452,
     0.67,
-    -0.021,
+    -0.02,
     0.527
    ],
    [
@@ -3781,7 +3781,7 @@
    [
     0.265,
     0.208,
-    0.0,
+    0.001,
     0.029,
     -0.035,
     -0.102,
@@ -3794,7 +3794,7 @@
     0.203,
     0.09,
     0.211,
-    0.002,
+    0.001,
     0.151,
     0.203,
     0.137,
@@ -3816,11 +3816,11 @@
     -0.074,
     0.11,
     0.022,
-    0.161,
+    0.162,
     0.005,
     0.263,
     -0.071,
-    0.0,
+    0.001,
     0.131,
     -0.011,
     0.06,
@@ -3846,7 +3846,7 @@
     0.246,
     -0.149,
     0.049,
-    0.361,
+    0.36,
     -0.023,
     0.255,
     -0.008,
@@ -3884,7 +3884,7 @@
    ],
    [
     -0.141,
-    0.051,
+    0.05,
     0.066,
     0.206,
     0.203,
@@ -3901,7 +3901,7 @@
     0.353,
     -0.111,
     -0.144,
-    -0.166,
+    -0.165,
     0.205,
     -0.249,
     -0.127,
@@ -3962,7 +3962,7 @@
     0.192,
     0.347,
     0.458,
-    0.354,
+    0.355,
     0.081,
     0.065,
     -0.089,
@@ -3972,13 +3972,13 @@
     -0.007,
     -0.01,
     0.155,
-    0.214,
+    0.215,
     0.113,
     0.579,
     -0.1,
     -0.045,
     0.108,
-    -0.021,
+    -0.02,
     0.019,
     0.179,
     0.072,
@@ -3995,7 +3995,7 @@
     0.441,
     0.304,
     0.453,
-    -0.003,
+    -0.002,
     0.455,
     0.409,
     0.696,
@@ -4048,98 +4048,98 @@
    "end": "2020-03-23",
    "benchmark_return": -0.33925,
    "benchmark_is_approximate": false,
-   "fund_return": -0.253986,
-   "fund_usd": -2356375.241269,
+   "fund_return": -0.254074,
+   "fund_usd": -2357423.023552,
    "estimated_positions": 2,
    "positions": [
     {
      "ticker": "BRK.B",
      "return": -0.29275,
-     "impact": -0.03201,
+     "impact": -0.032002,
      "estimated": false
     },
     {
      "ticker": "AAPL",
      "return": -0.306687,
-     "impact": -0.030395,
+     "impact": -0.030423,
      "estimated": false
     },
     {
      "ticker": "GOOGL",
      "return": -0.308708,
-     "impact": -0.018835,
+     "impact": -0.018837,
      "estimated": false
     },
     {
      "ticker": "MSFT",
-     "return": -0.273922,
-     "impact": -0.018617,
+     "return": -0.273921,
+     "impact": -0.018625,
      "estimated": false
     },
     {
      "ticker": "AVGO",
      "return": -0.376735,
-     "impact": -0.015053,
+     "impact": -0.015068,
      "estimated": false
     },
     {
      "ticker": "TSLA",
      "return": -0.526618,
-     "impact": -0.011596,
+     "impact": -0.0116,
      "estimated": false
     },
     {
      "ticker": "META",
      "return": -0.319049,
-     "impact": -0.009855,
+     "impact": -0.009869,
      "estimated": false
     },
     {
      "ticker": "JPM",
      "return": -0.425195,
-     "impact": -0.006945,
+     "impact": -0.006947,
      "estimated": false
     },
     {
      "ticker": "AMZN",
      "return": -0.123209,
-     "impact": -0.006602,
+     "impact": -0.006605,
      "estimated": false
     },
     {
      "ticker": "XOM",
      "return": -0.478787,
-     "impact": -0.006357,
+     "impact": -0.006359,
      "estimated": false
     },
     {
      "ticker": "PLTR",
-     "return": -0.628882,
-     "impact": -0.006167,
+     "return": -0.628931,
+     "impact": -0.006166,
      "estimated": true
     },
     {
      "ticker": "MU",
      "return": -0.362394,
-     "impact": -0.005981,
+     "impact": -0.005994,
      "estimated": false
     },
     {
      "ticker": "V",
      "return": -0.363649,
-     "impact": -0.005424,
+     "impact": -0.005422,
      "estimated": false
     },
     {
      "ticker": "AMD",
      "return": -0.293039,
-     "impact": -0.00499,
+     "impact": -0.005001,
      "estimated": false
     },
     {
      "ticker": "MA",
      "return": -0.409972,
-     "impact": -0.004438,
+     "impact": -0.004434,
      "estimated": false
     },
     {
@@ -4151,31 +4151,31 @@
     {
      "ticker": "GE",
      "return": -0.514983,
-     "impact": -0.003749,
+     "impact": -0.00375,
      "estimated": false
     },
     {
      "ticker": "PANW",
      "return": -0.412328,
-     "impact": -0.003395,
+     "impact": -0.003396,
      "estimated": false
     },
     {
      "ticker": "LLY",
      "return": -0.154654,
-     "impact": -0.003257,
+     "impact": -0.003254,
      "estimated": false
     },
     {
      "ticker": "ABBV",
      "return": -0.31485,
-     "impact": -0.003245,
+     "impact": -0.003241,
      "estimated": false
     },
     {
      "ticker": "JNJ",
      "return": -0.249035,
-     "impact": -0.00307,
+     "impact": -0.003067,
      "estimated": false
     },
     {
@@ -4187,25 +4187,25 @@
     {
      "ticker": "CSCO",
      "return": -0.252538,
-     "impact": -0.002853,
+     "impact": -0.002858,
      "estimated": false
     },
     {
      "ticker": "RTX",
      "return": -0.502588,
-     "impact": -0.002808,
+     "impact": -0.002806,
      "estimated": false
     },
     {
      "ticker": "GEV",
-     "return": -0.632118,
-     "impact": -0.002709,
+     "return": -0.63217,
+     "impact": -0.002708,
      "estimated": true
     },
     {
      "ticker": "KO",
      "return": -0.36608,
-     "impact": -0.002623,
+     "impact": -0.002622,
      "estimated": false
     },
     {
@@ -4217,7 +4217,7 @@
     {
      "ticker": "UNH",
      "return": -0.358999,
-     "impact": -0.002246,
+     "impact": -0.002244,
      "estimated": false
     },
     {
@@ -4228,44 +4228,44 @@
     },
     {
      "ticker": "HD",
-     "return": -0.329024,
-     "impact": -0.00215,
+     "return": -0.329025,
+     "impact": -0.002149,
      "estimated": false
     },
     {
      "ticker": "GS",
      "return": -0.427821,
-     "impact": -0.001993,
+     "impact": -0.001994,
      "estimated": false
     },
     {
      "ticker": "MS",
      "return": -0.506127,
-     "impact": -0.001988,
+     "impact": -0.001989,
      "estimated": false
     },
     {
      "ticker": "LRCX",
      "return": -0.422345,
-     "impact": -0.001969,
-     "estimated": false
-    },
-    {
-     "ticker": "IBM",
-     "return": -0.371802,
-     "impact": -0.001953,
+     "impact": -0.00197,
      "estimated": false
     },
     {
      "ticker": "AMAT",
      "return": -0.404094,
-     "impact": -0.001951,
+     "impact": -0.001954,
+     "estimated": false
+    },
+    {
+     "ticker": "IBM",
+     "return": -0.371801,
+     "impact": -0.001954,
      "estimated": false
     },
     {
      "ticker": "PG",
      "return": -0.221142,
-     "impact": -0.001771,
+     "impact": -0.00177,
      "estimated": false
     },
     {
@@ -4283,61 +4283,61 @@
     {
      "ticker": "INTC",
      "return": -0.261213,
-     "impact": -0.001528,
+     "impact": -0.001532,
      "estimated": false
     },
     {
      "ticker": "LIN",
      "return": -0.322608,
-     "impact": -0.001493,
+     "impact": -0.001492,
      "estimated": false
     },
     {
      "ticker": "TXN",
      "return": -0.260572,
-     "impact": -0.001426,
+     "impact": -0.001428,
      "estimated": false
     },
     {
      "ticker": "ANET",
      "return": -0.280597,
-     "impact": -0.001419,
+     "impact": -0.001421,
      "estimated": false
     },
     {
      "ticker": "TMO",
      "return": -0.247961,
-     "impact": -0.001321,
+     "impact": -0.00132,
      "estimated": false
     },
     {
      "ticker": "MRK",
      "return": -0.183555,
-     "impact": -0.001238,
+     "impact": -0.001236,
      "estimated": false
     },
     {
      "ticker": "CRWD",
      "return": -0.220809,
-     "impact": -0.001197,
+     "impact": -0.001196,
      "estimated": false
     },
     {
      "ticker": "COST",
      "return": -0.116061,
-     "impact": -0.001055,
+     "impact": -0.001054,
      "estimated": false
     },
     {
      "ticker": "AMGN",
      "return": -0.166084,
-     "impact": -0.000844,
+     "impact": -0.000843,
      "estimated": false
     },
     {
      "ticker": "NFLX",
      "return": -0.067117,
-     "impact": -0.000356,
+     "impact": -0.000357,
      "estimated": false
     },
     {
@@ -4348,8 +4348,8 @@
     },
     {
      "ticker": "GILD",
-     "return": 0.08814,
-     "impact": 0.00036,
+     "return": 0.088139,
+     "impact": 0.000359,
      "estimated": false
     }
    ]
@@ -4361,128 +4361,128 @@
    "end": "2022-10-12",
    "benchmark_return": -0.254251,
    "benchmark_is_approximate": false,
-   "fund_return": -0.197854,
-   "fund_usd": -1835604.748027,
+   "fund_return": -0.198,
+   "fund_usd": -1837143.069709,
    "estimated_positions": 1,
    "positions": [
     {
      "ticker": "AAPL",
      "return": -0.236787,
-     "impact": -0.023467,
+     "impact": -0.023489,
      "estimated": false
     },
     {
      "ticker": "MSFT",
      "return": -0.32121,
-     "impact": -0.021831,
+     "impact": -0.02184,
      "estimated": false
     },
     {
      "ticker": "GOOGL",
      "return": -0.327133,
-     "impact": -0.019959,
+     "impact": -0.019961,
      "estimated": false
     },
     {
      "ticker": "META",
      "return": -0.623383,
-     "impact": -0.019256,
+     "impact": -0.019283,
      "estimated": false
     },
     {
      "ticker": "AMZN",
      "return": -0.337459,
-     "impact": -0.018083,
+     "impact": -0.018089,
      "estimated": false
     },
     {
      "ticker": "AVGO",
      "return": -0.335554,
-     "impact": -0.013407,
+     "impact": -0.013421,
      "estimated": false
     },
     {
      "ticker": "BRK.B",
      "return": -0.122311,
-     "impact": -0.013374,
+     "impact": -0.01337,
      "estimated": false
     },
     {
      "ticker": "AMD",
      "return": -0.614949,
-     "impact": -0.010471,
+     "impact": -0.010495,
      "estimated": false
     },
     {
      "ticker": "TSLA",
      "return": -0.4568,
-     "impact": -0.010059,
+     "impact": -0.010062,
      "estimated": false
     },
     {
      "ticker": "MU",
      "return": -0.446087,
-     "impact": -0.007362,
+     "impact": -0.007378,
      "estimated": false
     },
     {
      "ticker": "JPM",
      "return": -0.339021,
-     "impact": -0.005538,
+     "impact": -0.005539,
      "estimated": false
     },
     {
      "ticker": "PLTR",
      "return": -0.56449,
-     "impact": -0.005536,
+     "impact": -0.005534,
      "estimated": false
     },
     {
      "ticker": "CSCO",
      "return": -0.35873,
-     "impact": -0.004053,
+     "impact": -0.00406,
      "estimated": false
     },
     {
      "ticker": "NFLX",
      "return": -0.630263,
-     "impact": -0.003345,
+     "impact": -0.003352,
      "estimated": false
     },
     {
      "ticker": "INTC",
      "return": -0.511663,
-     "impact": -0.002994,
+     "impact": -0.003001,
      "estimated": false
     },
     {
      "ticker": "V",
      "return": -0.19077,
-     "impact": -0.002846,
+     "impact": -0.002844,
      "estimated": false
     },
     {
      "ticker": "LRCX",
      "return": -0.548733,
-     "impact": -0.002558,
+     "impact": -0.00256,
      "estimated": false
     },
     {
      "ticker": "AMAT",
      "return": -0.521488,
-     "impact": -0.002518,
+     "impact": -0.002522,
      "estimated": false
     },
     {
      "ticker": "MA",
      "return": -0.231594,
-     "impact": -0.002507,
+     "impact": -0.002505,
      "estimated": false
     },
     {
      "ticker": "GE",
      "return": -0.325062,
-     "impact": -0.002366,
+     "impact": -0.002367,
      "estimated": false
     },
     {
@@ -4493,8 +4493,8 @@
     },
     {
      "ticker": "GEV",
-     "return": -0.473741,
-     "impact": -0.00203,
+     "return": -0.47378,
+     "impact": -0.002029,
      "estimated": true
     },
     {
@@ -4524,24 +4524,24 @@
     {
      "ticker": "ANET",
      "return": -0.271302,
-     "impact": -0.001372,
+     "impact": -0.001374,
      "estimated": false
     },
     {
      "ticker": "CRWD",
      "return": -0.228609,
-     "impact": -0.00124,
-     "estimated": false
-    },
-    {
-     "ticker": "TMO",
-     "return": -0.222364,
-     "impact": -0.001185,
+     "impact": -0.001239,
      "estimated": false
     },
     {
      "ticker": "PANW",
      "return": -0.143842,
+     "impact": -0.001185,
+     "estimated": false
+    },
+    {
+     "ticker": "TMO",
+     "return": -0.222364,
      "impact": -0.001184,
      "estimated": false
     },
@@ -4554,12 +4554,12 @@
     {
      "ticker": "TXN",
      "return": -0.188864,
-     "impact": -0.001034,
+     "impact": -0.001035,
      "estimated": false
     },
     {
      "ticker": "WFC",
-     "return": -0.187938,
+     "return": -0.187937,
      "impact": -0.000899,
      "estimated": false
     },
@@ -4572,7 +4572,7 @@
     {
      "ticker": "LIN",
      "return": -0.188465,
-     "impact": -0.000872,
+     "impact": -0.000871,
      "estimated": false
     },
     {
@@ -4595,8 +4595,8 @@
     },
     {
      "ticker": "JNJ",
-     "return": -0.032915,
-     "impact": -0.000406,
+     "return": -0.032916,
+     "impact": -0.000405,
      "estimated": false
     },
     {
@@ -4638,13 +4638,13 @@
     {
      "ticker": "ABBV",
      "return": 0.063128,
-     "impact": 0.000651,
+     "impact": 0.00065,
      "estimated": false
     },
     {
      "ticker": "MRK",
-     "return": 0.206092,
-     "impact": 0.00139,
+     "return": 0.206093,
+     "impact": 0.001388,
      "estimated": false
     },
     {
@@ -4656,13 +4656,13 @@
     {
      "ticker": "LLY",
      "return": 0.207415,
-     "impact": 0.004368,
+     "impact": 0.004364,
      "estimated": false
     },
     {
      "ticker": "XOM",
-     "return": 0.597695,
-     "impact": 0.007935,
+     "return": 0.597694,
+     "impact": 0.007939,
      "estimated": false
     }
    ]
@@ -4674,134 +4674,134 @@
    "end": "2025-04-08",
    "benchmark_return": -0.189022,
    "benchmark_is_approximate": false,
-   "fund_return": -0.154293,
-   "fund_usd": -1431465.383703,
+   "fund_return": -0.154391,
+   "fund_usd": -1432518.551751,
    "estimated_positions": 0,
    "positions": [
     {
      "ticker": "AAPL",
      "return": -0.295871,
-     "impact": -0.029323,
+     "impact": -0.02935,
      "estimated": false
     },
     {
      "ticker": "GOOGL",
      "return": -0.218078,
-     "impact": -0.013305,
+     "impact": -0.013307,
      "estimated": false
     },
     {
      "ticker": "AMZN",
      "return": -0.246966,
-     "impact": -0.013234,
+     "impact": -0.013239,
      "estimated": false
     },
     {
      "ticker": "AVGO",
      "return": -0.315778,
-     "impact": -0.012617,
+     "impact": -0.01263,
      "estimated": false
     },
     {
      "ticker": "MSFT",
      "return": -0.143451,
-     "impact": -0.00975,
-     "estimated": false
-    },
-    {
-     "ticker": "TSLA",
-     "return": -0.384679,
-     "impact": -0.00847,
+     "impact": -0.009754,
      "estimated": false
     },
     {
      "ticker": "META",
      "return": -0.274047,
-     "impact": -0.008465,
+     "impact": -0.008477,
+     "estimated": false
+    },
+    {
+     "ticker": "TSLA",
+     "return": -0.384679,
+     "impact": -0.008474,
      "estimated": false
     },
     {
      "ticker": "MU",
      "return": -0.371164,
-     "impact": -0.006125,
+     "impact": -0.006139,
      "estimated": false
     },
     {
      "ticker": "AMD",
      "return": -0.318075,
-     "impact": -0.005416,
+     "impact": -0.005428,
      "estimated": false
     },
     {
      "ticker": "JPM",
      "return": -0.2186,
-     "impact": -0.003571,
+     "impact": -0.003572,
      "estimated": false
     },
     {
      "ticker": "LLY",
      "return": -0.162401,
-     "impact": -0.00342,
+     "impact": -0.003417,
      "estimated": false
     },
     {
      "ticker": "PLTR",
      "return": -0.310012,
-     "impact": -0.00304,
+     "impact": -0.003039,
      "estimated": false
     },
     {
      "ticker": "WMT",
      "return": -0.211398,
-     "impact": -0.002297,
+     "impact": -0.002296,
      "estimated": false
     },
     {
      "ticker": "PANW",
      "return": -0.25664,
-     "impact": -0.002113,
-     "estimated": false
-    },
-    {
-     "ticker": "V",
-     "return": -0.132196,
-     "impact": -0.001972,
+     "impact": -0.002114,
      "estimated": false
     },
     {
      "ticker": "CSCO",
      "return": -0.174196,
-     "impact": -0.001968,
+     "impact": -0.001972,
+     "estimated": false
+    },
+    {
+     "ticker": "V",
+     "return": -0.132196,
+     "impact": -0.001971,
      "estimated": false
     },
     {
      "ticker": "INTC",
      "return": -0.295101,
-     "impact": -0.001727,
+     "impact": -0.001731,
      "estimated": false
     },
     {
      "ticker": "MA",
-     "return": -0.155814,
-     "impact": -0.001687,
+     "return": -0.155813,
+     "impact": -0.001685,
      "estimated": false
     },
     {
      "ticker": "ANET",
      "return": -0.331216,
-     "impact": -0.001675,
+     "impact": -0.001677,
      "estimated": false
     },
     {
      "ticker": "CRWD",
      "return": -0.277914,
-     "impact": -0.001507,
+     "impact": -0.001506,
      "estimated": false
     },
     {
      "ticker": "LRCX",
      "return": -0.310611,
-     "impact": -0.001448,
+     "impact": -0.001449,
      "estimated": false
     },
     {
@@ -4825,7 +4825,7 @@
     {
      "ticker": "TXN",
      "return": -0.256265,
-     "impact": -0.001403,
+     "impact": -0.001404,
      "estimated": false
     },
     {
@@ -4842,8 +4842,8 @@
     },
     {
      "ticker": "AMAT",
-     "return": -0.257399,
-     "impact": -0.001243,
+     "return": -0.2574,
+     "impact": -0.001245,
      "estimated": false
     },
     {
@@ -4855,25 +4855,25 @@
     {
      "ticker": "XOM",
      "return": -0.086401,
-     "impact": -0.001147,
+     "impact": -0.001148,
      "estimated": false
     },
     {
      "ticker": "ABBV",
      "return": -0.109856,
-     "impact": -0.001132,
+     "impact": -0.001131,
      "estimated": false
     },
     {
      "ticker": "MS",
      "return": -0.287014,
-     "impact": -0.001127,
+     "impact": -0.001128,
      "estimated": false
     },
     {
      "ticker": "TMO",
      "return": -0.209463,
-     "impact": -0.001116,
+     "impact": -0.001115,
      "estimated": false
     },
     {
@@ -4891,7 +4891,7 @@
     {
      "ticker": "GEV",
      "return": -0.235368,
-     "impact": -0.001009,
+     "impact": -0.001008,
      "estimated": false
     },
     {
@@ -4903,19 +4903,19 @@
     {
      "ticker": "NFLX",
      "return": -0.165748,
-     "impact": -0.00088,
+     "impact": -0.000882,
      "estimated": false
     },
     {
      "ticker": "IBM",
      "return": -0.163779,
-     "impact": -0.00086,
+     "impact": -0.000861,
      "estimated": false
     },
     {
      "ticker": "JNJ",
      "return": -0.049971,
-     "impact": -0.000616,
+     "impact": -0.000615,
      "estimated": false
     },
     {
@@ -4933,7 +4933,7 @@
     {
      "ticker": "PG",
      "return": -0.048652,
-     "impact": -0.00039,
+     "impact": -0.000389,
      "estimated": false
     },
     {
@@ -4951,7 +4951,7 @@
     {
      "ticker": "GILD",
      "return": -0.034703,
-     "impact": -0.000142,
+     "impact": -0.000141,
      "estimated": false
     },
     {
@@ -4975,7 +4975,7 @@
     {
      "ticker": "BRK.B",
      "return": 0.018335,
-     "impact": 0.002005,
+     "impact": 0.002004,
      "estimated": false
     }
    ]
