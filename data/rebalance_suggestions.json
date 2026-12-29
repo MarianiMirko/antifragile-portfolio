@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T21:15:35.110377+00:00",
- "nav": 9357545.97,
+ "generated_at": "2026-12-29T21:27:23.137828+00:00",
+ "nav": 9357543.79,
  "drift_threshold": 0.01,
  "min_order_value": 10000.0,
  "note": "Proposals only. No order is placed until the portfolio manager approves it.",
@@ -594,13 +594,13 @@
   {
    "ticker": "MS",
    "name": "Morgan Stanley",
-   "weight": 0.003886,
+   "weight": 0.003885,
    "target_weight": 0.00559,
-   "drift": -0.001704,
-   "price": 166.789993,
+   "drift": -0.001705,
+   "price": 166.779999,
    "action": "buy",
    "shares": 95,
-   "est_value": 15845.049362,
+   "est_value": 15844.099884,
    "flag": true,
    "blocked": null
   },
@@ -659,7 +659,7 @@
   {
    "ticker": "ANT",
    "name": "Anthropic, PBC",
-   "weight": -0.299939,
+   "weight": -0.29994,
    "target_weight": null,
    "drift": null,
    "price": 150.339996,
@@ -1132,13 +1132,13 @@
   {
    "ticker": "MS",
    "name": "Morgan Stanley",
-   "weight": 0.003886,
+   "weight": 0.003885,
    "target_weight": 0.00559,
-   "drift": -0.001704,
-   "price": 166.789993,
+   "drift": -0.001705,
+   "price": 166.779999,
    "action": "buy",
    "shares": 95,
-   "est_value": 15845.049362,
+   "est_value": 15844.099884,
    "flag": true,
    "blocked": null,
    "reason": "MS is 0.2% below its 0.6% target (orders under $10,000 are skipped)."
