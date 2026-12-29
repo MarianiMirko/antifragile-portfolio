@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:43:55.897374+00:00",
+ "generated_at": "2026-12-29T04:18:47.020434+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -40,7 +40,7 @@
   {
    "severity": "warning",
    "title": "Rebalance BRK.B: sell 142 shares",
-   "message": "BRK.B is 0.9% above its 10.0% target (orders under $10,000 are skipped). Proposed: sell 142 shares (about $83,665).",
+   "message": "BRK.B is 0.9% above its 10.0% target (orders under $10,000 are skipped). Proposed: sell 142 shares (about $83,664).",
    "ticker": "BRK.B"
   },
   {
@@ -64,13 +64,13 @@
   {
    "severity": "warning",
    "title": "Rebalance TSLA: buy 141 shares",
-   "message": "TSLA is 0.6% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 141 shares (about $54,382).",
+   "message": "TSLA is 0.6% below its 2.8% target (orders under $10,000 are skipped). Proposed: buy 141 shares (about $54,388).",
    "ticker": "TSLA"
   },
   {
    "severity": "warning",
    "title": "Rebalance MU: buy 66 shares",
-   "message": "MU is 0.5% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 66 shares (about $49,212).",
+   "message": "MU is 0.5% below its 2.2% target (orders under $10,000 are skipped). Proposed: buy 66 shares (about $49,247).",
    "ticker": "MU"
   },
   {
@@ -106,7 +106,7 @@
   {
    "severity": "warning",
    "title": "Rebalance AVGO: buy 66 shares",
-   "message": "AVGO is 0.3% below its 4.3% target (orders under $10,000 are skipped). Proposed: buy 66 shares (about $26,683).",
+   "message": "AVGO is 0.3% below its 4.3% target (orders under $10,000 are skipped). Proposed: buy 66 shares (about $26,682).",
    "ticker": "AVGO"
   },
   {
@@ -208,7 +208,7 @@
   {
    "severity": "warning",
    "title": "Rebalance INTC: buy 259 shares",
-   "message": "INTC is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 259 shares (about $15,137).",
+   "message": "INTC is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 259 shares (about $15,139).",
    "ticker": "INTC"
   },
   {
@@ -232,7 +232,7 @@
   {
    "severity": "warning",
    "title": "Rebalance LIN: buy 25 shares",
-   "message": "LIN is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 25 shares (about $12,760).",
+   "message": "LIN is 0.1% below its 0.6% target (orders under $10,000 are skipped). Proposed: buy 25 shares (about $12,761).",
    "ticker": "LIN"
   },
   {
@@ -268,7 +268,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,314,204; MarketWatch showed $9,372,756 at its last sync.",
+   "message": "We compute $9,314,312; MarketWatch showed $9,372,756 at its last sync.",
    "ticker": null
   }
  ],
