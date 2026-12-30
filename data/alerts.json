@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:53:32.802028+00:00",
+ "generated_at": "2026-12-30T02:53:04.501753+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -303,7 +303,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "2.82% (after rebalancing 1.59%)",
+   "current": "2.82% (after rebalancing 1.53%)",
    "status": "warning"
   },
   {
