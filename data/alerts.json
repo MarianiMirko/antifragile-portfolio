@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:44:17.222809+00:00",
+ "generated_at": "2026-12-31T02:53:04.091672+00:00",
  "alerts": [
   {
    "severity": "breach",
@@ -10,7 +10,7 @@
   {
    "severity": "warning",
    "title": "Active risk close to its limit",
-   "message": "Active expected shortfall is 3.00%; the limit is 3%.",
+   "message": "Active expected shortfall is 2.80%; the limit is 3%.",
    "ticker": null
   },
   {
@@ -34,13 +34,13 @@
   {
    "severity": "warning",
    "title": "Rebalance AMZN: buy 394 shares",
-   "message": "AMZN is 1.2% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 394 shares (about $107,050).",
+   "message": "AMZN is 1.2% below its 6.5% target (orders under $10,000 are skipped). Proposed: buy 394 shares (about $107,054).",
    "ticker": "AMZN"
   },
   {
    "severity": "warning",
    "title": "Rebalance BRK.B: sell 158 shares",
-   "message": "BRK.B is 1.0% above its 10.0% target (orders under $10,000 are skipped). Proposed: sell 158 shares (about $93,378).",
+   "message": "BRK.B is 1.0% above its 10.0% target (orders under $10,000 are skipped). Proposed: sell 158 shares (about $93,372).",
    "ticker": "BRK.B"
   },
   {
@@ -52,7 +52,7 @@
   {
    "severity": "warning",
    "title": "Rebalance AMD: buy 133 shares",
-   "message": "AMD is 0.7% below its 2.4% target (orders under $10,000 are skipped). Proposed: buy 133 shares (about $62,809).",
+   "message": "AMD is 0.7% below its 2.4% target (orders under $10,000 are skipped). Proposed: buy 133 shares (about $62,846).",
    "ticker": "AMD"
   },
   {
@@ -171,8 +171,8 @@
   },
   {
    "severity": "warning",
-   "title": "Rebalance BAC: buy 423 shares",
-   "message": "BAC is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 423 shares (about $19,729).",
+   "title": "Rebalance BAC: buy 424 shares",
+   "message": "BAC is 0.2% below its 0.8% target (orders under $10,000 are skipped). Proposed: buy 424 shares (about $19,775).",
    "ticker": "BAC"
   },
   {
@@ -274,7 +274,7 @@
   {
    "severity": "warning",
    "title": "Fund value differs from MarketWatch",
-   "message": "We compute $9,247,666; MarketWatch showed $9,372,756 at its last sync.",
+   "message": "We compute $9,248,079; MarketWatch showed $9,372,756 at its last sync.",
    "ticker": null
   }
  ],
@@ -297,7 +297,7 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "3.00% (after rebalancing 1.86%)",
+   "current": "2.80% (after rebalancing 1.50%)",
    "status": "warning"
   },
   {
