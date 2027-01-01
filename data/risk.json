@@ -1113,7 +1113,7 @@
    "ticker": "MSFT",
    "weight": 0.067023,
    "vol": 0.352095,
-   "beta": 0.990456,
+   "beta": 0.990457,
    "risk_contribution": 0.103681
   },
   {
@@ -1246,14 +1246,14 @@
    "ticker": "LLY",
    "weight": 0.020577,
    "vol": 0.351043,
-   "beta": 0.283782,
+   "beta": 0.283781,
    "risk_contribution": 0.009972
   },
   {
    "ticker": "GE",
    "weight": 0.006964,
    "vol": 0.354124,
-   "beta": 1.174096,
+   "beta": 1.174095,
    "risk_contribution": 0.009522
   },
   {
@@ -1294,8 +1294,8 @@
   {
    "ticker": "MS",
    "weight": 0.003811,
-   "vol": 0.305355,
-   "beta": 1.368339,
+   "vol": 0.305356,
+   "beta": 1.36834,
    "risk_contribution": 0.006164
   },
   {
@@ -1316,21 +1316,21 @@
    "ticker": "MA",
    "weight": 0.010441,
    "vol": 0.234973,
-   "beta": 0.313417,
+   "beta": 0.313418,
    "risk_contribution": 0.005552
   },
   {
    "ticker": "BAC",
    "weight": 0.005918,
    "vol": 0.228642,
-   "beta": 0.75003,
+   "beta": 0.750029,
    "risk_contribution": 0.005547
   },
   {
    "ticker": "HD",
    "weight": 0.006292,
    "vol": 0.269722,
-   "beta": 0.572742,
+   "beta": 0.572741,
    "risk_contribution": 0.004332
   },
   {
@@ -1400,7 +1400,7 @@
    "ticker": "LIN",
    "weight": 0.004487,
    "vol": 0.190126,
-   "beta": 0.217991,
+   "beta": 0.21799,
    "risk_contribution": 0.001049
   },
   {
@@ -4125,7 +4125,7 @@
    "benchmark_return": -0.33925,
    "benchmark_is_approximate": false,
    "fund_return": -0.248363,
-   "fund_usd": -2321696.156002,
+   "fund_usd": -2321696.654566,
    "estimated_positions": 2,
    "positions": [
     {
@@ -4142,7 +4142,7 @@
     },
     {
      "ticker": "MSFT",
-     "return": -0.273921,
+     "return": -0.273922,
      "impact": -0.018359,
      "estimated": false
     },
@@ -4256,7 +4256,7 @@
     },
     {
      "ticker": "CSCO",
-     "return": -0.252538,
+     "return": -0.252539,
      "impact": -0.002822,
      "estimated": false
     },
@@ -4304,7 +4304,7 @@
     },
     {
      "ticker": "HD",
-     "return": -0.329025,
+     "return": -0.329024,
      "impact": -0.00207,
      "estimated": false
     },
@@ -4322,13 +4322,13 @@
     },
     {
      "ticker": "IBM",
-     "return": -0.371801,
+     "return": -0.371802,
      "impact": -0.00191,
      "estimated": false
     },
     {
      "ticker": "AMAT",
-     "return": -0.404095,
+     "return": -0.404094,
      "impact": -0.001856,
      "estimated": false
     },
@@ -4376,7 +4376,7 @@
     },
     {
      "ticker": "TXN",
-     "return": -0.260572,
+     "return": -0.260573,
      "impact": -0.001368,
      "estimated": false
     },
@@ -4438,7 +4438,7 @@
    "benchmark_return": -0.254251,
    "benchmark_is_approximate": false,
    "fund_return": -0.192681,
-   "fund_usd": -1801183.165286,
+   "fund_usd": -1801183.531742,
    "estimated_positions": 1,
    "positions": [
     {
@@ -4671,7 +4671,7 @@
     },
     {
      "ticker": "JNJ",
-     "return": -0.032915,
+     "return": -0.032916,
      "impact": -0.0004,
      "estimated": false
     },
@@ -4701,7 +4701,7 @@
     },
     {
      "ticker": "UNH",
-     "return": 0.00503,
+     "return": 0.005031,
      "impact": 3.1e-05,
      "estimated": false
     },
@@ -4713,13 +4713,13 @@
     },
     {
      "ticker": "ABBV",
-     "return": 0.063127,
+     "return": 0.063128,
      "impact": 0.000638,
      "estimated": false
     },
     {
      "ticker": "MRK",
-     "return": 0.206092,
+     "return": 0.206093,
      "impact": 0.001372,
      "estimated": false
     },
@@ -4751,7 +4751,7 @@
    "benchmark_return": -0.189022,
    "benchmark_is_approximate": false,
    "fund_return": -0.150418,
-   "fund_usd": -1406103.456677,
+   "fund_usd": -1406103.329575,
    "estimated_positions": 0,
    "positions": [
     {
@@ -4858,7 +4858,7 @@
     },
     {
      "ticker": "MA",
-     "return": -0.155813,
+     "return": -0.155814,
      "impact": -0.001627,
      "estimated": false
     },
@@ -5008,7 +5008,7 @@
     },
     {
      "ticker": "PG",
-     "return": -0.048652,
+     "return": -0.048651,
      "impact": -0.000382,
      "estimated": false
     },
