@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-31T22:30:40.284791+00:00",
+ "generated_at": "2027-01-01T01:55:50.518689+00:00",
  "alerts": [
+  {
+   "severity": "breach",
+   "title": "Active risk above its limit",
+   "message": "Active expected shortfall is 3.02%; the limit is 3%. Sell the positions that contribute most to it.",
+   "ticker": null
+  },
   {
    "severity": "breach",
    "title": "Short positions open",
    "message": "Short in ANT; our rules do not allow short selling.",
-   "ticker": null
-  },
-  {
-   "severity": "warning",
-   "title": "Active risk close to its limit",
-   "message": "Active expected shortfall is 2.77%; the limit is 3%.",
    "ticker": null
   },
   {
@@ -303,8 +303,8 @@
    "id": "active_es",
    "rule": "Active risk vs S&P 500 (5-day 97.5% ES)",
    "limit": "at most 3%",
-   "current": "2.77% (after rebalancing 1.45%)",
-   "status": "warning"
+   "current": "3.02% (after rebalancing 1.88%)",
+   "status": "breach"
   },
   {
    "id": "margin",
