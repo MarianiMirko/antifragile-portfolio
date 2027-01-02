@@ -1239,14 +1239,14 @@
    "ticker": "TXN",
    "weight": 0.005251,
    "vol": 0.496149,
-   "beta": 1.80544,
+   "beta": 1.805439,
    "risk_contribution": 0.010209
   },
   {
    "ticker": "LLY",
    "weight": 0.020577,
    "vol": 0.351043,
-   "beta": 0.283782,
+   "beta": 0.283781,
    "risk_contribution": 0.009972
   },
   {
@@ -1288,21 +1288,21 @@
    "ticker": "GS",
    "weight": 0.004519,
    "vol": 0.339239,
-   "beta": 1.531003,
+   "beta": 1.531002,
    "risk_contribution": 0.007892
   },
   {
    "ticker": "MS",
    "weight": 0.003811,
-   "vol": 0.305356,
-   "beta": 1.36834,
+   "vol": 0.305355,
+   "beta": 1.368339,
    "risk_contribution": 0.006164
   },
   {
    "ticker": "C",
    "weight": 0.004201,
    "vol": 0.302402,
-   "beta": 1.196757,
+   "beta": 1.196756,
    "risk_contribution": 0.005975
   },
   {
@@ -1323,7 +1323,7 @@
    "ticker": "BAC",
    "weight": 0.005918,
    "vol": 0.228642,
-   "beta": 0.75003,
+   "beta": 0.750029,
    "risk_contribution": 0.005547
   },
   {
@@ -1386,13 +1386,13 @@
    "ticker": "GILD",
    "weight": 0.003995,
    "vol": 0.279006,
-   "beta": 0.357787,
+   "beta": 0.357788,
    "risk_contribution": 0.002116
   },
   {
    "ticker": "WMT",
    "weight": 0.010688,
-   "vol": 0.259078,
+   "vol": 0.259079,
    "beta": 0.057484,
    "risk_contribution": 0.001352
   },
@@ -1407,7 +1407,7 @@
    "ticker": "PG",
    "weight": 0.007845,
    "vol": 0.204401,
-   "beta": 0.016864,
+   "beta": 0.016865,
    "risk_contribution": 0.000984
   },
   {
@@ -1442,7 +1442,7 @@
    "ticker": "KO",
    "weight": 0.007012,
    "vol": 0.189858,
-   "beta": -0.177068,
+   "beta": -0.177067,
    "risk_contribution": -0.0009
   },
   {
@@ -1455,7 +1455,7 @@
   {
    "ticker": "XOM",
    "weight": 0.013224,
-   "vol": 0.279849,
+   "vol": 0.279848,
    "beta": -0.376951,
    "risk_contribution": -0.006618
   }
@@ -4125,7 +4125,7 @@
    "benchmark_return": -0.33925,
    "benchmark_is_approximate": false,
    "fund_return": -0.248363,
-   "fund_usd": -2321696.100145,
+   "fund_usd": -2321696.478629,
    "estimated_positions": 2,
    "positions": [
     {
@@ -4172,7 +4172,7 @@
     },
     {
      "ticker": "JPM",
-     "return": -0.425194,
+     "return": -0.425195,
      "impact": -0.006763,
      "estimated": false
     },
@@ -4304,7 +4304,7 @@
     },
     {
      "ticker": "HD",
-     "return": -0.329024,
+     "return": -0.329025,
      "impact": -0.00207,
      "estimated": false
     },
@@ -4340,7 +4340,7 @@
     },
     {
      "ticker": "PG",
-     "return": -0.221141,
+     "return": -0.221142,
      "impact": -0.001735,
      "estimated": false
     },
@@ -4424,7 +4424,7 @@
     },
     {
      "ticker": "GILD",
-     "return": 0.088139,
+     "return": 0.08814,
      "impact": 0.000352,
      "estimated": false
     }
@@ -4438,7 +4438,7 @@
    "benchmark_return": -0.254251,
    "benchmark_is_approximate": false,
    "fund_return": -0.192681,
-   "fund_usd": -1801183.427129,
+   "fund_usd": -1801183.485463,
    "estimated_positions": 1,
    "positions": [
     {
@@ -4515,7 +4515,7 @@
     },
     {
      "ticker": "CSCO",
-     "return": -0.35873,
+     "return": -0.358729,
      "impact": -0.004008,
      "estimated": false
     },
@@ -4641,7 +4641,7 @@
     },
     {
      "ticker": "WFC",
-     "return": -0.187937,
+     "return": -0.187938,
      "impact": -0.000874,
      "estimated": false
     },
@@ -4701,7 +4701,7 @@
     },
     {
      "ticker": "UNH",
-     "return": 0.00503,
+     "return": 0.005031,
      "impact": 3.1e-05,
      "estimated": false
     },
@@ -4751,7 +4751,7 @@
    "benchmark_return": -0.189022,
    "benchmark_is_approximate": false,
    "fund_return": -0.150418,
-   "fund_usd": -1406103.55905,
+   "fund_usd": -1406103.618717,
    "estimated_positions": 0,
    "positions": [
     {
@@ -4918,7 +4918,7 @@
     },
     {
      "ticker": "AMAT",
-     "return": -0.2574,
+     "return": -0.257399,
      "impact": -0.001183,
      "estimated": false
     },
@@ -4990,7 +4990,7 @@
     },
     {
      "ticker": "JNJ",
-     "return": -0.049971,
+     "return": -0.049972,
      "impact": -0.000607,
      "estimated": false
     },
